@@ -8,6 +8,8 @@
   <meta property="og:title" content="Privacy Policy &amp; Terms of Use (EULA) — AeBRen" />
   <meta property="og:description" content="Unified End-User License Agreement (EULA), Terms of Use, and Google Play Data Safety aligned Privacy Policy for AeBRen." />
   <meta property="og:type" content="article" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -819,6 +821,29 @@
 
       var activeLang = 'en';
       var activePart = 'all';
+      var returnLocale = '';
+      var brandLink = document.querySelector('.brand');
+
+      function normalizePrivacyLang(raw) {
+        if (!raw) return '';
+        var lower = String(raw).trim().toLowerCase().replace(/_/g, '-');
+        if (lower === 'ru' || lower.indexOf('ru-') === 0) return 'ru';
+        if (lower === 'uk' || lower.indexOf('uk-') === 0) return 'uk';
+        if (lower === 'en' || lower.indexOf('en-') === 0) return 'en';
+        return '';
+      }
+
+      function toSiteLocale(lang) {
+        if (lang === 'ru') return 'ru-RU';
+        if (lang === 'uk') return 'uk';
+        return 'en-US';
+      }
+
+      function buildIndexHref() {
+        var target = returnLocale || (activeLang === 'en' ? '' : toSiteLocale(activeLang));
+        if (!target || target === 'en' || target === 'en-US') return './index.html';
+        return './index.html?lang=' + encodeURIComponent(target);
+      }
 
       function render(persist) {
         document.documentElement.lang = activeLang;
@@ -840,13 +865,18 @@
         partBtns.forEach(function (btn) {
           btn.setAttribute('aria-pressed', btn.getAttribute('data-part-btn') === activePart ? 'true' : 'false');
         });
+
+        var indexHref = buildIndexHref();
+        if (brandLink) {
+          brandLink.setAttribute('href', indexHref);
+        }
         navEls.forEach(function (el) {
           var k = el.getAttribute('data-i18n-nav');
           if (navText[activeLang] && navText[activeLang][k]) {
             el.textContent = navText[activeLang][k];
           }
           if (k === 'home' || k === 'back') {
-            el.setAttribute('href', activeLang === 'en' ? './index.html' : './index.html?lang=' + activeLang);
+            el.setAttribute('href', indexHref);
           }
         });
         partLabels.forEach(function (el) {
@@ -857,7 +887,9 @@
         });
 
         if (persist) {
-          try { localStorage.setItem('aebren_site_lang', activeLang); } catch (_) {}
+          var storedLocale = toSiteLocale(activeLang);
+          returnLocale = storedLocale;
+          try { localStorage.setItem('aebren_site_lang', storedLocale); } catch (_) {}
         }
       }
 
@@ -866,6 +898,7 @@
           var next = btn.getAttribute('data-lang-btn');
           if (validLang[next]) {
             activeLang = next;
+            returnLocale = toSiteLocale(next);
             render(true);
           }
         });
@@ -900,11 +933,19 @@
       });
 
       var params = new URLSearchParams(window.location.search);
-      var urlLang = (params.get('lang') || '').toLowerCase();
+      var rawUrlLang = (params.get('lang') || '').trim();
       var urlPart = (params.get('part') || '').toLowerCase();
       var saved = '';
       try { saved = localStorage.getItem('aebren_site_lang') || ''; } catch (_) {}
-      activeLang = validLang[urlLang] ? urlLang : (validLang[saved] ? saved : 'en');
+
+      var urlLang = normalizePrivacyLang(rawUrlLang);
+      var savedLang = normalizePrivacyLang(saved);
+      var sourceLocale = rawUrlLang || saved;
+      if (sourceLocale && /^[a-zA-Z]{2,3}(?:-[a-zA-Z0-9]{2,4})?$/.test(sourceLocale)) {
+        returnLocale = sourceLocale;
+      }
+
+      activeLang = urlLang || savedLang || 'en';
       activePart = validPart[urlPart] ? urlPart : 'all';
       render(false);
     })();
