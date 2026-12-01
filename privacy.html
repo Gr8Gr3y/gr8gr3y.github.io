@@ -412,9 +412,9 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Package:</strong> <span class="mono">com.aebren.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Version:</strong> <span class="mono">1.0.0</span></span>
+          <span><strong>Version:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Effective Date:</strong> November 22, 2026</span>
+          <span><strong>Effective Date:</strong> November 22, 2026 (Updated Nov 29, 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Developer:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -436,7 +436,8 @@
         <div class="clause">
           <h3>10. Permissions &amp; On-Device Storage</h3>
           <ul>
-            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, rename or move files in-place, embed metadata and covers into books, and save user-initiated exports.</li>
+            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, rename or move files in-place, embed metadata and covers into books, move deleted items to or restore them from the local Recycle Bin, and save user-initiated exports.</li>
+            <li><strong>Local Recycle Bin (<span class="mono">.AeBRenTrash</span>):</strong> When you move files or folders to the built-in Trash instead of deleting them permanently, AeBRen stores them locally inside a hidden <span class="mono">.AeBRenTrash</span> directory (with a <span class="mono">.nomedia</span> marker) on the same storage volume until you empty Trash.</li>
             <li><strong>Local Preferences &amp; Emergency Recovery:</strong> Templates, Regex rules, favorite folders, UI theme, language, and signed Free daily usage counters remain stored locally on your device. Only in the event of a fatal startup crash that prevents the UI from initializing does the Software write a local recovery snapshot (<span class="mono">AeBRen_emergency_settings_backup.json</span>) to your Downloads folder.</li>
             <li><strong>Local App Integrity &amp; Anti-Tampering Checks:</strong> To protect package integrity and prevent unauthorized modification or repackaging, AeBRen performs strictly local, on-device runtime integrity and digital signature verification within its own application process. No system telemetry, memory maps, process data, or diagnostic reports from these checks are collected, stored externally, or transmitted off your device.</li>
           </ul>
@@ -454,7 +455,7 @@
         <div class="clause">
           <h3>12. Data Retention, Children&#39;s Privacy &amp; Contact</h3>
           <ul>
-            <li><strong>Retention &amp; Deletion:</strong> Because no central user databases exist, clearing app data or uninstalling AeBRen permanently erases all local preferences, templates, and counters from your device (except files you explicitly exported to Downloads).</li>
+            <li><strong>Retention &amp; Deletion:</strong> Because no central user databases exist, clearing app data or uninstalling AeBRen permanently erases all local preferences, templates, and counters from your device (except files you explicitly exported to Downloads and any unemptied <span class="mono">.AeBRenTrash</span> folders on shared/external storage volumes, which Android does not remove automatically upon uninstall &mdash; empty Trash before uninstalling or remove <span class="mono">.AeBRenTrash</span> manually).</li>
             <li><strong>Children&#39;s Privacy:</strong> The Software is a general utility not directed to children under 13 (or the applicable age of digital consent in your jurisdiction), and the Developer does not knowingly collect personal data from children.</li>
             <li><strong>Policy Updates &amp; Contact:</strong> We may update this unified Agreement alongside app updates; the current version is always accessible in the app&#39;s &ldquo;About&rdquo; menu and on this page. For legal, licensing, copyright, or privacy inquiries, contact: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
@@ -533,7 +534,7 @@
         <div class="clause">
           <h3>8. Termination, Localizations &amp; Governing Interpretation</h3>
           <p>Breach of this Agreement (especially Section 4) immediately terminates your license without notice, requiring immediate uninstallation.</p>
-          <p><strong>Localization &amp; Machine Translation Notice:</strong> Official localizations maintained directly by the Developer are <strong>Ukrainian (<span class="mono">uk</span>)</strong>, <strong>Russian (<span class="mono">ru</span>)</strong>, and <strong>English (US) (<span class="mono">en-US</span>)</strong>, as well as any future localization that explicitly credits a human translator author. All other currently bundled localizations (German, Spanish, French, Portuguese, Japanese, Simplified Chinese, and Traditional Chinese) were created with the help of machine translation and may contain inaccuracies or errors. We sincerely apologize for any translation imperfections in those languages. Once a specific translator author is credited for a localization, it moves to the official list and no longer requires this disclaimer.</p>
+          <p><strong>Localization &amp; Machine Translation Notice:</strong> Official localizations maintained directly by the Developer are <strong>Ukrainian (<span class="mono">uk</span>)</strong>, <strong>Russian (<span class="mono">ru</span>)</strong>, <strong>English (US) (<span class="mono">en-US</span>)</strong>, and <strong>English (India) (<span class="mono">en-IN</span>)</strong>, as well as any future localization that explicitly credits a human translator author. All other 36 currently bundled localizations (Hindi, Tamil, Bengali, German, Spanish, French, Portuguese, Italian, Polish, Dutch, Czech, Slovak, Hungarian, Romanian, Greek, Bulgarian, Serbian, Croatian, Slovenian, Belarusian, Swedish, Norwegian Bokm&aring;l, Danish, Finnish, Lithuanian, Latvian, Estonian, Japanese, Simplified Chinese, Traditional Chinese, Turkish, Kazakh, Korean, Indonesian, Arabic [RTL], and Hebrew [RTL]) were created with the help of machine translation and may contain inaccuracies or errors. We sincerely apologize for any translation imperfections in those languages. Once a specific translator author is credited for a localization, it moves to the official list and no longer requires this disclaimer.</p>
         </div>
       </section>
     </article>
@@ -547,9 +548,9 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Пакет:</strong> <span class="mono">com.aebren.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Версия:</strong> <span class="mono">1.0.0</span></span>
+          <span><strong>Версия:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата вступления в силу:</strong> 22 ноября 2026</span>
+          <span><strong>Дата вступления в силу:</strong> 22 ноября 2026 (обновлено 29 ноября 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Разработчик:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -571,7 +572,8 @@
         <div class="clause">
           <h3>10. Разрешения устройства и локальное хранение настроек</h3>
           <ul>
-            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения тегов книг, переименования или перемещения файлов на месте, записи метаданных и обложек и сохранения экспортируемых настроек.</li>
+            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения тегов книг, переименования или перемещения файлов на месте, записи метаданных и обложек, работы с локальной Корзиной и сохранения экспортируемых настроек.</li>
+            <li><strong>Локальная Корзина (<span class="mono">.AeBRenTrash</span>):</strong> при выборе перемещения файлов и папок в встроенную Корзину (вместо немедленного удаления) они переносятся локально в скрытую папку <span class="mono">.AeBRenTrash</span> (с файлом <span class="mono">.nomedia</span>) на том же носителе и хранятся там до восстановления или очистки Корзины.</li>
             <li><strong>Локальные настройки и аварийное резервирование:</strong> шаблоны, правила Regex, избранные папки, выбранная тема, язык интерфейса и защищённый подписью счётчик дневного лимита Free-режима хранятся локально на устройстве. Только при критическом сбое запуска, не позволяющем открыть интерфейс, Приложение сохраняет локальный файл восстановления (<span class="mono">AeBRen_emergency_settings_backup.json</span>) в папку «Загрузки» устройства.</li>
             <li><strong>Локальная проверка целостности среды выполнения:</strong> для защиты от модификации и переупаковки AeBRen выполняет локальные проверки цифровой подписи и целостности исключительно в рамках собственного процесса на устройстве. Никакая системная телеметрия, карты памяти или диагностические данные этих проверок не собираются и не передаются за пределы устройства.</li>
           </ul>
@@ -589,7 +591,7 @@
         <div class="clause">
           <h3>12. Хранение данных, защита детей и контакты</h3>
           <ul>
-            <li><strong>Удаление данных:</strong> поскольку Разработчик не хранит персональные данные на серверах, очистка данных приложения или его удаление полностью удаляет все локальные настройки и счётчики с устройства (кроме файлов, сохранённых вами в папку «Загрузки»).</li>
+            <li><strong>Удаление данных:</strong> поскольку Разработчик не хранит персональные данные на серверах, очистка данных приложения или его удаление полностью удаляет все локальные настройки и счётчики с устройства (кроме файлов, сохранённых вами в папку «Загрузки», а также неочищенных папок <span class="mono">.AeBRenTrash</span> на общих и внешних носителях, которые Android не удаляет автоматически при деинсталляции &mdash; очистите Корзину перед удалением программы либо удалите <span class="mono">.AeBRenTrash</span> вручную).</li>
             <li><strong>Конфиденциальность детей:</strong> Приложение не предназначено для детей младше 13 лет (или иного минимального возраста цифрового согласия по закону вашей страны), и Разработчик сознательно не собирает их данные.</li>
             <li><strong>Обновления и связь с разработчиком:</strong> актуальная редакция Соглашения всегда доступна в меню «О приложении» и на этой странице. По вопросам лицензирования, авторских прав и конфиденциальности обращайтесь: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
@@ -654,7 +656,7 @@
         <div class="clause">
           <h3>8. Прекращение действия и уведомление о локализациях</h3>
           <p>При нарушении условий Соглашения (особенно раздела 4) лицензия немедленно прекращается без уведомления, и все копии Приложения подлежат удалению.</p>
-          <p><strong>О локализациях и машинном переводе:</strong> официальными локализациями, поддерживаемыми непосредственно Разработчиком, являются <strong>украинская (<span class="mono">uk</span>)</strong>, <strong>русская (<span class="mono">ru</span>)</strong> и <strong>английская США (<span class="mono">en-US</span>)</strong>, а также любая будущая локализация с указанием конкретного автора перевода. Остальные встроенные локализации (немецкая, испанская, французская, португальская, японская, китайская упрощённая и традиционная) созданы с помощью машинного перевода и могут содержать неточности или ошибки &mdash; мы приносим извинения за возможные огрехи перевода.</p>
+          <p><strong>О локализациях и машинном переводе:</strong> официальными локализациями, поддерживаемыми непосредственно Разработчиком, являются <strong>украинская (<span class="mono">uk</span>)</strong>, <strong>русская (<span class="mono">ru</span>)</strong>, <strong>английская США (<span class="mono">en-US</span>)</strong> и <strong>английская Индии (<span class="mono">en-IN</span>)</strong>, а также любая будущая локализация с указанием конкретного автора перевода. Остальные 36 встроенных локализаций (хинди, тамильский, бенгальский, немецкий, испанский, французский, португальский, итальянский, польский, нидерландский, чешский, словацкий, венгерский, румынский, греческий, болгарский, сербский, хорватский, словенский, белорусский, шведский, норвежский букмол, датский, финский, литовский, латышский, эстонский, японский, китайский упрощённый и традиционный, турецкий, казахский, корейский, индонезийский, арабский [RTL] и иврит [RTL]) созданы с помощью машинного перевода и могут содержать неточности или ошибки &mdash; мы приносим извинения за возможные огрехи перевода.</p>
         </div>
       </section>
     </article>
@@ -668,9 +670,9 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Пакет:</strong> <span class="mono">com.aebren.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Версія:</strong> <span class="mono">1.0.0</span></span>
+          <span><strong>Версія:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата набуття чинності:</strong> 22 листопада 2026</span>
+          <span><strong>Дата набуття чинності:</strong> 22 листопада 2026 (оновлено 29 листопада 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Розробник:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -692,7 +694,8 @@
         <div class="clause">
           <h3>10. Дозволи пристрою та локальні дані</h3>
           <ul>
-            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання тегів, перейменування або переміщення файлів на місці, запису метаданих/обкладинок і збереження експортованих налаштувань.</li>
+            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання тегів, перейменування або переміщення файлів на місці, запису метаданих/обкладинок, роботи з локальним Кошиком і збереження експортованих налаштувань.</li>
+            <li><strong>Локальний Кошик (<span class="mono">.AeBRenTrash</span>):</strong> під час переміщення файлів або тек до вбудованого Кошика (замість безповоротного видалення) вони зберігаються локально в прихованій теці <span class="mono">.AeBRenTrash</span> (із маркером <span class="mono">.nomedia</span>) на тому самому носії до відновлення або очищення Кошика.</li>
             <li><strong>Локальні налаштування та аварійний бекап:</strong> шаблони, правила Regex, обрані теки, тема, мова й підписаний лічильник денного ліміту Free зберігаються локально на пристрої. Лише при критичному збої запуску файл відновлення налаштувань (<span class="mono">AeBRen_emergency_settings_backup.json</span>) може бути локально збережений у теку «Завантаження».</li>
             <li><strong>Локальна перевірка цілісності середовища виконання:</strong> для захисту від модифікації та перепакування AeBRen виконує перевірки цифрового підпису й цілісності виключно локально в межах власного процесу на пристрої без збору чи передавання будь-якої системної телеметрії.</li>
           </ul>
@@ -710,7 +713,7 @@
         <div class="clause">
           <h3>12. Видалення даних, захист дітей і контакти</h3>
           <ul>
-            <li><strong>Зберігання та видалення:</strong> оскільки централізовані бази користувачів відсутні, очищення даних або видалення Застосунку повністю прибирає всі локальні налаштування й лічильники з пристрою (крім файлів, збережених вами у «Завантаження»).</li>
+            <li><strong>Зберігання та видалення:</strong> оскільки централізовані бази користувачів відсутні, очищення даних або видалення Застосунку повністю прибирає всі локальні налаштування й лічильники з пристрою (крім файлів, збережених вами у «Завантаження», а також неочищених тек <span class="mono">.AeBRenTrash</span> на спільних чи зовнішніх носіях, які Android не видаляє автоматично під час деінсталяції &mdash; очистіть Кошик перед видаленням програми або видаліть <span class="mono">.AeBRenTrash</span> вручну).</li>
             <li><strong>Конфіденційність дітей:</strong> Застосунок не призначений для дітей до 13 років (або відповідного віку цифрової згоди у вашій країні), і Розробник свідомо не збирає їхні дані.</li>
             <li><strong>Контакти:</strong> з усіх правових питань, питань ліцензування, авторських прав і конфіденційності звертайтеся: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
@@ -775,7 +778,7 @@
         <div class="clause">
           <h3>8. Припинення дії та примітка про локалізації</h3>
           <p>У разі порушення умов цієї Угоди (особливо розділу 4) ліцензія автоматично припиняється, а всі копії Застосунку підлягають негайному видаленню.</p>
-          <p><strong>Про локалізації та машинний переклад:</strong> офіційними локалізаціями, що підтримуються безпосередньо Розробником, є <strong>українська (<span class="mono">uk</span>)</strong>, <strong>російська (<span class="mono">ru</span>)</strong> та <strong>англійська США (<span class="mono">en-US</span>)</strong>, а також будь-яка майбутня локалізація із зазначенням конкретного автора перекладу. Інші вбудовані локалізації (німецька, іспанська, французька, португальська, японська, китайська спрощена та традиційна) створені за допомогою машинного перекладу й можуть містити неточності або помилки &mdash; ми щиро перепрошуємо за можливі недоліки перекладу.</p>
+          <p><strong>Про локалізації та машинний переклад:</strong> офіційними локалізаціями, що підтримуються безпосередньо Розробником, є <strong>українська (<span class="mono">uk</span>)</strong>, <strong>російська (<span class="mono">ru</span>)</strong>, <strong>англійська США (<span class="mono">en-US</span>)</strong> та <strong>англійська Індії (<span class="mono">en-IN</span>)</strong>, а також будь-яка майбутня локалізація із зазначенням конкретного автора перекладу. Інші 36 вбудованих локалізацій (хінді, тамільська, бенгальська, німецька, іспанська, французька, португальська, італійська, польська, нідерландська, чеська, словацька, угорська, румунська, грецька, болгарська, сербська, хорватська, словенська, білоруська, шведська, норвезька букмол, данська, фінська, литовська, латвійська, естонська, японська, китайська спрощена та традиційна, турецька, казахська, корейська, індонезійська, арабська [RTL] та іврит [RTL]) створені за допомогою машинного перекладу й можуть містити неточності або помилки &mdash; ми щиро перепрошуємо за можливі недоліки перекладу.</p>
         </div>
       </section>
     </article>
