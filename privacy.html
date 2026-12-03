@@ -416,7 +416,7 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Version:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Effective Date:</strong> November 22, 2026 (Updated Nov 29, 2026)</span>
+          <span><strong>Effective Date:</strong> November 22, 2026 (Updated Dec 3, 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Developer:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -438,7 +438,7 @@
         <div class="clause">
           <h3>10. Permissions &amp; On-Device Storage</h3>
           <ul>
-            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, rename or move files in-place, embed metadata and covers into books, move deleted items to or restore them from the local Recycle Bin, and save user-initiated exports.</li>
+            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, compute strictly on-device SHA-256 checksums for the Exact Duplicate Finder, rename or move files in-place, embed metadata and covers into books, move deleted items to or restore them from the local Recycle Bin, and save user-initiated exports.</li>
             <li><strong>Local Recycle Bin (<span class="mono">.AeBRenTrash</span>):</strong> When you move files or folders to the built-in Trash instead of deleting them permanently, AeBRen stores them locally inside a hidden <span class="mono">.AeBRenTrash</span> directory (with a <span class="mono">.nomedia</span> marker) on the same storage volume until you empty Trash.</li>
             <li><strong>Local Preferences &amp; Emergency Recovery:</strong> Templates, Regex rules, favorite folders, UI theme, language, and signed Free daily usage counters remain stored locally on your device. Only in the event of a fatal startup crash that prevents the UI from initializing does the Software write a local recovery snapshot (<span class="mono">AeBRen_emergency_settings_backup.json</span>) to your Downloads folder.</li>
             <li><strong>Local App Integrity &amp; Anti-Tampering Checks:</strong> To protect package integrity and prevent unauthorized modification or repackaging, AeBRen performs strictly local, on-device runtime integrity and digital signature verification within its own application process. No system telemetry, memory maps, process data, or diagnostic reports from these checks are collected, stored externally, or transmitted off your device.</li>
@@ -513,8 +513,8 @@
         <div class="clause">
           <h3>5. Free Tier, Pro In-App Unlock, Subscriptions &amp; Updates</h3>
           <ul>
-            <li><strong>Free Tier (<span class="mono">com.aebren.app</span>):</strong> Ad-supported (Google AdMob), capped at 20 renamed files per day, light Soft-Touch themes, built-in file manager, metadata editing, and core template tags.</li>
-            <li><strong>Pro Access (In-App Purchase via Google Play Billing inside <span class="mono">com.aebren.app</span>):</strong> Available as a one-time payment for lifetime access and/or a recurring subscription (monthly or annual, auto-renewing unless canceled in Google Play settings before the end of the current billing period); disables advertising inside the Software and removes daily limits, enabling all dark &amp; light themes, extended template tags, folder auto-sorting, book content &amp; PDF metadata helper (text/graphic selection, fragment OCR, open-catalog lookup), cover search/replacement, and JSON backup/restore.</li>
+            <li><strong>Free Tier (<span class="mono">com.aebren.app</span>):</strong> Ad-supported (Google AdMob), capped at 20 renamed files per day, light Soft-Touch themes, built-in file manager, local Exact Duplicate Finder (SHA-256), Recycle Bin, metadata editing, core template tags, and author-only <span class="mono">{authors}</span> folder templates.</li>
+            <li><strong>Pro Access (In-App Purchase via Google Play Billing inside <span class="mono">com.aebren.app</span>):</strong> Available as a one-time payment for lifetime access and/or a recurring subscription (monthly or annual, auto-renewing unless canceled in Google Play settings before the end of the current billing period); disables advertising inside the Software and removes daily limits, enabling all dark &amp; light themes, extended template tags, extended folder auto-sorting (series, year, publisher, translator, and custom directory trees), book content &amp; PDF metadata helper (text/graphic selection, fragment OCR, open-catalog lookup), cover search/replacement, and JSON backup/restore.</li>
             <li>Billing, subscription renewals, cancellations, taxes, and refunds are managed solely by Google Play under Google Play Terms of Service. The Developer does not process or store payment card details and may update features or discontinue third-party catalog integrations at any time without liability.</li>
           </ul>
         </div>
@@ -552,7 +552,7 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Версия:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата вступления в силу:</strong> 22 ноября 2026 (обновлено 29 ноября 2026)</span>
+          <span><strong>Дата вступления в силу:</strong> 22 ноября 2026 (обновлено 3 декабря 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Разработчик:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -574,7 +574,7 @@
         <div class="clause">
           <h3>10. Разрешения устройства и локальное хранение настроек</h3>
           <ul>
-            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения тегов книг, переименования или перемещения файлов на месте, записи метаданных и обложек, работы с локальной Корзиной и сохранения экспортируемых настроек.</li>
+            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения тегов книг, локального вычисления SHA-256 при поиске точных дубликатов, переименования или перемещения файлов на месте, записи метаданных и обложек, работы с локальной Корзиной и сохранения экспортируемых настроек.</li>
             <li><strong>Локальная Корзина (<span class="mono">.AeBRenTrash</span>):</strong> при выборе перемещения файлов и папок в встроенную Корзину (вместо немедленного удаления) они переносятся локально в скрытую папку <span class="mono">.AeBRenTrash</span> (с файлом <span class="mono">.nomedia</span>) на том же носителе и хранятся там до восстановления или очистки Корзины.</li>
             <li><strong>Локальные настройки и аварийное резервирование:</strong> шаблоны, правила Regex, избранные папки, выбранная тема, язык интерфейса и защищённый подписью счётчик дневного лимита Free-режима хранятся локально на устройстве. Только при критическом сбое запуска, не позволяющем открыть интерфейс, Приложение сохраняет локальный файл восстановления (<span class="mono">AeBRen_emergency_settings_backup.json</span>) в папку «Загрузки» устройства.</li>
             <li><strong>Локальная проверка целостности среды выполнения:</strong> для защиты от модификации и переупаковки AeBRen выполняет локальные проверки цифровой подписи и целостности исключительно в рамках собственного процесса на устройстве. Никакая системная телеметрия, карты памяти или диагностические данные этих проверок не собираются и не передаются за пределы устройства.</li>
@@ -635,8 +635,8 @@
         <div class="clause">
           <h3>5. Бесплатная (Free) и Pro-версия: подписка, пожизненный доступ и обновления</h3>
           <ul>
-            <li><strong>Бесплатный режим (<span class="mono">com.aebren.app</span>):</strong> поддержка рекламы Google AdMob, дневной лимит 20 переименований, светлые темы Soft-Touch, встроенный файл-менеджер, редактор метаданных и базовые теги шаблона.</li>
-            <li><strong>Pro-доступ (через Google Play Billing внутри <span class="mono">com.aebren.app</span>):</strong> одноразовая оплата пожизненного доступа и/или возобновляемая подписка (месячная или годовая с автопродлением до отмены в настройках Google Play); отключает рекламу и лимиты, открывает все тёмные и светлые темы, расширенные теги, автосортировку по папкам, помощник разбора книг и PDF (текстовое/графическое выделение, OCR фрагмента, открытые каталоги), поиск/замену обложек и экспорт/импорт настроек JSON.</li>
+            <li><strong>Бесплатный режим (<span class="mono">com.aebren.app</span>):</strong> поддержка рекламы Google AdMob, дневной лимит 20 переименований, светлые темы Soft-Touch, встроенный файл-менеджер, локальный поиск точных дубликатов (SHA-256), Корзина, редактор метаданных, базовые теги шаблона и создание папок только по автору (<span class="mono">{authors}</span>).</li>
+            <li><strong>Pro-доступ (через Google Play Billing внутри <span class="mono">com.aebren.app</span>):</strong> одноразовая оплата пожизненного доступа и/или возобновляемая подписка (месячная или годовая с автопродлением до отмены в настройках Google Play); отключает рекламу и лимиты, открывает все тёмные и светлые темы, расширенные теги, расширенную автосортировку по папкам (серия, год, издательство, переводчик, произвольные каталоги), помощник разбора книг и PDF (текстовое/графическое выделение, OCR фрагмента, открытые каталоги), поиск/замену обложек и экспорт/импорт настроек JSON.</li>
             <li>Оплата, продление, отмена, налоги и возврат средств осуществляются исключительно через Google Play. Разработчик не собирает и не хранит платёжные данные Пользователя.</li>
           </ul>
         </div>
@@ -674,7 +674,7 @@
           <span aria-hidden="true">&middot;</span>
           <span><strong>Версія:</strong> <span class="mono">1.0.2</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата набуття чинності:</strong> 22 листопада 2026 (оновлено 29 листопада 2026)</span>
+          <span><strong>Дата набуття чинності:</strong> 22 листопада 2026 (оновлено 3 грудня 2026)</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Розробник:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
@@ -696,7 +696,7 @@
         <div class="clause">
           <h3>10. Дозволи пристрою та локальні дані</h3>
           <ul>
-            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання тегів, перейменування або переміщення файлів на місці, запису метаданих/обкладинок, роботи з локальним Кошиком і збереження експортованих налаштувань.</li>
+            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання тегів, локального обчислення SHA-256 під час пошуку точних дублікатів, перейменування або переміщення файлів на місці, запису метаданих/обкладинок, роботи з локальним Кошиком і збереження експортованих налаштувань.</li>
             <li><strong>Локальний Кошик (<span class="mono">.AeBRenTrash</span>):</strong> під час переміщення файлів або тек до вбудованого Кошика (замість безповоротного видалення) вони зберігаються локально в прихованій теці <span class="mono">.AeBRenTrash</span> (із маркером <span class="mono">.nomedia</span>) на тому самому носії до відновлення або очищення Кошика.</li>
             <li><strong>Локальні налаштування та аварійний бекап:</strong> шаблони, правила Regex, обрані теки, тема, мова й підписаний лічильник денного ліміту Free зберігаються локально на пристрої. Лише при критичному збої запуску файл відновлення налаштувань (<span class="mono">AeBRen_emergency_settings_backup.json</span>) може бути локально збережений у теку «Завантаження».</li>
             <li><strong>Локальна перевірка цілісності середовища виконання:</strong> для захисту від модифікації та перепакування AeBRen виконує перевірки цифрового підпису й цілісності виключно локально в межах власного процесу на пристрої без збору чи передавання будь-якої системної телеметрії.</li>
@@ -757,8 +757,8 @@
         <div class="clause">
           <h3>5. Версії Free та Pro: підписка, довічний доступ і оновлення</h3>
           <ul>
-            <li><strong>Режим Free (<span class="mono">com.aebren.app</span>):</strong> містить рекламу Google AdMob та ліміт 20 перейменувань на добу зі світлими темами й базовими полями шаблону.</li>
-            <li><strong>Доступ Pro (через Google Play Billing усередині <span class="mono">com.aebren.app</span>):</strong> надається на вибір Користувача за одноразовою оплатою довічного доступу та/або за підпискою (місячною чи річною з автоподовженням до скасування в налаштуваннях Google Play); повністю вимикає рекламу й ліміти, відкриваючи темні теми, всі поля шаблонів, автосортування у теки, помічник метаданих книг і PDF (виділення тексту/області, OCR фрагмента, відкриті каталоги), пошук/заміну обкладинок і резервування JSON.</li>
+            <li><strong>Режим Free (<span class="mono">com.aebren.app</span>):</strong> містить рекламу Google AdMob, ліміт 20 перейменувань на добу, світлі теми, базові поля шаблону, створення тек лише за автором (<span class="mono">{authors}</span>), локальний пошук точних дублікатів (SHA-256) та Кошик.</li>
+            <li><strong>Доступ Pro (через Google Play Billing усередині <span class="mono">com.aebren.app</span>):</strong> надається на вибір Користувача за одноразовою оплатою довічного доступу та/або за підпискою (місячною чи річною з автоподовженням до скасування в налаштуваннях Google Play); повністю вимикає рекламу й ліміти, відкриваючи темні теми, всі поля шаблонів, розширене автосортування у теки (серія, рік, видавництво, перекладач, довільні каталоги), помічник метаданих книг і PDF (виділення тексту/області, OCR фрагмента, відкриті каталоги), пошук/заміну обкладинок і резервування JSON.</li>
             <li>Оплата, керування підпискою, податки й повернення коштів обробляються виключно через Google Play за правилами Google Play.</li>
           </ul>
         </div>
