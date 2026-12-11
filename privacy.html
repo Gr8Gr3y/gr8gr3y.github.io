@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy &amp; Terms of Use (EULA) — AeBRen</title>
-  <meta name="description" content="Official Terms of Use (EULA) and Privacy Policy for #Gr3y's Advanced eBook ReNamer (AeBRen, com.aebren.app) in English, Russian, and Ukrainian." />
-  <meta property="og:title" content="Privacy Policy &amp; Terms of Use (EULA) — AeBRen" />
-  <meta property="og:description" content="Unified End-User License Agreement (EULA), Terms of Use, and Google Play Data Safety aligned Privacy Policy for AeBRen." />
+  <title>Privacy Policy &amp; Terms of Use (EULA) — AeBRen &amp; BooKomX (#Gr3y)</title>
+  <meta name="description" content="Unified Terms of Use (EULA), Disclaimer, and Privacy Policy for #Gr3y's e-book suite: AeBRen (com.aebren.app) and BooKomX (com.bookomx.app) in English, Russian, and Ukrainian." />
+  <meta property="og:title" content="Privacy Policy &amp; Terms of Use (EULA) — AeBRen &amp; BooKomX (#Gr3y)" />
+  <meta property="og:description" content="Single unified End-User License Agreement (EULA), Disclaimer, and Google Play Data Safety aligned Privacy Policy covering AeBRen (com.aebren.app) and BooKomX (com.bookomx.app)." />
   <meta property="og:type" content="article" />
   <link rel="icon" type="image/png" href="./assets/icon-192.png" />
   <link rel="apple-touch-icon" href="./assets/icon-192.png" />
@@ -380,7 +380,7 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./index.html">AeBRen</a>
+      <a class="brand" href="./index.html">AeBRen &amp; BooKomX</a>
       <nav class="nav-links" aria-label="Document navigation">
         <a href="./index.html" data-i18n-nav="home">Home</a>
         <a href="#part-privacy" data-i18n-nav="privacy">Privacy Policy</a>
@@ -408,22 +408,22 @@
     <!-- ==================== ENGLISH (Default static HTML) ==================== -->
     <article class="doc-article" data-lang="en">
       <header class="doc-header">
-        <h1>Terms of Use (EULA) &amp; Privacy Policy</h1>
+        <h1>Terms of Use (EULA), Disclaimer &amp; Privacy Policy</h1>
         <div class="doc-meta">
-          <span><strong>Application:</strong> #Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</span>
+          <span><strong>Suite:</strong> #Gr3y&#39;s e-Book Suite &mdash; AeBRen &amp; BooKomX</span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Package:</strong> <span class="mono">com.aebren.app</span></span>
+          <span><strong>Packages:</strong> <span class="mono">com.aebren.app</span> &amp; <span class="mono">com.bookomx.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Version:</strong> <span class="mono">1.0.2</span></span>
+          <span><strong>Version:</strong> <span class="mono">1.0.2 (Build 12)</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Effective Date:</strong> November 22, 2026 (Updated Dec 3, 2026)</span>
+          <span><strong>Effective Date:</strong> December 10, 2026</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Developer:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
       </header>
 
       <div class="notice-box">
-        In the event of any discrepancy between translated versions, the English text shall prevail to the extent permitted by applicable mandatory law.
+        This single unified legal document applies to both standalone Android applications published by #Gr3y: <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>) and <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>). In the event of any discrepancy between translated versions, the English text shall prevail to the extent permitted by applicable mandatory law.
       </div>
 
       <section class="part-divider" data-part="privacy" id="part-privacy">
@@ -431,46 +431,51 @@
 
         <div class="clause">
           <h3>9. Local-First Privacy Architecture</h3>
-          <p>Serhiy Yuzchyshyn (#Gr3y) respects your privacy. AeBRen operates on a strict <strong>Local-First</strong> principle: your e-book files, directory trees, annotations, covers, filenames, and selected PDF text or OCR fragments are processed <strong>locally on your device</strong>.</p>
+          <p>Serhiy Yuzchyshyn (#Gr3y) respects your privacy. Both <strong>AeBRen</strong> and <strong>BooKomX</strong> operate on a strict <strong>Local-First</strong> principle: your e-book files, directory trees, annotations, covers, filenames, and (in BooKomX) selected PDF text or OCR fragments are processed <strong>locally on your device</strong>.</p>
           <p>The Developer does <strong>not</strong> operate user accounts, does <strong>not</strong> require registration, does <strong>not</strong> collect personal library inventories, and does <strong>not</strong> upload, harvest, sell, or store your books on Developer-controlled servers.</p>
         </div>
 
         <div class="clause">
-          <h3>10. Permissions &amp; On-Device Storage</h3>
+          <h3>10. Permissions, On-Device Storage &amp; Local Migration</h3>
           <ul>
-            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, compute strictly on-device SHA-256 checksums for the Exact Duplicate Finder, rename or move files in-place, embed metadata and covers into books, move deleted items to or restore them from the local Recycle Bin, and save user-initiated exports.</li>
-            <li><strong>Local Recycle Bin (<span class="mono">.AeBRenTrash</span>):</strong> When you move files or folders to the built-in Trash instead of deleting them permanently, AeBRen stores them locally inside a hidden <span class="mono">.AeBRenTrash</span> directory (with a <span class="mono">.nomedia</span> marker) on the same storage volume until you empty Trash.</li>
-            <li><strong>Local Preferences &amp; Emergency Recovery:</strong> Templates, Regex rules, favorite folders, UI theme, language, and signed Free daily usage counters remain stored locally on your device. Only in the event of a fatal startup crash that prevents the UI from initializing does the Software write a local recovery snapshot (<span class="mono">AeBRen_emergency_settings_backup.json</span>) to your Downloads folder.</li>
-            <li><strong>Local App Integrity &amp; Anti-Tampering Checks:</strong> To protect package integrity and prevent unauthorized modification or repackaging, AeBRen performs strictly local, on-device runtime integrity and digital signature verification within its own application process. No system telemetry, memory maps, process data, or diagnostic reports from these checks are collected, stored externally, or transmitted off your device.</li>
+            <li><strong>Storage Access (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> Used exclusively upon user action to browse folders, read book metadata headers, and rename, copy, move, or delete files in-place (in AeBRen: direct deletion with explicit confirmation; in BooKomX: additionally SHA-256 Exact Duplicate Finder, embedded metadata/cover writing, local Recycle Bin, and JSON exports).</li>
+            <li><strong>Local Template Migration (<span class="mono">FreeSettingsProvider</span>):</strong> AeBRen exposes an on-device, read-only Android <span class="mono">ContentProvider</span> (<span class="mono">com.aebren.app.settings.provider</span>) restricted strictly to non-personal rename templates, presets, and UI settings so that if you later install <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>) on the same device, BooKomX can import your AeBRen templates locally in one tap. No book files, folder paths, or personal data leave your device.</li>
+            <li><strong>Local Recycle Bin (<span class="mono">.BooKomXTrash</span> &mdash; BooKomX only):</strong> When moving files or folders to the built-in Trash in BooKomX instead of deleting them permanently, BooKomX stores them locally inside a hidden <span class="mono">.BooKomXTrash</span> directory (with a <span class="mono">.nomedia</span> marker) on the same storage volume until you empty Trash. AeBRen performs direct user-confirmed deletion and does not create a Recycle Bin folder.</li>
+            <li><strong>Local Preferences &amp; Emergency Recovery:</strong> Templates, favorite folders, UI theme, language, and (in BooKomX) Regex rules remain stored locally on your device. Only in the event of a fatal startup crash that prevents the UI from initializing may a local recovery snapshot (<span class="mono">AeBRen_emergency_settings_backup.json</span>) be written to your Downloads folder.</li>
+            <li><strong>External Document Viewer Handoff (<span class="mono">FileProvider</span> &amp; Android <span class="mono">&lt;queries&gt;</span>):</strong> When you explicitly tap to open a book in an external reading app, temporary read-only access to that single file is granted via Android <span class="mono">FileProvider</span> and Android is queried locally (<span class="mono">ACTION_VIEW</span>, <span class="mono">market://</span>, <span class="mono">https://</span>) to launch a compatible viewer. Neither app reads, inventories, stores, or transmits your list of installed applications.</li>
+            <li><strong>Local App Integrity &amp; Anti-Tampering Checks:</strong> To protect package integrity and prevent unauthorized modification or repackaging, both apps perform strictly local, on-device runtime integrity and digital signature verification within their own application process. No system telemetry, memory maps, process data, or diagnostic reports from these checks are collected, stored externally, or transmitted off your device.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>11. Internet Access &amp; Third-Party Services</h3>
-          <p>The Software requests the <span class="mono">INTERNET</span> permission solely for the following transparent purposes:</p>
+          <h3>11. Internet Access &amp; Third-Party Services (Per-App Disclosure)</h3>
+          <p>The <span class="mono">INTERNET</span> permission is used solely for the following transparent, app-specific purposes:</p>
           <ul>
-            <li><strong>User-Initiated Cover &amp; Catalog Search (Pro):</strong> Cover search opens standard search links in your device&#39;s external browser without scraping or downloading third-party cover images inside the app; only image files explicitly selected by you from your device are embedded locally. When you explicitly trigger Bibliographic Lookup in the metadata helper, only your search query terms (title, author, ISBN, DOI, or short bibliographic citation) are sent to public bibliographic APIs (Open Library, Crossref, Wikidata &mdash; plus optional Internet Archive, Library of Congress SRU, Deutsche Nationalbibliothek SRU, OpenAlex, or custom SRU/OAI-PMH gateways when connected to a compatible server proxy), subject to their privacy policies. When triggering fragment OCR for a language not yet cached locally, Tesseract.js may download the corresponding OCR language pack on demand.</li>
-            <li><strong>Advertising in Free Tier Only (Google AdMob &amp; UMP):</strong> In the Free tier, <span class="mono">com.aebren.app</span> integrates the <strong>Google Mobile Ads (AdMob) SDK</strong> (<span class="mono">play-services-ads</span>) and <strong>Google User Messaging Platform (UMP) SDK</strong> to display banner and interstitial ads and manage regional consent (GDPR/CCPA). Google may automatically collect and process device identifiers (such as Advertising ID), approximate IP-based location, diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&#39;s Privacy Policy</a> and your consent settings. When Pro access is unlocked via Google Play Billing, ad display and ad requests are disabled.</li>
+            <li><strong>Advertising in AeBRen (<span class="mono">com.aebren.app</span>) Only &mdash; Google AdMob &amp; UMP:</strong> AeBRen is free with unlimited batch renaming and is funded by non-intrusive ads (a bottom banner and periodic interstitials shown every few batch operations). It integrates the <strong>Google Mobile Ads (AdMob) SDK</strong> (<span class="mono">play-services-ads</span>) and <strong>Google User Messaging Platform (UMP) SDK</strong> to deliver ads and manage regional consent (GDPR/CCPA). Google may automatically collect and process device identifiers (such as Advertising ID), approximate IP-based location, diagnostics, and ad interaction metrics in accordance with <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google&#39;s Privacy Policy</a> and your consent settings.</li>
+            <li><strong>Zero Advertising in BooKomX (<span class="mono">com.bookomx.app</span>):</strong> BooKomX contains <strong>no</strong> advertising SDKs, no ad tracking, and no Advertising ID collection.</li>
+            <li><strong>User-Initiated Cover &amp; Catalog Lookup (BooKomX Only):</strong> In BooKomX, cover search opens standard search links in your external browser without scraping third-party images inside the app; only image files explicitly selected by you from your device are embedded locally. When you explicitly trigger Bibliographic Lookup in the metadata helper, only your search query terms (title, author, ISBN, DOI, or short citation) are sent to public bibliographic APIs (Open Library, Crossref, Wikidata &mdash; plus optional Archive.org, LoC/DNB SRU, OpenAlex, or custom SRU/OAI-PMH gateways via a compatible proxy), subject to their privacy policies. When triggering fragment OCR for a language not yet cached locally, Tesseract.js downloads the corresponding OCR language pack on demand.</li>
+            <li><strong>In-App Subscriptions &amp; Lifetime Licensing (BooKomX <span class="mono">com.bookomx.app</span> Only &mdash; Google Play Billing):</strong> BooKomX uses the official <strong>Google Play Billing Library</strong> (<span class="mono">com.android.billingclient:billing-ktx</span>) to offer auto-renewing subscriptions (<span class="mono">bookomx_subscription</span>) and a one-time lifetime license (<span class="mono">bookomx_lifetime</span>), verify active entitlements, and restore purchases. All payments, renewals, cancellations, and refunds are handled exclusively by Google Play; the Developer never receives or stores payment card details.</li>
+            <li><strong>App Update Checks (Google Play In-App Updates):</strong> On Android devices installed via Google Play, the <strong>Google Play In-App Updates SDK</strong> (<span class="mono">com.google.android.play:app-update</span>) checks with Google Play whether a newer version is available and delegates update downloads to Google Play under Google Play Terms of Service.</li>
           </ul>
         </div>
 
         <div class="clause">
           <h3>12. Data Retention, Children&#39;s Privacy &amp; Contact</h3>
           <ul>
-            <li><strong>Retention &amp; Deletion:</strong> Because no central user databases exist, clearing app data or uninstalling AeBRen permanently erases all local preferences, templates, and counters from your device (except files you explicitly exported to Downloads and any unemptied <span class="mono">.AeBRenTrash</span> folders on shared/external storage volumes, which Android does not remove automatically upon uninstall &mdash; empty Trash before uninstalling or remove <span class="mono">.AeBRenTrash</span> manually).</li>
-            <li><strong>Children&#39;s Privacy:</strong> The Software is a general utility not directed to children under 13 (or the applicable age of digital consent in your jurisdiction), and the Developer does not knowingly collect personal data from children.</li>
-            <li><strong>Policy Updates &amp; Contact:</strong> We may update this unified Agreement alongside app updates; the current version is always accessible in the app&#39;s &ldquo;About&rdquo; menu and on this page. For legal, licensing, copyright, or privacy inquiries, contact: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
+            <li><strong>Retention &amp; Deletion:</strong> Because no central user databases exist, clearing app data or uninstalling AeBRen or BooKomX permanently erases all local preferences and templates from your device (except files you explicitly exported to Downloads and, in BooKomX, any unemptied <span class="mono">.BooKomXTrash</span> folders on shared/external storage volumes, which Android does not remove automatically upon uninstall &mdash; empty Trash before uninstalling or remove <span class="mono">.BooKomXTrash</span> manually).</li>
+            <li><strong>Children&#39;s Privacy:</strong> Both applications are general utilities not directed to children under 13 (or the applicable age of digital consent in your jurisdiction), and the Developer does not knowingly collect personal data from children.</li>
+            <li><strong>Policy Updates &amp; Contact:</strong> We may update this unified Agreement alongside updates to either app; the current version is always accessible in each app&#39;s &ldquo;About&rdquo; menu and on this page. For legal, licensing, copyright, or privacy inquiries, contact: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
         </div>
       </section>
 
       <section class="part-divider" data-part="eula" id="part-eula">
-        <h2 class="part-title">Part I &middot; End-User License Agreement (EULA) &amp; Terms of Use</h2>
+        <h2 class="part-title">Part I &middot; End-User License Agreement (EULA) &amp; Disclaimer</h2>
 
         <div class="clause">
           <h3>1. Agreement, Parties &amp; Scope</h3>
-          <p>This unified End-User License Agreement (&ldquo;EULA&rdquo;), Terms of Use, and Privacy Policy (&ldquo;Agreement&rdquo;) is a legally binding contract between you (&ldquo;User&rdquo;) and <strong>Serhiy Yuzchyshyn</strong>, operating as <strong>#Gr3y</strong> (&ldquo;Developer&rdquo;, <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>). It governs your installation and use of <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>), including its Free tier and optional Pro in-app unlock, and all associated native libraries, assets, documentation, and updates (&ldquo;Software&rdquo;).</p>
-          <p>By downloading, installing, launching, or using the Software, you confirm that you have legal capacity to enter into this Agreement (or parent/guardian consent) and accept its terms unconditionally.</p>
+          <p>This unified End-User License Agreement (&ldquo;EULA&rdquo;), Disclaimer, and Privacy Policy (&ldquo;Agreement&rdquo;) is a legally binding contract between you (&ldquo;User&rdquo;) and <strong>Serhiy Yuzchyshyn</strong>, operating as <strong>#Gr3y</strong> (&ldquo;Developer&rdquo;, <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>). It governs your installation and use of both standalone Android applications in the <strong>#Gr3y e-Book Suite</strong>: <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>) and <strong>#Gr3y&#39;s BooKomX &mdash; Book Kommander eXtended</strong> (<span class="mono">com.bookomx.app</span>), together with all associated native libraries, assets, documentation, and updates (&ldquo;Software&rdquo;).</p>
+          <p>By downloading, installing, launching, or using either application, you confirm that you have legal capacity to enter into this Agreement (or parent/guardian consent) and accept its terms unconditionally.</p>
         </div>
 
         <div class="clause">
@@ -480,7 +485,7 @@
 
         <div class="clause">
           <h3>3. Intellectual Property Rights &amp; Third-Party Notices</h3>
-          <p>All right, title, and interest in the Developer&#39;s original components of the Software&mdash;specifically original TypeScript/JavaScript application code, native C++/JNI modules authored for AeBRen, cryptographic integrity logic, Soft-Touch UI/UX theme stylesheets, original app icons, developer logos, trademarks (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>, <span class="mono">Advanced eBook ReNamer</span>), the conditional <span class="mono">if()</span> AST template engine, format parsers, metadata writers, and original documentation, <strong>expressly excluding all third-party libraries, frameworks, UI icon sets, and SDKs</strong>&mdash;belong exclusively to <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> and are protected by international copyright and intellectual property laws.</p>
+          <p>All right, title, and interest in the Developer&#39;s original components&mdash;specifically original TypeScript/JavaScript application code, native C++/JNI modules authored by the Developer, cryptographic integrity logic, Soft-Touch &amp; E-Ink UI/UX theme stylesheets, original app icons, developer logos, trademarks (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>, <span class="mono">Advanced eBook ReNamer</span>, <span class="mono">BooKomX</span>, <span class="mono">Book Kommander eXtended</span>), the conditional <span class="mono">if()</span> AST template engine, format parsers, metadata writers, and original documentation, <strong>expressly excluding all third-party libraries, frameworks, UI icon sets, and SDKs</strong>&mdash;belong exclusively to <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> and are protected by international copyright and intellectual property laws.</p>
           <p>Third-party open-source software and SDKs bundled with or linked by the Software are <strong>not</strong> claimed under the Developer&#39;s copyright and remain the exclusive property of their respective authors under their own licenses:</p>
           <ul>
             <li>React &amp; React DOM &mdash; MIT License (Meta Platforms, Inc.)</li>
@@ -488,55 +493,61 @@
             <li>Tailwind CSS &mdash; MIT License (Tailwind Labs, Inc.)</li>
             <li>Motion &mdash; MIT License (Matt Perry)</li>
             <li>PDF.js (<span class="mono">pdfjs-dist</span>) &mdash; Apache-2.0 License (Mozilla Foundation)</li>
-            <li>Tesseract.js &mdash; Apache-2.0 License (Tesseract.js Contributors / Tesseract OCR)</li>
+            <li>Tesseract.js <em>(BooKomX)</em> &mdash; Apache-2.0 License (Tesseract.js Contributors / Tesseract OCR)</li>
             <li>JSZip &mdash; elected and used strictly under the MIT License (Stuart Knightley)</li>
-            <li>pdf-lib &mdash; MIT License (Andrew Dillon)</li>
+            <li>pako &mdash; MIT License &amp; Zlib License (Vitaly Puzrin, Andrei Tuputcyn)</li>
+            <li>pdf-lib <em>(BooKomX)</em> &mdash; MIT License (Andrew Dillon)</li>
+            <li>DOMPurify <em>(BooKomX built-in reader)</em> &mdash; elected and used strictly under the Apache-2.0 License (Mario Heiderich / Cure53 &amp; Contributors)</li>
+            <li>markdown-it <em>(BooKomX built-in reader)</em> &mdash; MIT License (Vitaly Puzrin, Alex Kocharin)</li>
             <li>Lucide Icons (<span class="mono">lucide-react</span>) &mdash; ISC License (Lucide Contributors)</li>
             <li>AndroidX &amp; Kotlin Standard Library &mdash; Apache-2.0 License (Google / AOSP / JetBrains)</li>
             <li>zlib &mdash; zlib License (Jean-loup Gailly &amp; Mark Adler)</li>
-            <li>Google Mobile Ads SDK &amp; Google User Messaging Platform (UMP) SDK <em>(Free tier only)</em> &mdash; Google APIs Terms of Service (Google LLC)</li>
+            <li>Google Play In-App Updates SDK (<span class="mono">com.google.android.play:app-update</span>) &mdash; Google APIs Terms of Service (Google LLC)</li>
+            <li>Google Play Billing Library (<span class="mono">com.android.billingclient:billing-ktx</span>) <em>(BooKomX <span class="mono">com.bookomx.app</span> only)</em> &mdash; Google Play Terms of Service (Google LLC)</li>
+            <li>Google Mobile Ads SDK &amp; Google User Messaging Platform (UMP) SDK <em>(AeBRen <span class="mono">com.aebren.app</span> only)</em> &mdash; Google APIs Terms of Service (Google LLC)</li>
           </ul>
+          <p>Full third-party copyright notices and verbatim open-source license texts are provided in <span class="mono">THIRD_PARTY_NOTICES.md</span> and inside each app under <strong>About &rarr; Terms &amp; Privacy &rarr; Open-Source Credits</strong>.</p>
         </div>
 
         <div class="clause">
           <h3>4. Anti-Tampering, Anti-Circumvention &amp; Prohibited Conduct</h3>
-          <p>To protect the Developer&#39;s intellectual property, product integrity, and sustainable monetization, you expressly agree <strong>NOT</strong> to:</p>
+          <p>To protect the Developer&#39;s intellectual property, product integrity, and sustainable development, you expressly agree <strong>NOT</strong> to:</p>
           <ul>
             <li>Decompile, disassemble, reverse-engineer, decrypt, or extract source code, obfuscated logic, signing pins, or native security keys (except where strictly permitted by mandatory law after prior written notice to the Developer).</li>
             <li>Modify, patch, re-sign, repackage, clone, or redistribute modified APK/AAB bundles, DEX code, web assets, or <span class="mono">.so</span> libraries.</li>
-            <li>Bypass, disable, forge, or tamper with Free-edition daily quotas (20 renamed files/day), edition checks, digital signature verification, or Pro-feature locks.</li>
-            <li>Use ad blockers, modified <span class="mono">hosts</span> files, Private DNS ad filtering, VPN ad-blockers, or patched builds to block, hide, or spoof Google AdMob banners or interstitials in the Free edition. The Software may actively check ad-delivery readiness and refuse to execute monetized operations if blocking or tampering is detected.</li>
+            <li>Bypass, disable, forge, or tamper with digital signature verification, package integrity checks, or licensing checks.</li>
+            <li>Use ad blockers, modified <span class="mono">hosts</span> files, Private DNS ad filtering, VPN ad-blockers, or patched builds to block, hide, or spoof Google AdMob banners or interstitials in <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>). AeBRen may actively check ad-delivery readiness and refuse to execute batch operations if ad blocking or tampering is detected.</li>
             <li>Rent, lease, lend, sell, resell, sublicense, or commercially exploit the Software as a competing product or service without prior written consent.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>5. Free Tier, Pro In-App Unlock, Subscriptions &amp; Updates</h3>
+          <h3>5. Two Standalone Apps: AeBRen (Free) &amp; BooKomX (Separate Flagship)</h3>
           <ul>
-            <li><strong>Free Tier (<span class="mono">com.aebren.app</span>):</strong> Ad-supported (Google AdMob), capped at 20 renamed files per day, light Soft-Touch themes, built-in file manager, local Exact Duplicate Finder (SHA-256), Recycle Bin, metadata editing, core template tags, and author-only <span class="mono">{authors}</span> folder templates.</li>
-            <li><strong>Pro Access (In-App Purchase via Google Play Billing inside <span class="mono">com.aebren.app</span>):</strong> Available as a one-time payment for lifetime access and/or a recurring subscription (monthly or annual, auto-renewing unless canceled in Google Play settings before the end of the current billing period); disables advertising inside the Software and removes daily limits, enabling all dark &amp; light themes, extended template tags, extended folder auto-sorting (series, year, publisher, translator, and custom directory trees), book content &amp; PDF metadata helper (text/graphic selection, fragment OCR, open-catalog lookup), cover search/replacement, and JSON backup/restore.</li>
-            <li>Billing, subscription renewals, cancellations, taxes, and refunds are managed solely by Google Play under Google Play Terms of Service. The Developer does not process or store payment card details and may update features or discontinue third-party catalog integrations at any time without liability.</li>
+            <li><strong>AeBRen (<span class="mono">com.aebren.app</span> &mdash; Free, Ad-Supported):</strong> Free utility with <strong>unlimited</strong> batch renaming (no daily quota), funded by Google AdMob (bottom banner + periodic interstitials every few operations). Includes the offline file manager (browse, copy/cut/paste, direct delete with confirmation, favorites, quick inline filter), 6 core template tags (<span class="mono">{authors}</span>, <span class="mono">{title}</span>, <span class="mono">{series}</span>, <span class="mono">{series_num}</span>, <span class="mono">{year}</span>, <span class="mono">{ext}</span>) with conditional <span class="mono">if()</span> formulas, read-only metadata/cover inspection with manual filename editing, light Porcelain &amp; light E-Ink themes, external viewer handoff, and local <span class="mono">FreeSettingsProvider</span> export for 1-tap migration. Formats: FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, <span class="mono">*.zip</span>. Contains no in-app subscriptions.</li>
+            <li><strong>BooKomX (<span class="mono">com.bookomx.app</span> &mdash; Separate Ad-Free Flagship App, Currently in Testing):</strong> A separate standalone application with zero ads. Adds direct embedded metadata &amp; cover editing, offline fragment OCR &amp; bibliographic catalog lookup, built-in e-book reader, adaptive 2-pane tablet workspace, Exact Duplicate Finder (SHA-256), local Recycle Bin (<span class="mono">.BooKomXTrash</span>), 14-field advanced search, Drag &amp; Drop, folder-tree auto-sorting, extended tags, Regex Workbench, JSON backup/restore, dark &amp; Green Metal themes, custom icon packs, Markdown (YAML) support, and 1-tap template import from AeBRen.</li>
+            <li>Where paid distribution or licensing applies to BooKomX upon release, billing, taxes, and refunds are managed solely by the distribution store (e.g., Google Play) under its terms. The Developer does not process or store payment card details and may update features or discontinue third-party catalog integrations at any time without liability.</li>
           </ul>
         </div>
 
         <div class="clause">
           <h3>6. User Files, DRM Policy &amp; Backup Responsibility</h3>
-          <p>You warrant that you hold lawful rights to all files processed with the Software. AeBRen <strong>never</strong> bypasses or removes Digital Rights Management (DRM); DRM-protected files are automatically skipped or left read-only.</p>
+          <p>You warrant that you hold lawful rights to all files processed with the Software. Neither AeBRen nor BooKomX <strong>ever</strong> bypasses or removes Digital Rights Management (DRM); DRM-protected files are automatically skipped or left read-only.</p>
           <div class="warn-box">
-            <strong>Critical Storage Notice:</strong> AeBRen performs direct in-place renaming, directory restructuring, user-confirmed conflict overwriting, and binary/XML container writing (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, unencrypted AZW8/KFX, PDF, Markdown; DjVu remains read-only). Hardware faults, power loss, OS permission revocation, corrupted source files, or user Regex/template rules can permanently alter files. <strong>You are solely responsible for maintaining verified backups prior to batch operations.</strong>
+            <strong>Critical Storage Disclaimer:</strong> <strong>AeBRen</strong> performs direct in-place file renaming, moving, copying, and user-confirmed deletion on your storage (it never writes inside book metadata containers). <strong>BooKomX</strong> additionally performs directory restructuring, user-confirmed conflict overwriting, and binary/XML container writing (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, unencrypted AZW8/KFX, PDF, Markdown; DjVu remains read-only). Hardware faults, power loss, OS permission revocation, corrupted source files, or user template/Regex rules can permanently alter files. <strong>You are solely responsible for maintaining verified backups prior to batch operations.</strong>
           </div>
         </div>
 
         <div class="clause">
           <h3>7. Disclaimer of Warranties &amp; Limitation of Liability</h3>
           <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE&rdquo; WITHOUT WARRANTIES OF ANY KIND (EXPRESS, IMPLIED, OR STATUTORY), INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, DATA ACCURACY, OR NON-INFRINGEMENT.</p>
-          <p>IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, BOOKS, METADATA, OR PROFITS. THE DEVELOPER&#39;S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS SHALL NOT EXCEED THE AMOUNT ACTUALLY PAID BY YOU FOR THE SOFTWARE IN THE PRECEDING 12 MONTHS (OR ZERO / MINIMUM PERMITTED BY LAW FOR THE FREE EDITION).</p>
+          <p>IN NO EVENT SHALL THE DEVELOPER BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, BOOKS, METADATA, OR PROFITS. THE DEVELOPER&#39;S TOTAL AGGREGATE LIABILITY FOR ALL CLAIMS SHALL NOT EXCEED THE AMOUNT ACTUALLY PAID BY YOU FOR THE SOFTWARE IN THE PRECEDING 12 MONTHS (OR ZERO / MINIMUM PERMITTED BY LAW FOR THE FREE APPLICATION AEBREN).</p>
         </div>
 
         <div class="clause">
           <h3>8. Termination, Localizations &amp; Governing Interpretation</h3>
           <p>Breach of this Agreement (especially Section 4) immediately terminates your license without notice, requiring immediate uninstallation.</p>
-          <p><strong>Localization &amp; Machine Translation Notice:</strong> Official localizations maintained directly by the Developer are <strong>Ukrainian (<span class="mono">uk</span>)</strong>, <strong>Russian (<span class="mono">ru</span>)</strong>, <strong>English (US) (<span class="mono">en-US</span>)</strong>, and <strong>English (India) (<span class="mono">en-IN</span>)</strong>, as well as any future localization that explicitly credits a human translator author. All other 36 currently bundled localizations (Hindi, Tamil, Bengali, German, Spanish, French, Portuguese, Italian, Polish, Dutch, Czech, Slovak, Hungarian, Romanian, Greek, Bulgarian, Serbian, Croatian, Slovenian, Belarusian, Swedish, Norwegian Bokm&aring;l, Danish, Finnish, Lithuanian, Latvian, Estonian, Japanese, Simplified Chinese, Traditional Chinese, Turkish, Kazakh, Korean, Indonesian, Arabic [RTL], and Hebrew [RTL]) were created with the help of machine translation and may contain inaccuracies or errors. We sincerely apologize for any translation imperfections in those languages. Once a specific translator author is credited for a localization, it moves to the official list and no longer requires this disclaimer.</p>
+          <p><strong>Localization &amp; Machine Translation Notice:</strong> Official localizations maintained directly by the Developer are <strong>Ukrainian (<span class="mono">uk</span>)</strong>, <strong>Russian (<span class="mono">ru</span>)</strong>, <strong>English (US) (<span class="mono">en-US</span>)</strong>, and <strong>English (India) (<span class="mono">en-IN</span>)</strong>, as well as any future localization that explicitly credits a human translator author. All other 36 currently bundled localizations were created with the help of machine translation and may contain inaccuracies or errors. We sincerely apologize for any translation imperfections in those languages. Once a specific translator author is credited for a localization, it moves to the official list and no longer requires this disclaimer.</p>
         </div>
       </section>
     </article>
@@ -544,22 +555,22 @@
     <!-- ==================== RUSSIAN ==================== -->
     <article class="doc-article" data-lang="ru" hidden>
       <header class="doc-header">
-        <h1>Условия использования (EULA) и Политика конфиденциальности</h1>
+        <h1>Условия использования (EULA), Отказ от ответственности и Политика конфиденциальности</h1>
         <div class="doc-meta">
-          <span><strong>Приложение:</strong> #Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</span>
+          <span><strong>Линейка:</strong> #Gr3y e-Book Suite &mdash; AeBRen и BooKomX</span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Пакет:</strong> <span class="mono">com.aebren.app</span></span>
+          <span><strong>Пакеты:</strong> <span class="mono">com.aebren.app</span> и <span class="mono">com.bookomx.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Версия:</strong> <span class="mono">1.0.2</span></span>
+          <span><strong>Версия:</strong> <span class="mono">1.0.2 (Build 12)</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата вступления в силу:</strong> 22 ноября 2026 (обновлено 3 декабря 2026)</span>
+          <span><strong>Дата вступления в силу:</strong> 9 декабря 2026</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Разработчик:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
       </header>
 
       <div class="notice-box">
-        При наличии любых расхождений между переводами приоритет имеет английский текст соглашения в пределах, допускаемых применимым императивным законодательством.
+        Этот единый юридический документ охватывает оба отдельных Android-приложения разработчика #Gr3y: <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>) и <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>). При наличии любых расхождений между переводами приоритет имеет английский текст соглашения в пределах, допускаемых применимым императивным законодательством.
       </div>
 
       <section class="part-divider" data-part="privacy">
@@ -567,98 +578,103 @@
 
         <div class="clause">
           <h3>9. Локальная обработка данных (Local-First)</h3>
-          <p>Serhiy Yuzchyshyn (#Gr3y) уважает вашу приватность. AeBRen построено по строгому принципу <strong>Local-First</strong>: ваши электронные книги, структура папок, имена файлов, аннотации, обложки, текстовые слои и выделенные фрагменты страниц PDF/OCR обрабатываются <strong>локально на вашем устройстве</strong>.</p>
+          <p>Serhiy Yuzchyshyn (#Gr3y) уважает вашу приватность. Оба приложения &mdash; <strong>AeBRen</strong> и <strong>BooKomX</strong> &mdash; построены по строгому принципу <strong>Local-First</strong>: ваши электронные книги, структура папок, имена файлов, аннотации, обложки и (в BooKomX) выделенные фрагменты страниц PDF/OCR обрабатываются <strong>локально на вашем устройстве</strong>.</p>
           <p>Разработчик <strong>не</strong> требует регистрации аккаунтов, <strong>не</strong> ведёт облачных баз ваших библиотек и <strong>не</strong> передаёт содержимое ваших книг на собственные серверы.</p>
         </div>
 
         <div class="clause">
-          <h3>10. Разрешения устройства и локальное хранение настроек</h3>
+          <h3>10. Разрешения устройства, локальное хранилище и перенос шаблонов</h3>
           <ul>
-            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения тегов книг, локального вычисления SHA-256 при поиске точных дубликатов, переименования или перемещения файлов на месте, записи метаданных и обложек, работы с локальной Корзиной и сохранения экспортируемых настроек.</li>
-            <li><strong>Локальная Корзина (<span class="mono">.AeBRenTrash</span>):</strong> при выборе перемещения файлов и папок в встроенную Корзину (вместо немедленного удаления) они переносятся локально в скрытую папку <span class="mono">.AeBRenTrash</span> (с файлом <span class="mono">.nomedia</span>) на том же носителе и хранятся там до восстановления или очистки Корзины.</li>
-            <li><strong>Локальные настройки и аварийное резервирование:</strong> шаблоны, правила Regex, избранные папки, выбранная тема, язык интерфейса и защищённый подписью счётчик дневного лимита Free-режима хранятся локально на устройстве. Только при критическом сбое запуска, не позволяющем открыть интерфейс, Приложение сохраняет локальный файл восстановления (<span class="mono">AeBRen_emergency_settings_backup.json</span>) в папку «Загрузки» устройства.</li>
-            <li><strong>Локальная проверка целостности среды выполнения:</strong> для защиты от модификации и переупаковки AeBRen выполняет локальные проверки цифровой подписи и целостности исключительно в рамках собственного процесса на устройстве. Никакая системная телеметрия, карты памяти или диагностические данные этих проверок не собираются и не передаются за пределы устройства.</li>
+            <li><strong>Доступ к хранилищу (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> используется исключительно по инициативе Пользователя для обзора каталогов, чтения метаданных книг и переименования, копирования, перемещения или удаления файлов на месте (в AeBRen: прямое удаление с подтверждением; в BooKomX дополнительно: локальный расчёт SHA-256 для поиска дубликатов, запись метаданных и обложек внутрь книг, локальная Корзина и экспорт JSON).</li>
+            <li><strong>Локальный перенос шаблонов (<span class="mono">FreeSettingsProvider</span>):</strong> AeBRen предоставляет локальный Android <span class="mono">ContentProvider</span> только для чтения (<span class="mono">com.aebren.app.settings.provider</span>), содержащий исключительно неперсональные шаблоны переименования, пресеты и настройки интерфейса, чтобы при последующей установке <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>) на том же устройстве ваши шаблоны перенеслись автоматически в одно касание. Ни файлы книг, ни пути папок, ни личные данные не покидают устройство.</li>
+            <li><strong>Локальная Корзина (<span class="mono">.BooKomXTrash</span> &mdash; только в BooKomX):</strong> при перемещении файлов в Корзину в BooKomX они хранятся локально в скрытой папке <span class="mono">.BooKomXTrash</span> (с файлом <span class="mono">.nomedia</span>) на том же носителе до восстановления или очистки. AeBRen выполняет прямое удаление с явным подтверждением и не создаёт папку Корзины.</li>
+            <li><strong>Локальные настройки и аварийное резервирование:</strong> шаблоны, избранные папки, тема, язык и (в BooKomX) правила Regex хранятся локально на устройстве. Только при критическом сбое запуска может быть сохранён локальный файл восстановления (<span class="mono">AeBRen_emergency_settings_backup.json</span>) в папку «Загрузки».</li>
+            <li><strong>Открытие книг во внешнем просмотрщике (<span class="mono">FileProvider</span> и Android <span class="mono">&lt;queries&gt;</span>):</strong> при нажатии пользователем кнопки открытия книги во внешнем приложении выдаётся временный URI только для чтения одного файла через системный <span class="mono">FileProvider</span> и локально проверяется обработчик (<span class="mono">ACTION_VIEW</span>, <span class="mono">market://</span>, <span class="mono">https://</span>). Приложения <strong>не</strong> собирают и <strong>не</strong> передают список установленных программ.</li>
+            <li><strong>Локальная проверка целостности среды выполнения:</strong> для защиты от модификации и переупаковки приложения выполняют локальные проверки цифровой подписи и целостности исключительно в рамках собственного процесса на устройстве без сбора и передачи телеметрии.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>11. Сетевые запросы и сторонние сервисы</h3>
-          <p>Разрешение <span class="mono">INTERNET</span> используется строго для следующих целей:</p>
+          <h3>11. Сетевые запросы и сторонние сервисы (по каждому приложению)</h3>
+          <p>Разрешение <span class="mono">INTERNET</span> используется строго для следующих прозрачных целей:</p>
           <ul>
-            <li><strong>Поиск обложек и библиографических данных (по запросу Пользователя в Pro):</strong> поиск обложек открывает стандартный поисковый запрос во внешнем браузере устройства без фонового скачивания сторонних изображений внутри Приложения &mdash; в книгу встраиваются только изображения, выбранные вами локально с устройства. При нажатии поиска сведений об издании в помощнике метаданных отправляются только текстовые поисковые параметры (название, автор, ISBN, DOI или короткая библиографическая строка) к открытым библиографическим каталогам (Open Library, Crossref, Wikidata, а также Internet Archive, Library of Congress SRU, Deutsche Nationalbibliothek SRU, OpenAlex или настраиваемому SRU/OAI-PMH при наличии совместимого прокси). При запуске OCR фрагмента для языка, отсутствующего в кэше, Tesseract.js может загрузить языковой пакет по запросу.</li>
-            <li><strong>Реклама только в бесплатном режиме (Google AdMob и UMP):</strong> в бесплатном режиме <span class="mono">com.aebren.app</span> использует <strong>Google Mobile Ads SDK (AdMob)</strong> и <strong>Google User Messaging Platform (UMP) SDK</strong> для показа баннеров и межстраничных объявлений и управления региональным согласием (GDPR/CCPA). Google может обрабатывать рекламный идентификатор (Advertising ID), примерное местоположение по IP-адресу, диагностику и события взаимодействия с рекламой согласно <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Политике конфиденциальности Google</a> и вашим настройкам согласия. При активации Pro-доступа через Google Play Billing показ и запросы рекламы отключаются.</li>
+            <li><strong>Реклама только в AeBRen (<span class="mono">com.aebren.app</span>) &mdash; Google AdMob и UMP:</strong> AeBRen бесплатно и без дневных лимитов переименования финансируется рекламой (нижний баннер и редкие межстраничные объявления раз в несколько операций). Используются <strong>Google Mobile Ads SDK (AdMob)</strong> и <strong>Google User Messaging Platform (UMP) SDK</strong> для показа объявлений и управления согласием (GDPR/CCPA). Google может обрабатывать рекламный идентификатор (Advertising ID), примерное местоположение по IP, диагностику и взаимодействия с рекламой согласно <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Политике конфиденциальности Google</a> и вашим настройкам согласия.</li>
+            <li><strong>Полное отсутствие рекламы в BooKomX (<span class="mono">com.bookomx.app</span>):</strong> BooKomX <strong>не</strong> содержит рекламных SDK, рекламного трекинга и сбора Advertising ID.</li>
+            <li><strong>Поиск обложек и каталогов по запросу Пользователя (только BooKomX):</strong> поиск обложек открывает стандартный поисковый запрос во внешнем браузере без скачивания изображений внутри приложения &mdash; встраиваются только локально выбранные файлы. При библиографическом поиске в помощнике метаданных отправляются только поисковые параметры (название, автор, ISBN, DOI) к открытым каталогам (Open Library, Crossref, Wikidata, Archive.org, SRU, OpenAlex). При запуске OCR фрагмента Tesseract.js может загрузить недостающий языковой пакет по запросу.</li>
+            <li><strong>Подписки и пожизненная лицензия (только BooKomX <span class="mono">com.bookomx.app</span> &mdash; Google Play Billing):</strong> BooKomX использует официальную библиотеку <strong>Google Play Billing Library</strong> (<span class="mono">com.android.billingclient:billing-ktx</span>) для оформления автопродлеваемой подписки (<span class="mono">bookomx_subscription</span>) и разовой пожизненной лицензии (<span class="mono">bookomx_lifetime</span>), проверки и восстановления покупок. Все платежи, продления, отмены и возвраты обрабатываются исключительно через Google Play; Разработчик не получает и не хранит данные банковских карт.</li>
+            <li><strong>Проверка обновлений приложения (Google Play In-App Updates):</strong> на устройствах с установкой через Google Play используется <strong>Google Play In-App Updates SDK</strong> (<span class="mono">com.google.android.play:app-update</span>) для проверки новой версии и делегирования обновления сервису Google Play.</li>
           </ul>
         </div>
 
         <div class="clause">
           <h3>12. Хранение данных, защита детей и контакты</h3>
           <ul>
-            <li><strong>Удаление данных:</strong> поскольку Разработчик не хранит персональные данные на серверах, очистка данных приложения или его удаление полностью удаляет все локальные настройки и счётчики с устройства (кроме файлов, сохранённых вами в папку «Загрузки», а также неочищенных папок <span class="mono">.AeBRenTrash</span> на общих и внешних носителях, которые Android не удаляет автоматически при деинсталляции &mdash; очистите Корзину перед удалением программы либо удалите <span class="mono">.AeBRenTrash</span> вручную).</li>
-            <li><strong>Конфиденциальность детей:</strong> Приложение не предназначено для детей младше 13 лет (или иного минимального возраста цифрового согласия по закону вашей страны), и Разработчик сознательно не собирает их данные.</li>
-            <li><strong>Обновления и связь с разработчиком:</strong> актуальная редакция Соглашения всегда доступна в меню «О приложении» и на этой странице. По вопросам лицензирования, авторских прав и конфиденциальности обращайтесь: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
+            <li><strong>Удаление данных:</strong> поскольку централизованные серверные базы отсутствуют, очистка данных или удаление AeBRen / BooKomX полностью удаляет все локальные настройки с устройства (кроме файлов, экспортированных вами в «Загрузки», и неочищенных папок <span class="mono">.BooKomXTrash</span> в BooKomX на внешних носителях &mdash; очистите Корзину перед удалением либо удалите <span class="mono">.BooKomXTrash</span> вручную).</li>
+            <li><strong>Конфиденциальность детей:</strong> приложения не предназначены для детей младше 13 лет (или возраста цифрового согласия по закону вашей страны), и Разработчик сознательно не собирает их данные.</li>
+            <li><strong>Обновления и связь:</strong> актуальная редакция всегда доступна в меню «О приложении» обоих приложений и на этой странице. Контакты: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
         </div>
       </section>
 
       <section class="part-divider" data-part="eula">
-        <h2 class="part-title">Часть I &middot; Лицензионное соглашение (EULA) и Условия использования</h2>
+        <h2 class="part-title">Часть I &middot; Лицензионное соглашение (EULA) и Отказ от ответственности</h2>
 
         <div class="clause">
           <h3>1. Стороны, предмет и принятие условий</h3>
-          <p>Настоящий единый документ &mdash; Лицензионное соглашение с конечным пользователем (EULA), Условия использования и Политика конфиденциальности («Соглашение») &mdash; является юридически обязывающим договором между вами («Пользователь») и разработчиком <strong>Serhiy Yuzchyshyn</strong>, выступающим под псевдонимом <strong>#Gr3y</strong> («Разработчик», <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>).</p>
-          <p>Соглашение регулирует загрузку, установку, запуск и использование <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>), включая бесплатный режим и опциональный Pro-доступ, а также всех нативных библиотек, документации и обновлений («Приложение»). Устанавливая или используя Приложение, вы подтверждаете дееспособность (или согласие законных представителей) и безоговорочно принимаете эти условия.</p>
+          <p>Настоящий единый документ &mdash; Лицензионное соглашение (EULA), Отказ от ответственности и Политика конфиденциальности («Соглашение») &mdash; является юридически обязывающим договором между вами («Пользователь») и разработчиком <strong>Serhiy Yuzchyshyn</strong>, выступающим под брендом <strong>#Gr3y</strong> («Разработчик», <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>).</p>
+          <p>Соглашение регулирует загрузку, установку и использование обоих отдельных Android-приложений линейки <strong>#Gr3y e-Book Suite</strong>: <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>) и <strong>#Gr3y&#39;s BooKomX &mdash; Book Kommander eXtended</strong> (<span class="mono">com.bookomx.app</span>), включая все нативные библиотеки, ресурсы, документацию и обновления («ПО»). Устанавливая или используя любое из приложений, вы подтверждаете дееспособность (или согласие законных представителей) и безоговорочно принимаете эти условия.</p>
         </div>
 
         <div class="clause">
           <h3>2. Предоставление ограниченной лицензии</h3>
-          <p>При соблюдении всех положений Соглашения Разработчик предоставляет вам ограниченную, неисключительную, непередаваемую, не подлежащую сублицензированию и отзывную лицензию на использование Приложения исключительно для личной или внутренней каталогизации электронных книг на принадлежащих вам устройствах Android. Приложение предоставляется по лицензии, а не продаётся.</p>
+          <p>При соблюдении всех положений Соглашения Разработчик предоставляет вам ограниченную, неисключительную, непередаваемую, не подлежащую сублицензированию и отзывную лицензию на использование ПО исключительно для личной или внутренней каталогизации электронных книг на принадлежащих вам устройствах Android. ПО предоставляется по лицензии, а не продаётся.</p>
         </div>
 
         <div class="clause">
           <h3>3. Интеллектуальная собственность и сторонние компоненты</h3>
-          <p>Исключительные права на оригинальные компоненты Приложения, созданные Разработчиком &mdash; оригинальный код TypeScript/JavaScript, собственные нативные модули C++/JNI, логику проверки целостности, стили оформления Soft-Touch UI/UX, оригинальные иконки приложения, логотипы и обозначения (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>, <span class="mono">Advanced eBook ReNamer</span>), движок условных формул <span class="mono">if()</span>, парсеры форматов, модули записи метаданных и документацию, <strong>за прямым исключением всех сторонних библиотек, фреймворков, наборов UI-иконок и SDK</strong> &mdash; принадлежат исключительно <strong>Serhiy Yuzchyshyn (#Gr3y)</strong>.</p>
-          <p>Сторонние компоненты с открытым исходным кодом и SDK не включаются в копирайт Разработчика и остаются собственностью их правообладателей по своим лицензиям: React и React DOM (MIT), Capacitor (MIT), Tailwind CSS (MIT), Motion (MIT), PDF.js (Apache-2.0), Tesseract.js (Apache-2.0), JSZip (используется строго по лицензии MIT), pdf-lib (MIT), Lucide Icons (ISC), AndroidX и Kotlin stdlib (Apache-2.0), zlib (zlib License), а в бесплатном режиме &mdash; Google Mobile Ads SDK и Google UMP SDK (условия Google APIs).</p>
+          <p>Исключительные права на оригинальные компоненты ПО, созданные Разработчиком &mdash; оригинальный код TypeScript/JavaScript, собственные нативные модули C++/JNI, логику проверки целостности, стили оформления Soft-Touch и E-Ink, оригинальные иконки, логотипы и обозначения (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>, <span class="mono">Advanced eBook ReNamer</span>, <span class="mono">BooKomX</span>, <span class="mono">Book Kommander eXtended</span>), движок условных формул <span class="mono">if()</span>, парсеры форматов, модули записи метаданных и документацию, <strong>за прямым исключением всех сторонних библиотек, фреймворков, наборов UI-иконок и SDK</strong> &mdash; принадлежат исключительно <strong>Serhiy Yuzchyshyn (#Gr3y)</strong>.</p>
+          <p>Сторонние компоненты с открытым исходным кодом и SDK остаются собственностью их правообладателей по своим лицензиям: React и React DOM (MIT), Capacitor (MIT), Tailwind CSS (MIT), Motion (MIT), PDF.js (Apache-2.0), Tesseract.js <em>(BooKomX, Apache-2.0)</em>, JSZip (MIT), pako (MIT и Zlib), pdf-lib <em>(BooKomX, MIT)</em>, DOMPurify <em>(BooKomX, Apache-2.0)</em>, markdown-it <em>(BooKomX, MIT)</em>, Lucide Icons (ISC), AndroidX и Kotlin stdlib (Apache-2.0), zlib (zlib License), Google Play In-App Updates SDK (условия Google APIs), Google Play Billing Library <em>(BooKomX <span class="mono">com.bookomx.app</span>)</em>, а в <strong>AeBRen (<span class="mono">com.aebren.app</span>)</strong> &mdash; Google Mobile Ads SDK и Google UMP SDK (условия Google APIs). Полные тексты лицензий доступны в <span class="mono">THIRD_PARTY_NOTICES.md</span> и в разделе «О приложении &rarr; Условия и политика &rarr; Открытые лицензии».</p>
         </div>
 
         <div class="clause">
-          <h3>4. Защита от взлома, модификации и обхода ограничений</h3>
+          <h3>4. Защита от взлома, модификации и обхода рекламы</h3>
           <p>Пользователю строго <strong>запрещается</strong> прямо или косвенно:</p>
           <ul>
-            <li>Декомпилировать, дизассемблировать, подвергать обратному инжинирингу, расшифровывать или извлекать исходный код, обфусцированную логику, криптографические ключи и отпечатки подписи (кроме случаев, прямо разрешённых императивным законом после письменного уведомления Разработчика).</li>
+            <li>Декомпилировать, дизассемблировать, подвергать обратному инжинирингу, расшифровывать или извлекать исходный код, обфусцированную логику, ключи и отпечатки подписи (кроме случаев, прямо разрешённых императивным законом после письменного уведомления Разработчика).</li>
             <li>Модифицировать, патчить, переподписывать, перепаковывать, клонировать или распространять APK/AAB, байткод DEX, веб-ресурсы или библиотеки <span class="mono">.so</span>.</li>
-            <li>Обходить, отключать, подделывать или взламывать суточный лимит бесплатной версии (20 переименований в день), проверку редакции, проверку цифровой подписи или ограничения Pro-функций.</li>
-            <li>Использовать блокировщики рекламы, модифицированные файлы <span class="mono">hosts</span>, Private DNS с фильтрацией рекламы, VPN-блокировщики или пропатченные сборки для подавления показа рекламы Google AdMob в бесплатной версии. Приложение вправе проверять готовность рекламной монетизации и блокировать выполнение операций при обнаружении вмешательства.</li>
-            <li>Сдавать в аренду, продавать, перепродавать, сублицензировать или коммерчески эксплуатировать Приложение как конкурирующий сервис без письменного разрешения Разработчика.</li>
+            <li>Обходить, отключать или подделывать проверку цифровой подписи, целостности пакета или лицензии.</li>
+            <li>Использовать блокировщики рекламы, модифицированные файлы <span class="mono">hosts</span>, Private DNS с фильтрацией рекламы, VPN-блокировщики или пропатченные сборки для подавления рекламы Google AdMob в <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>). Приложение вправе проверять готовность рекламной монетизации и блокировать пакетные операции при обнаружении вмешательства.</li>
+            <li>Сдавать в аренду, продавать, перепродавать, сублицензировать или коммерчески эксплуатировать ПО как конкурирующий продукт без письменного разрешения Разработчика.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>5. Бесплатная (Free) и Pro-версия: подписка, пожизненный доступ и обновления</h3>
+          <h3>5. Два отдельных приложения: AeBRen (Free) и BooKomX (флагман)</h3>
           <ul>
-            <li><strong>Бесплатный режим (<span class="mono">com.aebren.app</span>):</strong> поддержка рекламы Google AdMob, дневной лимит 20 переименований, светлые темы Soft-Touch, встроенный файл-менеджер, локальный поиск точных дубликатов (SHA-256), Корзина, редактор метаданных, базовые теги шаблона и создание папок только по автору (<span class="mono">{authors}</span>).</li>
-            <li><strong>Pro-доступ (через Google Play Billing внутри <span class="mono">com.aebren.app</span>):</strong> одноразовая оплата пожизненного доступа и/или возобновляемая подписка (месячная или годовая с автопродлением до отмены в настройках Google Play); отключает рекламу и лимиты, открывает все тёмные и светлые темы, расширенные теги, расширенную автосортировку по папкам (серия, год, издательство, переводчик, произвольные каталоги), помощник разбора книг и PDF (текстовое/графическое выделение, OCR фрагмента, открытые каталоги), поиск/замену обложек и экспорт/импорт настроек JSON.</li>
-            <li>Оплата, продление, отмена, налоги и возврат средств осуществляются исключительно через Google Play. Разработчик не собирает и не хранит платёжные данные Пользователя.</li>
+            <li><strong>AeBRen (<span class="mono">com.aebren.app</span> &mdash; бесплатное, с рекламой):</strong> бесплатная утилита с <strong>безлимитным</strong> пакетным переименованием (без дневных ограничений), поддерживаемая рекламой Google AdMob (нижний баннер и периодический полноэкранный показ раз в несколько операций). Включает офлайн файл-менеджер (просмотр, копирование/перемещение, прямое удаление с подтверждением, избранное, быстрый фильтр), 6 основных тегов шаблона (<span class="mono">{authors}</span>, <span class="mono">{title}</span>, <span class="mono">{series}</span>, <span class="mono">{series_num}</span>, <span class="mono">{year}</span>, <span class="mono">{ext}</span>) с условными формулами <span class="mono">if()</span>, просмотр метаданных/обложек (только чтение) и ручное переименование имени файла, светлые темы «Фарфор» и E-Ink, открытие во внешнем просмотрщике и локальный <span class="mono">FreeSettingsProvider</span> для переноса шаблонов. Форматы: FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, <span class="mono">*.zip</span>. Внутренних подписок нет.</li>
+            <li><strong>BooKomX (<span class="mono">com.bookomx.app</span> &mdash; отдельное флагманское приложение без рекламы, проходит тестирование):</strong> самостоятельное приложение без какой-либо рекламы. Добавляет прямое редактирование встроенных метаданных и обложек, офлайн OCR и поиск по библиографическим каталогам, встроенную читалку, двухпанельный режим планшета, поиск дубликатов (SHA-256), локальную Корзину (<span class="mono">.BooKomXTrash</span>), расширенный поиск по 14 полям, Drag &amp; Drop, автосортировку по дереву папок, расширенные теги, Regex-мастерскую, резервное копирование JSON, тёмные темы и Green Metal, пакеты иконок, поддержку Markdown (YAML) и перенос шаблонов из AeBRen в 1 касание.</li>
+            <li>Если после релиза BooKomX распространяется на платной основе, оплата, налоги и возвраты обрабатываются исключительно площадкой распространения (например, Google Play). Разработчик не собирает платёжные данные.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>6. Файлы пользователя, DRM и ответственность за резервные копии</h3>
-          <p>Пользователь гарантирует наличие законных прав на все обрабатываемые файлы. Приложение <strong>не</strong> предназначено для обхода или снятия DRM-защиты: защищённые DRM файлы пропускаются или остаются в режиме «только чтение».</p>
+          <h3>6. Файлы пользователя, DRM и отказ от ответственности за резервные копии</h3>
+          <p>Пользователь гарантирует наличие законных прав на все обрабатываемые файлы. Ни AeBRen, ни BooKomX <strong>никогда</strong> не обходят и не снимают DRM-защиту: защищённые файлы пропускаются или остаются в режиме «только чтение».</p>
           <div class="warn-box">
-            <strong>Важное предупреждение о работе с памятью:</strong> AeBRen выполняет прямое переименование файлов и папок на месте, перезапись при разрешении конфликтов (по выбору Пользователя) и модификацию внутренних контейнеров метаданных (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, незашифрованных AZW8/KFX, PDF, Markdown; DjVu остаётся только для чтения). Сбои накопителя, отключение питания, отзыв разрешений ОС, повреждённые файлы или ошибки в пользовательских правилах RegEx/шаблонах могут необратимо изменить данные. <strong>Вы несёте исключительную ответственность за создание резервных копий перед пакетными операциями.</strong>
+            <strong>Важное предупреждение о работе с памятью:</strong> <strong>AeBRen</strong> выполняет прямое переименование, перемещение, копирование и подтверждённое пользователем удаление файлов (внутренние контейнеры метаданных книг не изменяются). <strong>BooKomX</strong> дополнительно выполняет перестройку каталогов, перезапись при разрешении конфликтов и модификацию контейнеров метаданных (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, незашифрованных AZW8/KFX, PDF, Markdown; DjVu остаётся только для чтения). Сбои накопителя, отключение питания, отзыв разрешений ОС, повреждённые файлы или ошибки пользовательских правил могут необратимо изменить данные. <strong>Вы несёте исключительную ответственность за создание резервных копий перед пакетными операциями.</strong>
           </div>
         </div>
 
         <div class="clause">
           <h3>7. Отказ от гарантий и ограничение ответственности</h3>
-          <p>В МАКСИМАЛЬНОЙ СТЕПЕНИ, ДОПУСКАЕМОЙ ЗАКОНОМ, ПРИЛОЖЕНИЕ ПРЕДОСТАВЛЯЕТСЯ НА УСЛОВИЯХ «КАК ЕСТЬ» (AS IS) И «ПО МЕРЕ ДОСТУПНОСТИ» (AS AVAILABLE) БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ.</p>
-          <p>РАЗРАБОТЧИК НЕ НЕСЁТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ КОСВЕННЫЕ, СЛУЧАЙНЫЕ, ШТРАФНЫЕ ИЛИ ПОСЛЕДУЮЩИЕ УБЫТКИ, УТЕРЮ ФАЙЛОВ, МЕТАДАННЫХ ИЛИ ПРИБЫЛИ. СОВОКУПНАЯ ОТВЕТСТВЕННОСТЬ РАЗРАБОТЧИКА ОГРАНИЧИВАЕТСЯ СУММОЙ, ФАКТИЧЕСКИ УПЛАЧЕННОЙ ВАМИ ЗА ПРИЛОЖЕНИЕ В ТЕЧЕНИЕ ПОСЛЕДНИХ 12 МЕСЯЦЕВ (ДЛЯ БЕСПЛАТНОЙ ВЕРСИИ &mdash; НУЛЕМ ЛИБО МИНИМАЛЬНО ДОПУСТИМЫМ ЗАКОНОМ ПРЕДЕЛОМ).</p>
+          <p>В МАКСИМАЛЬНОЙ СТЕПЕНИ, ДОПУСКАЕМОЙ ЗАКОНОМ, ПО ПРЕДОСТАВЛЯЕТСЯ НА УСЛОВИЯХ «КАК ЕСТЬ» (AS IS) И «ПО МЕРЕ ДОСТУПНОСТИ» (AS AVAILABLE) БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ.</p>
+          <p>РАЗРАБОТЧИК НЕ НЕСЁТ ОТВЕТСТВЕННОСТИ ЗА ЛЮБЫЕ КОСВЕННЫЕ, СЛУЧАЙНЫЕ, ШТРАФНЫЕ ИЛИ ПОСЛЕДУЮЩИЕ УБЫТКИ, УТЕРЮ ФАЙЛОВ, МЕТАДАННЫХ ИЛИ ПРИБЫЛИ. СОВОКУПНАЯ ОТВЕТСТВЕННОСТЬ РАЗРАБОТЧИКА ОГРАНИЧИВАЕТСЯ СУММОЙ, ФАКТИЧЕСКИ УПЛАЧЕННОЙ ВАМИ ЗА ПО В ТЕЧЕНИЕ ПОСЛЕДНИХ 12 МЕСЯЦЕВ (ДЛЯ БЕСПЛАТНОГО AEBREN &mdash; НУЛЁМ ЛИБО МИНИМАЛЬНО ДОПУСТИМЫМ ЗАКОНОМ ПРЕДЕЛОМ).</p>
         </div>
 
         <div class="clause">
           <h3>8. Прекращение действия и уведомление о локализациях</h3>
-          <p>При нарушении условий Соглашения (особенно раздела 4) лицензия немедленно прекращается без уведомления, и все копии Приложения подлежат удалению.</p>
-          <p><strong>О локализациях и машинном переводе:</strong> официальными локализациями, поддерживаемыми непосредственно Разработчиком, являются <strong>украинская (<span class="mono">uk</span>)</strong>, <strong>русская (<span class="mono">ru</span>)</strong>, <strong>английская США (<span class="mono">en-US</span>)</strong> и <strong>английская Индии (<span class="mono">en-IN</span>)</strong>, а также любая будущая локализация с указанием конкретного автора перевода. Остальные 36 встроенных локализаций (хинди, тамильский, бенгальский, немецкий, испанский, французский, португальский, итальянский, польский, нидерландский, чешский, словацкий, венгерский, румынский, греческий, болгарский, сербский, хорватский, словенский, белорусский, шведский, норвежский букмол, датский, финский, литовский, латышский, эстонский, японский, китайский упрощённый и традиционный, турецкий, казахский, корейский, индонезийский, арабский [RTL] и иврит [RTL]) созданы с помощью машинного перевода и могут содержать неточности или ошибки &mdash; мы приносим извинения за возможные огрехи перевода.</p>
+          <p>При нарушении условий Соглашения (особенно раздела 4) лицензия немедленно прекращается без уведомления, и все копии ПО подлежат удалению.</p>
+          <p><strong>О локализациях и машинном переводе:</strong> официальными локализациями, поддерживаемыми непосредственно Разработчиком, являются <strong>украинская (<span class="mono">uk</span>)</strong>, <strong>русская (<span class="mono">ru</span>)</strong>, <strong>английская США (<span class="mono">en-US</span>)</strong> и <strong>английская Индии (<span class="mono">en-IN</span>)</strong>, а также любая будущая локализация с указанием конкретного автора перевода. Остальные 36 встроенных локализаций созданы с помощью машинного перевода и могут содержать неточности &mdash; мы приносим извинения за возможные огрехи перевода.</p>
         </div>
       </section>
     </article>
@@ -666,22 +682,22 @@
     <!-- ==================== UKRAINIAN ==================== -->
     <article class="doc-article" data-lang="uk" hidden>
       <header class="doc-header">
-        <h1>Умови використання (EULA) та Політика конфіденційності</h1>
+        <h1>Умови використання (EULA), Відмова від відповідальності та Політика конфіденційності</h1>
         <div class="doc-meta">
-          <span><strong>Застосунок:</strong> #Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</span>
+          <span><strong>Лінійка:</strong> #Gr3y e-Book Suite &mdash; AeBRen і BooKomX</span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Пакет:</strong> <span class="mono">com.aebren.app</span></span>
+          <span><strong>Пакети:</strong> <span class="mono">com.aebren.app</span> і <span class="mono">com.bookomx.app</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Версія:</strong> <span class="mono">1.0.2</span></span>
+          <span><strong>Версія:</strong> <span class="mono">1.0.2 (Build 12)</span></span>
           <span aria-hidden="true">&middot;</span>
-          <span><strong>Дата набуття чинності:</strong> 22 листопада 2026 (оновлено 3 грудня 2026)</span>
+          <span><strong>Дата набуття чинності:</strong> 9 грудня 2026</span>
           <span aria-hidden="true">&middot;</span>
           <span><strong>Розробник:</strong> Serhiy Yuzchyshyn (#Gr3y) &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></span>
         </div>
       </header>
 
       <div class="notice-box">
-        У разі розбіжностей між перекладами переважну силу має англомовний текст у межах, дозволених чинним імперативним законодавством.
+        Цей єдиний юридичний документ охоплює обидва окремі Android-застосунки розробника #Gr3y: <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>) і <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>). У разі розбіжностей між перекладами переважну силу має англомовний текст у межах, дозволених чинним імперативним законодавством.
       </div>
 
       <section class="part-divider" data-part="privacy">
@@ -689,98 +705,103 @@
 
         <div class="clause">
           <h3>9. Локальна обробка даних (Local-First)</h3>
-          <p>Serhiy Yuzchyshyn (#Gr3y) поважає вашу приватність. AeBRen працює за суворим принципом <strong>Local-First</strong>: ваші книги, імена файлів, теки, анотації, обкладинки й вибрані фрагменти PDF/OCR обробляються <strong>локально на вашому пристрої</strong>.</p>
+          <p>Serhiy Yuzchyshyn (#Gr3y) поважає вашу приватність. Обидва застосунки &mdash; <strong>AeBRen</strong> і <strong>BooKomX</strong> &mdash; працюють за суворим принципом <strong>Local-First</strong>: ваші книги, імена файлів, теки, анотації, обкладинки та (у BooKomX) вибрані фрагменти PDF/OCR обробляються <strong>локально на вашому пристрої</strong>.</p>
           <p>Розробник <strong>не</strong> створює облікових записів, <strong>не</strong> вимагає реєстрації та <strong>не</strong> завантажує вашу бібліотеку на власні сервери.</p>
         </div>
 
         <div class="clause">
-          <h3>10. Дозволи пристрою та локальні дані</h3>
+          <h3>10. Дозволи пристрою, локальні дані та перенесення шаблонів</h3>
           <ul>
-            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання тегів, локального обчислення SHA-256 під час пошуку точних дублікатів, перейменування або переміщення файлів на місці, запису метаданих/обкладинок, роботи з локальним Кошиком і збереження експортованих налаштувань.</li>
-            <li><strong>Локальний Кошик (<span class="mono">.AeBRenTrash</span>):</strong> під час переміщення файлів або тек до вбудованого Кошика (замість безповоротного видалення) вони зберігаються локально в прихованій теці <span class="mono">.AeBRenTrash</span> (із маркером <span class="mono">.nomedia</span>) на тому самому носії до відновлення або очищення Кошика.</li>
-            <li><strong>Локальні налаштування та аварійний бекап:</strong> шаблони, правила Regex, обрані теки, тема, мова й підписаний лічильник денного ліміту Free зберігаються локально на пристрої. Лише при критичному збої запуску файл відновлення налаштувань (<span class="mono">AeBRen_emergency_settings_backup.json</span>) може бути локально збережений у теку «Завантаження».</li>
-            <li><strong>Локальна перевірка цілісності середовища виконання:</strong> для захисту від модифікації та перепакування AeBRen виконує перевірки цифрового підпису й цілісності виключно локально в межах власного процесу на пристрої без збору чи передавання будь-якої системної телеметрії.</li>
+            <li><strong>Доступ до сховища (<span class="mono">READ_EXTERNAL_STORAGE</span>, <span class="mono">WRITE_EXTERNAL_STORAGE</span>, <span class="mono">MANAGE_EXTERNAL_STORAGE</span> / Android SAF):</strong> використовується виключно за командою Користувача для перегляду тек, читання метаданих і перейменування, копіювання, переміщення чи видалення файлів на місці (в AeBRen: пряме видалення з підтвердженням; у BooKomX додатково: локальне обчислення SHA-256 для пошуку дублікатів, запис метаданих і обкладинок, локальний Кошик та експорт JSON).</li>
+            <li><strong>Локальне перенесення шаблонів (<span class="mono">FreeSettingsProvider</span>):</strong> AeBRen надає локальний Android <span class="mono">ContentProvider</span> лише для читання (<span class="mono">com.aebren.app.settings.provider</span>), що містить виключно неперсональні шаблони перейменування, пресети й налаштування інтерфейсу, аби під час встановлення <strong>BooKomX</strong> (<span class="mono">com.bookomx.app</span>) на тому самому пристрої ваші шаблони перенеслися локально в один дотик. Файли книг і особисті дані ніколи не покидають пристрій.</li>
+            <li><strong>Локальний Кошик (<span class="mono">.BooKomXTrash</span> &mdash; лише у BooKomX):</strong> у BooKomX переміщені до Кошика файли зберігаються локально у прихованій теці <span class="mono">.BooKomXTrash</span> (із маркером <span class="mono">.nomedia</span>) на тому самому носії до відновлення або очищення. AeBRen виконує пряме видалення з підтвердженням і не створює теку Кошика.</li>
+            <li><strong>Локальні налаштування та аварійний бекап:</strong> шаблони, обрані теки, тема, мова та (у BooKomX) правила Regex зберігаються локально. Лише при критичному збої запуску може бути збережений локальний файл відновлення (<span class="mono">AeBRen_emergency_settings_backup.json</span>) у теку «Завантаження».</li>
+            <li><strong>Відкриття книг у зовнішньому переглядачі (<span class="mono">FileProvider</span> та Android <span class="mono">&lt;queries&gt;</span>):</strong> за явним натисканням Користувача надається тимчасовий URI лише для читання одного обраного файлу через системний <span class="mono">FileProvider</span> і локально перевіряються сумісні обробники (<span class="mono">ACTION_VIEW</span>, <span class="mono">market://</span>, <span class="mono">https://</span>). Жоден із застосунків <strong>не</strong> збирає й <strong>не</strong> передає список встановлених програм.</li>
+            <li><strong>Локальна перевірка цілісності середовища виконання:</strong> перевірки цифрового підпису й цілісності виконуються виключно локально в межах власного процесу без збору чи передавання системної телеметрії.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>11. Інтернет і сторонні сервіси</h3>
+          <h3>11. Інтернет і сторонні сервіси (для кожного застосунку)</h3>
           <p>Дозвіл <span class="mono">INTERNET</span> використовується суворо для таких прозорих цілей:</p>
           <ul>
-            <li><strong>Пошук обкладинок і відкритих каталогів (за запитом Користувача у Pro):</strong> пошук обкладинок відкриває стандартні посилання у зовнішньому браузері пристрою без фонового завантаження сторонніх зображень у Застосунку &mdash; в книгу додаються лише файли, обрані вами локально. Під час бібліографічного пошуку в помічнику метаданих передаються лише текстові параметри (назва, автор, ISBN, DOI або коротке цитування) до публічних каталогів (Open Library, Crossref, Wikidata, а також Internet Archive, Library of Congress SRU, Deutsche Nationalbibliothek SRU, OpenAlex або власного шлюзу SRU/OAI-PMH за наявності сумісного проксі). Під час OCR фрагмента Tesseract.js за потреби завантажує відсутній мовний пакет.</li>
-            <li><strong>Реклама лише у безкоштовному режимі (Google AdMob та UMP):</strong> у режимі Free пакет <span class="mono">com.aebren.app</span> використовує <strong>Google Mobile Ads SDK (AdMob)</strong> і <strong>Google User Messaging Platform (UMP) SDK</strong> для показу реклами та керування регіональною згодою (GDPR/CCPA). Google може обробляти рекламний ID, приблизне розташування за IP, діагностику та взаємодії з рекламою згідно з <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Політикою конфіденційності Google</a> та налаштуваннями згоди. Після розблокування Pro через Google Play Billing показ і запити реклами вимикаються.</li>
+            <li><strong>Реклама лише в AeBRen (<span class="mono">com.aebren.app</span>) &mdash; Google AdMob та UMP:</strong> AeBRen є безкоштовним із безлімітним пакетним перейменуванням і підтримується рекламою (нижній банер та періодичні міжсторінкові покази раз на кілька операцій). Інтегровано <strong>Google Mobile Ads SDK (AdMob)</strong> і <strong>Google User Messaging Platform (UMP) SDK</strong> для показу оголошень і керування згодою (GDPR/CCPA). Google може обробляти рекламний ID, приблизне розташування за IP, діагностику та взаємодії з рекламою згідно з <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Політикою конфіденційності Google</a> та налаштуваннями згоди.</li>
+            <li><strong>Повна відсутність реклами у BooKomX (<span class="mono">com.bookomx.app</span>):</strong> BooKomX <strong>не</strong> містить жодних рекламних SDK, рекламного трекінгу чи збору Advertising ID.</li>
+            <li><strong>Пошук обкладинок і відкритих каталогів (лише у BooKomX):</strong> пошук обкладинок відкриває стандартні посилання у зовнішньому браузері без фонового завантаження зображень &mdash; у книгу вбудовуються лише файли, обрані локально. Під час бібліографічного пошуку передаються лише текстові параметри (назва, автор, ISBN, DOI) до відкритих каталогів (Open Library, Crossref, Wikidata, Archive.org, SRU, OpenAlex). Під час OCR фрагмента Tesseract.js за потреби завантажує відсутній мовний пакет.</li>
+            <li><strong>Підписки та довічна ліцензія (лише BooKomX <span class="mono">com.bookomx.app</span> &mdash; Google Play Billing):</strong> BooKomX використовує офіційну бібліотеку <strong>Google Play Billing Library</strong> (<span class="mono">com.android.billingclient:billing-ktx</span>) для оформлення автопоновлюваної підписки (<span class="mono">bookomx_subscription</span>) та одноразової довічної ліцензії (<span class="mono">bookomx_lifetime</span>), перевірки й відновлення покупок. Усі платежі, поновлення, скасування та повернення коштів обробляються виключно через Google Play; Розробник не отримує й не зберігає дані платіжних карток.</li>
+            <li><strong>Перевірка оновлень застосунку (Google Play In-App Updates):</strong> на пристроях із встановленням через Google Play використовується <strong>Google Play In-App Updates SDK</strong> (<span class="mono">com.google.android.play:app-update</span>) для перевірки новішої версії та делегування завантаження оновлення сервісу Google Play.</li>
           </ul>
         </div>
 
         <div class="clause">
           <h3>12. Видалення даних, захист дітей і контакти</h3>
           <ul>
-            <li><strong>Зберігання та видалення:</strong> оскільки централізовані бази користувачів відсутні, очищення даних або видалення Застосунку повністю прибирає всі локальні налаштування й лічильники з пристрою (крім файлів, збережених вами у «Завантаження», а також неочищених тек <span class="mono">.AeBRenTrash</span> на спільних чи зовнішніх носіях, які Android не видаляє автоматично під час деінсталяції &mdash; очистіть Кошик перед видаленням програми або видаліть <span class="mono">.AeBRenTrash</span> вручну).</li>
-            <li><strong>Конфіденційність дітей:</strong> Застосунок не призначений для дітей до 13 років (або відповідного віку цифрової згоди у вашій країні), і Розробник свідомо не збирає їхні дані.</li>
+            <li><strong>Зберігання та видалення:</strong> оскільки централізовані бази користувачів відсутні, очищення даних або видалення AeBRen чи BooKomX повністю прибирає всі локальні налаштування з пристрою (крім файлів, збережених у «Завантаження», і неочищених тек <span class="mono">.BooKomXTrash</span> у BooKomX на зовнішніх носіях &mdash; очистіть Кошик перед видаленням або видаліть <span class="mono">.BooKomXTrash</span> вручну).</li>
+            <li><strong>Конфіденційність дітей:</strong> застосунки не призначені для дітей до 13 років (або відповідного віку цифрової згоди у вашій країні), і Розробник свідомо не збирає їхні дані.</li>
             <li><strong>Контакти:</strong> з усіх правових питань, питань ліцензування, авторських прав і конфіденційності звертайтеся: <strong>Serhiy Yuzchyshyn (#Gr3y)</strong> &mdash; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>.</li>
           </ul>
         </div>
       </section>
 
       <section class="part-divider" data-part="eula">
-        <h2 class="part-title">Частина I &middot; Ліцензійна угода (EULA) та Умови використання</h2>
+        <h2 class="part-title">Частина I &middot; Ліцензійна угода (EULA) та Відмова від відповідальності</h2>
 
         <div class="clause">
           <h3>1. Сторони, предмет і прийняття умов</h3>
-          <p>Цей єдиний документ &mdash; Ліцензійна угода кінцевого користувача (EULA), Умови використання та Політика конфіденційності («Угода») &mdash; є юридично обов&#39;язковим договором між вами («Користувач») і розробником <strong>Serhiy Yuzchyshyn</strong>, який діє під брендом <strong>#Gr3y</strong> («Розробник», <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>).</p>
-          <p>Угода регулює завантаження, встановлення та використання <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>), включно з режимом Free та опціональним Pro-доступом, а також усіх вбудованих модулів, нативних бібліотек, документації й оновлень («Застосунок»).</p>
+          <p>Цей єдиний документ &mdash; Ліцензійна угода кінцевого користувача (EULA), Відмова від відповідальності та Політика конфіденційності («Угода») &mdash; є юридично обов&#39;язковим договором між вами («Користувач») і розробником <strong>Serhiy Yuzchyshyn</strong>, який діє під брендом <strong>#Gr3y</strong> («Розробник», <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>).</p>
+          <p>Угода регулює завантаження, встановлення та використання обох окремих Android-застосунків лінійки <strong>#Gr3y e-Book Suite</strong>: <strong>#Gr3y&#39;s Advanced eBook ReNamer (AeBRen)</strong> (<span class="mono">com.aebren.app</span>) і <strong>#Gr3y&#39;s BooKomX &mdash; Book Kommander eXtended</strong> (<span class="mono">com.bookomx.app</span>), включно з усіма вбудованими модулями, нативними бібліотеками, документацією й оновленнями («ПЗ»).</p>
         </div>
 
         <div class="clause">
           <h3>2. Надання обмеженої ліцензії</h3>
-          <p>За умови дотримання цієї Угоди Розробник надає вам обмежену, невиключну, непередавану та відкличну ліцензію на використання Застосунку виключно для особистої або внутрішньої каталогізації електронних книг на належних вам пристроях Android. Застосунок ліцензується, а не продається.</p>
+          <p>За умови дотримання цієї Угоди Розробник надає вам обмежену, невиключну, непередавану та відкличну ліцензію на використання ПЗ виключно для особистої або внутрішньої каталогізації електронних книг на належних вам пристроях Android. ПЗ ліцензується, а не продається.</p>
         </div>
 
         <div class="clause">
           <h3>3. Інтелектуальна власність і сторонні компоненти</h3>
-          <p>Виключні права на оригінальні компоненти Застосунку, створені Розробником &mdash; оригінальний код TypeScript/JavaScript, власні нативні модулі C++/JNI, механізми перевірки цілісності, стилі інтерфейсу Soft-Touch, авторські іконки, логотипи та позначення (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>), рушій умовних формул <span class="mono">if()</span>, парсери форматів і модулі запису метаданих, <strong>за прямим винятком усіх сторонніх бібліотек, фреймворків, наборів UI-іконок та SDK</strong> &mdash; належать виключно <strong>Serhiy Yuzchyshyn (#Gr3y)</strong>.</p>
-          <p>Сторонні компоненти з відкритим кодом та SDK не охоплюються копірайтом Розробника й залишаються власністю їхніх правовласників за власними ліцензіями: React і React DOM (MIT), Capacitor (MIT), Tailwind CSS (MIT), Motion (MIT), PDF.js (Apache-2.0), Tesseract.js (Apache-2.0), JSZip (використовується суворо за ліцензією MIT), pdf-lib (MIT), Lucide Icons (ISC), AndroidX та Kotlin stdlib (Apache-2.0), zlib (zlib License), а у Free-версії &mdash; Google Mobile Ads та UMP SDK (умови Google APIs).</p>
+          <p>Виключні права на оригінальні компоненти ПЗ, створені Розробником &mdash; оригінальний код TypeScript/JavaScript, власні нативні модулі C++/JNI, механізми перевірки цілісності, стилі інтерфейсу Soft-Touch і E-Ink, авторські іконки, логотипи та позначення (<span class="mono">#Gr3y</span>, <span class="mono">AeBRen</span>, <span class="mono">BooKomX</span>, <span class="mono">Book Kommander eXtended</span>), рушій умовних формул <span class="mono">if()</span>, парсери форматів і модулі запису метаданих, <strong>за прямим винятком усіх сторонніх бібліотек, фреймворків, наборів UI-іконок та SDK</strong> &mdash; належать виключно <strong>Serhiy Yuzchyshyn (#Gr3y)</strong>.</p>
+          <p>Сторонні компоненти з відкритим кодом та SDK залишаються власністю їхніх правовласників за власними ліцензіями: React і React DOM (MIT), Capacitor (MIT), Tailwind CSS (MIT), Motion (MIT), PDF.js (Apache-2.0), Tesseract.js <em>(BooKomX, Apache-2.0)</em>, JSZip (MIT), pako (MIT та Zlib), pdf-lib <em>(BooKomX, MIT)</em>, Lucide Icons (ISC), AndroidX та Kotlin stdlib (Apache-2.0), zlib (zlib License), Google Play In-App Updates SDK (умови Google APIs), а в <strong>AeBRen (<span class="mono">com.aebren.app</span>)</strong> &mdash; Google Mobile Ads та UMP SDK (умови Google APIs). Повні тексти відкритих ліцензій доступні у <span class="mono">THIRD_PARTY_NOTICES.md</span> та в розділі «Про застосунок &rarr; Умови та політика &rarr; Відкриті ліцензії».</p>
         </div>
 
         <div class="clause">
-          <h3>4. Захист від злому, модифікації та обходу обмежень</h3>
+          <h3>4. Захист від злому, модифікації та блокування реклами</h3>
           <p>Користувачу суворо <strong>забороняється</strong>:</p>
           <ul>
-            <li>Декомпілювати, дизасемблювати, здійснювати зворотну розробку, розшифровувати чи видобувати вихідний код, ключі підпису або нативні модулі Застосунку.</li>
+            <li>Декомпілювати, дизасемблювати, здійснювати зворотну розробку, розшифровувати чи видобувати вихідний код, ключі підпису або нативні модулі ПЗ.</li>
             <li>Змінювати, перепідписувати, перепаковувати, клонувати або розповсюджувати модифіковані APK/AAB, DEX чи бібліотеки <span class="mono">.so</span>.</li>
-            <li>Обходити або підробляти денний ліміт Free-версії (20 файлів/день), перевірки видання, цифрову верифікацію підпису чи обмеження Pro-функцій.</li>
-            <li>Застосовувати блокувальники реклами, модифіковані файли <span class="mono">hosts</span>, Private DNS із фільтрацією реклами чи пропатчені збірки для приховування реклами Google AdMob у Free-версії. Застосунок може перевіряти коректність рекламної монетизації й блокувати виконання дій у разі втручання.</li>
-            <li>Здавати в оренду, продавати, субліцензувати або комерційно використовувати Застосунок як конкуруючий продукт без письмової згоди Розробника.</li>
+            <li>Обходити або підробляти цифрову верифікацію підпису, перевірку цілісності пакета чи ліцензії.</li>
+            <li>Застосовувати блокувальники реклами, модифіковані файли <span class="mono">hosts</span>, Private DNS із фільтрацією реклами чи пропатчені збірки для приховування реклами Google AdMob в <strong>AeBRen</strong> (<span class="mono">com.aebren.app</span>). Застосунок може перевіряти готовність рекламної монетизації й блокувати пакетні операції у разі втручання.</li>
+            <li>Здавати в оренду, продавати, субліцензувати або комерційно використовувати ПЗ як конкуруючий продукт без письмової згоди Розробника.</li>
           </ul>
         </div>
 
         <div class="clause">
-          <h3>5. Версії Free та Pro: підписка, довічний доступ і оновлення</h3>
+          <h3>5. Два окремі застосунки: AeBRen (Free) і BooKomX (флагман)</h3>
           <ul>
-            <li><strong>Режим Free (<span class="mono">com.aebren.app</span>):</strong> містить рекламу Google AdMob, ліміт 20 перейменувань на добу, світлі теми, базові поля шаблону, створення тек лише за автором (<span class="mono">{authors}</span>), локальний пошук точних дублікатів (SHA-256) та Кошик.</li>
-            <li><strong>Доступ Pro (через Google Play Billing усередині <span class="mono">com.aebren.app</span>):</strong> надається на вибір Користувача за одноразовою оплатою довічного доступу та/або за підпискою (місячною чи річною з автоподовженням до скасування в налаштуваннях Google Play); повністю вимикає рекламу й ліміти, відкриваючи темні теми, всі поля шаблонів, розширене автосортування у теки (серія, рік, видавництво, перекладач, довільні каталоги), помічник метаданих книг і PDF (виділення тексту/області, OCR фрагмента, відкриті каталоги), пошук/заміну обкладинок і резервування JSON.</li>
-            <li>Оплата, керування підпискою, податки й повернення коштів обробляються виключно через Google Play за правилами Google Play.</li>
+            <li><strong>AeBRen (<span class="mono">com.aebren.app</span> &mdash; безкоштовний, із рекламою):</strong> безкоштовна утиліта з <strong>безлімітним</strong> пакетним перейменуванням (без добового ліміту), що підтримується рекламою Google AdMob (нижній банер і періодичні міжсторінкові покази раз на кілька операцій). Містить офлайн файл-менеджер (перегляд, копіювання/переміщення, пряме видалення з підтвердженням, обране, швидкий фільтр), 6 базових тегів шаблону (<span class="mono">{authors}</span>, <span class="mono">{title}</span>, <span class="mono">{series}</span>, <span class="mono">{series_num}</span>, <span class="mono">{year}</span>, <span class="mono">{ext}</span>) з умовними формулами <span class="mono">if()</span>, перегляд метаданих/обкладинок (лише читання) та ручне перейменування імені файлу, світлі теми «Порцеляна» та E-Ink, відкриття у зовнішньому переглядачі й локальний <span class="mono">FreeSettingsProvider</span> для перенесення шаблонів. Формати: FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, <span class="mono">*.zip</span>. Внутрішніх підписок немає.</li>
+            <li><strong>BooKomX (<span class="mono">com.bookomx.app</span> &mdash; окремий флагманський застосунок без реклами, триває тестування):</strong> самостійний застосунок без реклами. Додає пряме редагування вбудованих метаданих і обкладинок, офлайн OCR та пошук у відкритих каталогах, вбудовану читалку, двопанельний режим планшета, пошук дублікатів (SHA-256), локальний Кошик (<span class="mono">.BooKomXTrash</span>), розширений пошук за 14 полями, Drag &amp; Drop, автосортування по дереву тек, розширені теги, Regex-майстерню, резервування JSON, темні теми та Green Metal, пакети іконок, підтримку Markdown (YAML) і перенесення шаблонів з AeBRen в 1 дотик.</li>
+            <li>Якщо після релізу BooKomX розповсюджуватиметься на платній основі, оплата, податки й повернення обробляються виключно відповідним магазином (наприклад, Google Play). Розробник не зберігає платіжні дані.</li>
           </ul>
         </div>
 
         <div class="clause">
           <h3>6. Файли користувача, DRM і резервні копії</h3>
-          <p>Користувач гарантує законність прав на оброблювані файли. Застосунок <strong>не</strong> знімає і не обходить DRM-захист.</p>
+          <p>Користувач гарантує законність прав на оброблювані файли. Ані AeBRen, ані BooKomX <strong>ніколи</strong> не знімають і не обходять DRM-захист.</p>
           <div class="warn-box">
-            <strong>Критичне попередження:</strong> AeBRen виконує пряме перейменування на диску, перезапис конфліктів (за вибором Користувача) та редагування контейнерів метаданих (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, незашифровані AZW8/KFX, PDF, Markdown; DjVu залишається лише для читання). Збої живлення/носія або помилки формул можуть змінити чи пошкодити файли. <strong>Користувач несе повну відповідальність за створення резервних копій перед масовими операціями.</strong>
+            <strong>Критичне попередження:</strong> <strong>AeBRen</strong> виконує пряме перейменування, переміщення, копіювання та підтверджене користувачем видалення файлів (внутрішні контейнери метаданих книг не змінюються). <strong>BooKomX</strong> додатково виконує перебудову тек, перезапис конфліктів і редагування контейнерів метаданих (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, незашифровані AZW8/KFX, PDF, Markdown; DjVu залишається лише для читання). Збої живлення/носія або помилки формул можуть змінити чи пошкодити файли. <strong>Користувач несе повну відповідальність за створення резервних копій перед масовими операціями.</strong>
           </div>
         </div>
 
         <div class="clause">
           <h3>7. Відмова від гарантій і обмеження відповідальності</h3>
-          <p>ЗАСТОСУНОК НАДАЄТЬСЯ «ЯК Є» (AS IS) БЕЗ ЖОДНИХ ПРЯМИХ АБО НЕПРЯМИХ ГАРАНТІЙ.</p>
-          <p>РОЗРОБНИК НЕ НЕСЕ ВІДПОВІДАЛЬНОСТІ ЗА БУДЬ-ЯКУ ВТРАТУ ДАНИХ, КНИГ, МЕТАДАНИХ ЧИ НЕПРЯМІ ЗБИТКИ. СУКУПНА ВІДПОВІДАЛЬНІСТЬ ОБМЕЖУЄТЬСЯ СУМОЮ, СПЛАЧЕНОЮ ЗА ЗАСТОСУНОК ПРОТЯГОМ ОСТАННІХ 12 МІСЯЦІВ (ДЛЯ БЕЗКОШТОВНОЇ ВЕРСІЇ &mdash; НУЛЕМ АБО МІНІМАЛЬНО ДОПУСТИМОЮ ЗАКОНОМ МЕЖЕЮ).</p>
+          <p>ПЗ НАДАЄТЬСЯ «ЯК Є» (AS IS) БЕЗ ЖОДНИХ ПРЯМИХ АБО НЕПРЯМИХ ГАРАНТІЙ.</p>
+          <p>РОЗРОБНИК НЕ НЕСЕ ВІДПОВІДАЛЬНОСТІ ЗА БУДЬ-ЯКУ ВТРАТУ ДАНИХ, КНИГ, МЕТАДАНИХ ЧИ НЕПРЯМІ ЗБИТКИ. СУКУПНА ВІДПОВІДАЛЬНІСТЬ ОБМЕЖУЄТЬСЯ СУМОЮ, СПЛАЧЕНОЮ ЗА ПЗ ПРОТЯГОМ ОСТАННІХ 12 МІСЯЦІВ (ДЛЯ БЕЗКОШТОВНОГО AEBREN &mdash; НУЛЕМ АБО МІНІМАЛЬНО ДОПУСТИМОЮ ЗАКОНОМ МЕЖЕЮ).</p>
         </div>
 
         <div class="clause">
           <h3>8. Припинення дії та примітка про локалізації</h3>
-          <p>У разі порушення умов цієї Угоди (особливо розділу 4) ліцензія автоматично припиняється, а всі копії Застосунку підлягають негайному видаленню.</p>
-          <p><strong>Про локалізації та машинний переклад:</strong> офіційними локалізаціями, що підтримуються безпосередньо Розробником, є <strong>українська (<span class="mono">uk</span>)</strong>, <strong>російська (<span class="mono">ru</span>)</strong>, <strong>англійська США (<span class="mono">en-US</span>)</strong> та <strong>англійська Індії (<span class="mono">en-IN</span>)</strong>, а також будь-яка майбутня локалізація із зазначенням конкретного автора перекладу. Інші 36 вбудованих локалізацій (хінді, тамільська, бенгальська, німецька, іспанська, французька, португальська, італійська, польська, нідерландська, чеська, словацька, угорська, румунська, грецька, болгарська, сербська, хорватська, словенська, білоруська, шведська, норвезька букмол, данська, фінська, литовська, латвійська, естонська, японська, китайська спрощена та традиційна, турецька, казахська, корейська, індонезійська, арабська [RTL] та іврит [RTL]) створені за допомогою машинного перекладу й можуть містити неточності або помилки &mdash; ми щиро перепрошуємо за можливі недоліки перекладу.</p>
+          <p>У разі порушення умов цієї Угоди (особливо розділу 4) ліцензія автоматично припиняється, а всі копії ПЗ підлягають негайному видаленню.</p>
+          <p><strong>Про локалізації та машинний переклад:</strong> офіційними локалізаціями, що підтримуються безпосередньо Розробником, є <strong>українська (<span class="mono">uk</span>)</strong>, <strong>російська (<span class="mono">ru</span>)</strong>, <strong>англійська США (<span class="mono">en-US</span>)</strong> та <strong>англійська Індії (<span class="mono">en-IN</span>)</strong>, а також будь-яка майбутня локалізація із зазначенням конкретного автора перекладу. Інші 36 вбудованих локалізацій створені за допомогою машинного перекладу й можуть містити неточності &mdash; ми щиро перепрошуємо за можливі недоліки перекладу.</p>
         </div>
       </section>
     </article>
@@ -789,7 +810,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>&copy; 2026 Serhiy Yuzchyshyn (#Gr3y). All rights reserved.</div>
-      <div><a href="./index.html">AeBRen Home</a> &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></div>
+      <div><a href="./index.html">AeBRen &amp; BooKomX Home</a> &middot; <a href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a></div>
     </div>
   </footer>
 
@@ -806,9 +827,9 @@
         uk: { all: 'Увесь документ', privacy: 'Політика', eula: 'Умови (EULA)' }
       };
       var titles = {
-        en: 'Privacy Policy & Terms of Use (EULA) — AeBRen',
-        ru: 'Политика конфиденциальности и Условия (EULA) — AeBRen',
-        uk: 'Політика конфіденційності та Умови (EULA) — AeBRen'
+        en: 'Privacy Policy & Terms of Use (EULA) — AeBRen & BooKomX (#Gr3y)',
+        ru: 'Политика конфиденциальности и Условия (EULA) — AeBRen и BooKomX (#Gr3y)',
+        uk: 'Політика конфіденційності та Умови (EULA) — AeBRen і BooKomX (#Gr3y)'
       };
 
       var validLang = { en: true, ru: true, uk: true };
