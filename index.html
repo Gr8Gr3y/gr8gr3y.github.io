@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AeBRen — Free Offline eBook Batch Renamer &amp; File Manager (+ BooKomX Coming Soon)</title>
-  <meta name="description" content="Free unlimited offline Android e-book batch renamer and file manager with conditional if() formulas, read-only metadata view, Porcelain &amp; E-Ink themes (FB2, FB3, EPUB, KEPUB, MOBI, AZW3, KFX, PDF, DjVu, ZIP) + upcoming BooKomX flagship." />
-  <meta property="og:title" content="AeBRen — Free Offline eBook Batch Renamer (+ BooKomX Coming Soon)" />
-  <meta property="og:description" content="Bring order to your local e-book library on Android with unlimited conditional if() batch renaming in AeBRen — plus meet BooKomX, the upcoming ad-free flagship." />
+  <meta name="description" content="Free unlimited offline Android e-book &amp; comic batch renamer and file manager with conditional if() formulas, Porcelain &amp; E-Ink themes — plus BooKomX flagship with Ancient Parchment Scroll reader, highlight search, #tags, Quote Cards &amp; Catalog Quotes hub." />
+  <meta property="og:title" content="AeBRen &amp; BooKomX — Offline eBook File Manager, Catalog &amp; Reader" />
+  <meta property="og:description" content="Bring order to your local e-book library on Android with AeBRen — plus BooKomX ad-free flagship with multi-panel commander, Ancient Parchment Scroll reader, highlight search, Quote Cards &amp; cross-book Catalog hub." />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="./assets/screenshots/hero-showcase.jpg" />
   <link rel="icon" type="image/png" href="./assets/icon-192.png" />
@@ -757,6 +757,12 @@
       color: var(--text-secondary);
     }
 
+    .changelog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
     .changelog-box {
       padding: 24px 28px;
       background-color: var(--surface-subtle);
@@ -972,6 +978,7 @@
       .hero-grid,
       .tablet-card,
       .editions-grid,
+      .changelog-grid,
       .privacy-grid {
         grid-template-columns: 1fr;
       }
@@ -1145,7 +1152,7 @@
       </div>
       <div class="fact-item">
         <dt id="fact2-label">Supported Formats</dt>
-        <dd id="fact2-value">10+ Formats &amp; ZIP</dd>
+        <dd id="fact2-value">15+ Formats &amp; Comics</dd>
       </div>
       <div class="fact-item">
         <dt id="fact3-label">Interface Languages</dt>
@@ -1153,15 +1160,15 @@
       </div>
       <div class="fact-item">
         <dt id="fact4-label">Batch Limit</dt>
-        <dd class="mono" id="fact4-value">Unlimited &middot; v1.0.2</dd>
+        <dd class="mono" id="fact4-value">Unlimited &middot; v1.0.3</dd>
       </div>
     </dl>
 
     <!-- 2. SCREENSHOTS SHOWCASE (VISUAL PROOF + LIGHTBOX) -->
     <section class="section" id="screenshots">
       <div class="section-head">
-        <h2 id="screens-heading">Inside AeBRen &amp; Upcoming BooKomX</h2>
-        <p id="screens-lead">Direct local library management in AeBRen — plus a preview of the upcoming BooKomX flagship. Select any screen to inspect it full size.</p>
+        <h2 id="screens-heading">Inside AeBRen &amp; BooKomX</h2>
+        <p id="screens-lead">Direct local library management in AeBRen — plus a preview of the ad-free BooKomX flagship. Select any screen to inspect it full size.</p>
       </div>
 
       <div class="screens-row">
@@ -1218,19 +1225,19 @@
       </div>
 
       <article class="tablet-card">
-        <button type="button" class="screen-trigger" data-lightbox-index="3" aria-label="Enlarge BooKomX Tablet 2-Pane Workspace screenshot">
+        <button type="button" class="screen-trigger" data-lightbox-index="3" aria-label="Enlarge BooKomX Multi-Panel Commander screenshot">
           <div class="screen-frame-landscape">
             <img
               src="./assets/screenshots/04-tablet-dual-pane.jpg"
-              alt="Upcoming BooKomX adaptive two-pane tablet workspace showing folder tree and live batch rename comparison"
+              alt="BooKomX adaptive multi-panel tablet workspace showing folder tree and live batch rename comparison"
               referrerpolicy="no-referrer"
               loading="lazy"
             />
           </div>
         </button>
         <div class="tablet-caption">
-          <h3 id="screen4-title">04. Coming Soon in BooKomX: 2-Pane Tablet Commander</h3>
-          <p id="screen4-desc">3-mode dual-pane workspace (Files / List / embedded Preview reader with fullscreen expand), independent Files + Files browsing, Drag &amp; Drop, folder-tree auto-sorting, and zero ads — currently in testing.</p>
+          <h3 id="screen4-title">04. BooKomX: Multi-Panel Commander (2–5 Panels)</h3>
+          <p id="screen4-desc">3-mode multi-panel workspace on tablets &amp; phones (Files / List / Quick View embedded reader with fullscreen expand, Ancient Parchment Scroll theme, highlight search, #tags &amp; Quote Cards), panel reordering, Drag &amp; Drop, folder-tree auto-sorting, and zero ads.</p>
         </div>
       </article>
     </section>
@@ -1288,8 +1295,8 @@
           <p>Browse local device folders, manage favorites, copy/cut/paste, delete with confirmation, use the quick inline filter, or send books straight to the rename queue via Android&#39;s Share menu.</p>
         </article>
         <article class="cap-card span-5">
-          <h3>02. 10+ e-Book Formats &amp; ZIP</h3>
-          <p>FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, plus compressed *.zip books (such as .fb2.zip). Focused purely on real e-books.</p>
+          <h3>02. 15+ e-Book, Comic &amp; Manga Formats</h3>
+          <p>FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, comics &amp; manga (CBZ, CBR via official read-only UnRAR, CB7, CBT, CBA recognition), plus compressed *.zip books (such as .fb2.zip).</p>
         </article>
         <article class="cap-card span-5">
           <h3>03. Visual if() Formula Builder (6 Core Tags)</h3>
@@ -1321,26 +1328,26 @@
     <!-- 4. TWO APPS (AEBREN FREE VS COMING SOON BOOKOMX), FORMATS MATRIX & WHAT'S NEW -->
     <section class="section" id="editions">
       <div class="section-head">
-        <h2 id="editions-heading">AeBRen (Free) &amp; Coming Soon: BooKomX</h2>
+        <h2 id="editions-heading">AeBRen (Free) &amp; BooKomX (Ad-Free Flagship)</h2>
       </div>
 
       <div class="editions-grid">
         <article class="edition-card">
           <p class="edition-kicker" id="free-badge">AeBRen · Free &amp; Unlimited</p>
           <p id="free-summary">
-            AeBRen (com.aebren.app) is completely free with unlimited batch renaming, non-intrusive Google AdMob ads, 6 core template tags + if(), Porcelain &amp; light E-Ink themes, core file manager, read-only metadata/cover viewing, manual filename rename, and local template export for BooKomX.
+            AeBRen (com.aebren.app) is completely free with unlimited batch renaming, non-intrusive Google AdMob ads, 6 core template tags + if(), author folder sorting ({authors}/), Porcelain &amp; light E-Ink themes, core file manager, read-only metadata/cover viewing, manual filename rename, and local template export for BooKomX.
           </p>
         </article>
 
         <article class="edition-card edition-card-pro">
-          <p class="edition-kicker" id="pro-badge">Coming Soon: BooKomX (In Testing)</p>
-          <p id="pro-intro">BooKomX — Book Kommander eXtended (com.bookomx.app) is a separate ad-free flagship app currently in testing (no Play Store link yet):</p>
+          <p class="edition-kicker" id="pro-badge">BooKomX · Ad-Free Flagship</p>
+          <p id="pro-intro">BooKomX — Book Kommander eXtended (com.bookomx.app) is a separate ad-free flagship app on Google Play (subscription with 3-day free trial or one-time lifetime license):</p>
           <ul class="clean-list" id="pro-list">
             <li>Zero ads + direct in-place embedded metadata &amp; cover editing (plus Markdown YAML support).</li>
-            <li>Offline fragment OCR, bibliographic catalog lookup, and a built-in e-book reader (fullscreen &amp; split-pane Preview).</li>
-            <li>3-mode 2-pane tablet commander (Files / List / Preview with independent Files + Files folders), Drag &amp; Drop, and custom folder-tree auto-sorting.</li>
-            <li>Exact Duplicate Finder (SHA-256), local Recycle Bin (.BooKomXTrash), and 14-field advanced search.</li>
-            <li>Extended tags, Regex Workbench, JSON backup/restore, dark &amp; Green Metal themes, custom icon packs, and 1-tap template migration from AeBRen.</li>
+            <li>Offline fragment OCR, bibliographic catalog lookup, and a built-in e-book reader (fullscreen &amp; Quick View panel).</li>
+            <li>3-mode multi-panel commander (2–5 independent panels on tablets &amp; phones with reordering, 1-panel horizontal scrolling, Files / List / Preview), Drag &amp; Drop, and custom folder-tree auto-sorting.</li>
+            <li>Ancient Parchment Scroll reading theme (6 styles incl. Night &amp; E-Ink) + Bookmarks &amp; Highlights Knowledge Base: highlight search, tap-to-edit popover, #tags, PNG/SVG Quote Cards, and cross-book Catalog &ldquo;Bookmarks &amp; Quotes&rdquo; hub with 1-tap jump into the book.</li>
+            <li>Exact Duplicate Finder (SHA-256), local Recycle Bin (.BooKomXTrash), 14-field advanced search, Regex Workbench, dark &amp; Green Metal themes, JSON backup/restore, and 1-tap template migration from AeBRen.</li>
           </ul>
         </article>
       </div>
@@ -1354,11 +1361,11 @@
         <tbody>
           <tr>
             <th scope="row" id="fmt-rw-label">AeBRen (Read metadata &amp; rename)</th>
-            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, DjVu, *.fb2.zip / *.zip</td>
+            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, DjVu, CBZ, CBR (read-only UnRAR), CB7, CBT, CBA, *.fb2.zip / *.zip</td>
           </tr>
           <tr>
             <th scope="row" id="fmt-ro-label">BooKomX (Direct metadata &amp; cover write)</th>
-            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, Markdown (YAML), *.zip (DjVu read-only)</td>
+            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, CBZ (ComicInfo.xml), Markdown (YAML), *.zip (DjVu / CBR / CB7 / CBT / CBA read-only)</td>
           </tr>
           <tr>
             <th scope="row" id="fmt-drm-label">DRM &amp; safety</th>
@@ -1367,14 +1374,25 @@
         </tbody>
       </table>
 
-      <div class="changelog-box">
-        <h3 id="changelog-title">What’s New in v1.0.2</h3>
-        <ul class="clean-list" id="changelog-list">
-          <li>Unlimited free batch renaming — no daily file cap — with 6 core tags &amp; conditional if() formulas.</li>
-          <li>Focused on true e-book formats (FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, *.zip) with read-only metadata view &amp; manual filename rename.</li>
-          <li>Added crisp light E-Ink themes alongside Porcelain, streamlined file manager, and 40 languages (incl. RTL).</li>
-          <li>Added local FreeSettingsProvider for seamless 1-tap template migration to the upcoming BooKomX flagship app.</li>
-        </ul>
+      <div class="changelog-grid">
+        <div class="changelog-box">
+          <h3 id="changelog-title">What’s New in v1.0.3</h3>
+          <ul class="clean-list" id="changelog-list">
+            <li>Unlimited free batch renaming — no daily file cap — with 6 core tags, conditional if() formulas, and author folder sorting ({authors}/).</li>
+            <li>Full e-book, comic &amp; manga format support (FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, CBZ, CBR via official read-only UnRAR, CB7, CBT, CBA, *.zip) with read-only metadata view &amp; manual filename rename.</li>
+            <li>Added crisp light E-Ink themes alongside Porcelain, streamlined file manager, and 40 languages (incl. RTL).</li>
+            <li>Added local FreeSettingsProvider for seamless 1-tap template migration to the BooKomX flagship app.</li>
+          </ul>
+        </div>
+        <div class="changelog-box">
+          <h3 id="bookomx-changelog-title">BooKomX · Version 1.0.0</h3>
+          <ul class="clean-list" id="bookomx-changelog-list">
+            <li>Multi-Panel Commander (2–5 panels, Files/List/Preview) + Smart Paste &amp; compact toolbar.</li>
+            <li>Built-in reader: Ancient Parchment Scroll theme (6 styles), StarDict/DSL, TTS, Manga RTL &amp; Webtoon strip.</li>
+            <li>Bookmarks &amp; Highlights Knowledge Base: highlight search, #tags, Quote Cards (PNG/SVG) &amp; Catalog Quotes hub with jump-to-book.</li>
+            <li>Direct metadata/cover studio, offline OCR, SHA-256 duplicates, .BooKomXTrash &amp; 40 languages.</li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -1737,9 +1755,13 @@
         setText('fmt-drm-label', ui.fmtDrm);
         setText('fmt-drm-val', ui.fmtDrmVal);
 
-        // Changelog
+        // Changelog (AeBRen & BooKomX)
         setText('changelog-title', ui.changelogTitle);
         renderBulletList('changelog-list', loc.changelogItems);
+        if (loc.bookomxChangelogTitle) setText('bookomx-changelog-title', loc.bookomxChangelogTitle);
+        if (Array.isArray(loc.bookomxChangelogItems) && loc.bookomxChangelogItems.length) {
+          renderBulletList('bookomx-changelog-list', loc.bookomxChangelogItems);
+        }
 
         // Privacy, Support & Final CTA
         setText('privacy-heading', ui.privacyHeading);
