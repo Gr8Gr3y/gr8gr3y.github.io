@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AeBRen — Free Offline eBook Batch Renamer &amp; File Manager (+ BooKomX Coming Soon)</title>
-  <meta name="description" content="Free unlimited offline Android e-book &amp; comic batch renamer and file manager with conditional if() formulas, Porcelain &amp; E-Ink themes — plus BooKomX flagship with Ancient Parchment Scroll reader, highlight search, #tags, Quote Cards &amp; Catalog Quotes hub." />
-  <meta property="og:title" content="AeBRen &amp; BooKomX — Offline eBook File Manager, Catalog &amp; Reader" />
-  <meta property="og:description" content="Bring order to your local e-book library on Android with AeBRen — plus BooKomX ad-free flagship with multi-panel commander, Ancient Parchment Scroll reader, highlight search, Quote Cards &amp; cross-book Catalog hub." />
+  <title>BooKomX — Offline eBook Manager, Catalog, Knowledge Graph &amp; Reader (+ AeBRen Companion)</title>
+  <meta name="description" content="All-in-one ad-free offline digital library ecosystem for Android: Multi-Panel File Commander, Metadata &amp; OCR Studio, Library Catalog &amp; Knowledge Graph, and Built-in Reader for 20+ formats — plus AeBRen free lightweight companion." />
+  <meta property="og:title" content="BooKomX — Book Kommander eXtended (Offline eBook Ecosystem for Android)" />
+  <meta property="og:description" content="Zero ads, 100% offline Android library manager: 2–5 panel File Commander, Metadata &amp; OCR, Catalog &amp; Knowledge Graph, Built-in Reader with Ancient Parchment Scroll, Quote Cards, Comics &amp; E-Ink themes." />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="./assets/screenshots/hero-showcase.jpg" />
+  <meta property="og:image" content="./assets/screenshots/01-commander-dual-pane.png" />
   <link rel="icon" type="image/png" href="./assets/icon-192.png" />
   <link rel="apple-touch-icon" href="./assets/icon-192.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -119,9 +119,7 @@
       padding-inline: 24px;
     }
 
-    /* ================================================================
-       TOP BAR CONTRACT: Single Row, 3 Zones separated by gap: 32px
-       ================================================================ */
+    /* TOP BAR */
     .site-header {
       position: sticky;
       top: 0;
@@ -194,9 +192,7 @@
       transform: scale(0.98);
     }
 
-    /* ================================================================
-       UTILITY / 40-LANGUAGE PICKER BAR INSIDE MAIN (BELOW HEADER)
-       ================================================================ */
+    /* UTILITY / 40-LANGUAGE PICKER BAR */
     .utility-bar {
       display: flex;
       align-items: center;
@@ -210,6 +206,17 @@
       font-size: 0.8125rem;
       color: var(--text-muted);
       font-variant-numeric: tabular-nums;
+    }
+
+    .release-banner {
+      margin: 16px 0 0;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid color-mix(in srgb, var(--accent) 34%, var(--border));
+      background-color: var(--accent-soft);
+      color: var(--text);
+      font-size: 0.875rem;
+      font-weight: 500;
     }
 
     .lang-controls {
@@ -277,17 +284,15 @@
       cursor: pointer;
     }
 
-    /* ================================================================
-       HERO SECTION (Proposition + Single Dominant Visual Anchor)
-       ================================================================ */
+    /* HERO */
     .hero {
-      padding: 40px 0 52px;
+      padding: 36px 0 52px;
       border-bottom: 1px solid var(--border);
     }
 
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
       gap: 44px;
       align-items: stretch;
     }
@@ -300,7 +305,7 @@
 
     .hero h1 {
       margin: 0 0 18px;
-      font-size: clamp(2.15rem, 3.8vw, 3.35rem);
+      font-size: clamp(2.1rem, 3.6vw, 3.25rem);
       line-height: 1.12;
       letter-spacing: -0.03em;
       font-weight: 700;
@@ -388,7 +393,7 @@
       object-fit: cover;
     }
 
-    /* Full-width 4-column quantitative fact strip below hero split */
+    /* FACT STRIP */
     .fact-strip {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -411,9 +416,7 @@
       font-variant-numeric: tabular-nums;
     }
 
-    /* ================================================================
-       SECTIONS & RHYTHM
-       ================================================================ */
+    /* SECTIONS */
     .section {
       padding: 60px 0;
       border-bottom: 1px solid var(--border);
@@ -438,14 +441,11 @@
       color: var(--text-secondary);
     }
 
-    /* ================================================================
-       SCREENSHOTS GALLERY + TABLET SPOTLIGHT (VISUAL PROOF)
-       ================================================================ */
-    .screens-row {
+    /* 8-SCREENSHOT GALLERY */
+    .screens-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-      margin-bottom: 24px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
     }
 
     .screen-card {
@@ -474,103 +474,72 @@
       text-align: start;
     }
 
-    .screen-frame-portrait {
+    .screen-frame {
       aspect-ratio: 9 / 16;
       width: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: linear-gradient(180deg, #242a35 0%, #151922 100%);
+      background: linear-gradient(160deg, #242a35 0%, #151922 100%);
+      position: relative;
     }
 
-    .screen-frame-portrait img {
+    .screen-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
     }
 
-    .screen-card:hover .screen-frame-portrait img,
-    .tablet-card:hover .screen-frame-landscape img {
-      transform: scale(1.015);
+    .screen-card:hover .screen-frame img {
+      transform: scale(1.02);
+    }
+
+    .screen-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      gap: 8px;
+      color: #cbd5e1;
+      font-size: 0.8125rem;
+    }
+
+    .screen-frame.is-missing img {
+      display: none;
+    }
+
+    .screen-frame.is-missing .screen-fallback {
+      display: flex;
     }
 
     .screen-caption {
-      padding: 18px 20px 20px;
+      padding: 16px 18px 18px;
     }
 
     .screen-caption h3 {
       margin: 0 0 6px;
-      font-size: 1rem;
+      font-size: 0.96875rem;
       line-height: 1.35;
       font-weight: 700;
     }
 
     .screen-caption p {
       margin: 0;
-      font-size: 0.875rem;
+      font-size: 0.84375rem;
       color: var(--text-secondary);
       line-height: 1.55;
     }
 
-    .tablet-card {
-      display: grid;
-      grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.85fr);
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      align-items: stretch;
-      transition: border-color 180ms ease;
-    }
-
-    .tablet-card:hover {
-      border-color: var(--border-strong);
-    }
-
-    .screen-frame-landscape {
-      aspect-ratio: 16 / 9;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(145deg, #242a35 0%, #151922 100%);
-    }
-
-    .screen-frame-landscape img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
-    }
-
-    .tablet-caption {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 28px;
-      border-inline-start: 1px solid var(--border);
-    }
-
-    .tablet-caption h3 {
-      margin: 0 0 10px;
-      font-size: 1.125rem;
-      line-height: 1.3;
-      font-weight: 700;
-    }
-
-    .tablet-caption p {
-      margin: 0;
-      font-size: 0.9375rem;
-      color: var(--text-secondary);
-    }
-
-    /* ================================================================
-       INTERACTIVE FORMULA DEMO
-       ================================================================ */
+    /* INTERACTIVE FORMULA DEMO */
     .demo-shell {
       padding: 28px;
       background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
+      margin-bottom: 48px;
     }
 
     .demo-top {
@@ -586,7 +555,7 @@
       font-size: 0.8125rem;
       font-weight: 600;
       color: var(--text-muted);
-      margin: 0 0 8px;
+      margin: 0;
     }
 
     .code-block {
@@ -636,9 +605,7 @@
       word-break: break-word;
     }
 
-    /* ================================================================
-       ASYMMETRIC 12-COLUMN CAPABILITIES BENTO (01. - 08.)
-       ================================================================ */
+    /* CAPABILITIES BENTO */
     .bento {
       display: grid;
       grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -655,6 +622,7 @@
     .span-7 { grid-column: span 7; }
     .span-5 { grid-column: span 5; }
     .span-6 { grid-column: span 6; }
+    .span-12 { grid-column: span 12; }
 
     .cap-card h3 {
       margin: 0 0 10px;
@@ -669,12 +637,10 @@
       color: var(--text-secondary);
     }
 
-    /* ================================================================
-       EDITIONS (FREE VS PRO) & FORMATS TABLE
-       ================================================================ */
+    /* EDITIONS & FORMATS */
     .editions-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.95fr);
       gap: 24px;
       margin-bottom: 32px;
       align-items: stretch;
@@ -690,8 +656,8 @@
       gap: 14px;
     }
 
-    .edition-card-pro {
-      border-color: color-mix(in srgb, var(--accent) 42%, var(--border));
+    .edition-card-flagship {
+      border-color: color-mix(in srgb, var(--accent) 48%, var(--border));
     }
 
     .edition-kicker {
@@ -747,7 +713,7 @@
     }
 
     .spec-table th {
-      width: 26%;
+      width: 28%;
       font-weight: 600;
       color: var(--text);
       background-color: var(--surface-subtle);
@@ -776,9 +742,7 @@
       font-weight: 700;
     }
 
-    /* ================================================================
-       PRIVACY, DEVELOPER SUPPORT & FINAL CONVERSION BAND
-       ================================================================ */
+    /* PRIVACY & SUPPORT */
     .privacy-grid {
       display: grid;
       grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.95fr);
@@ -837,9 +801,7 @@
       font-size: 0.9375rem;
     }
 
-    /* ================================================================
-       FOOTER
-       ================================================================ */
+    /* FOOTER */
     .site-footer {
       padding: 32px 0 44px;
       font-size: 0.875rem;
@@ -873,9 +835,7 @@
       text-underline-offset: 4px;
     }
 
-    /* ================================================================
-       LIGHTBOX MODAL
-       ================================================================ */
+    /* LIGHTBOX */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -971,25 +931,18 @@
       display: none !important;
     }
 
-    /* ================================================================
-       RESPONSIVE BREAKPOINTS
-       ================================================================ */
+    @media (max-width: 1040px) {
+      .screens-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
     @media (max-width: 960px) {
       .hero-grid,
-      .tablet-card,
       .editions-grid,
       .changelog-grid,
       .privacy-grid {
         grid-template-columns: 1fr;
-      }
-
-      .tablet-caption {
-        border-inline-start: 0;
-        border-top: 1px solid var(--border);
-      }
-
-      .screens-row {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .fact-strip {
@@ -1017,7 +970,7 @@
         display: none;
       }
 
-      .screens-row {
+      .screens-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1059,35 +1012,33 @@
   </style>
 </head>
 <body>
-  <!-- TOP BAR CONTRACT: 3 zones, single row -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="./index.html">AeBRen</a>
+      <a class="brand" href="./index.html">BooKomX</a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#screenshots" id="nav-screenshots">Screenshots</a>
         <a href="#features" id="nav-features">Features</a>
-        <a href="#editions" id="nav-editions">Editions</a>
+        <a href="#editions" id="nav-editions">BooKomX vs AeBRen</a>
         <a href="#privacy" id="nav-privacy">Privacy</a>
       </nav>
       <a
         class="header-cta"
         id="header-cta"
-        href="https://play.google.com/store/apps/details?id=com.aebren.app"
+        href="https://play.google.com/store/apps/details?id=com.bookomx.app"
         target="_blank"
         rel="noopener noreferrer"
-      >Get on Google Play</a>
+      >BooKomX on Google Play</a>
     </div>
   </header>
 
   <main class="container">
-    <!-- UTILITY META LINE & 40-LANGUAGE SELECTOR -->
     <div class="utility-bar">
       <div class="meta-line">
-        <span>#Gr3y&#39;s Advanced eBook ReNamer</span>
+        <span>#Gr3y&#39;s Book Kommander eXtended</span>
         <span aria-hidden="true"> &middot; </span>
-        <span class="mono bidi-ltr">com.aebren.app</span>
+        <span class="mono bidi-ltr">com.bookomx.app</span>
         <span aria-hidden="true"> &middot; </span>
-        <span>BooKomX <span class="mono bidi-ltr">(com.bookomx.app)</span> Coming Soon</span>
+        <span>Companion: AeBRen <span class="mono bidi-ltr">(com.aebren.app)</span></span>
         <span aria-hidden="true"> &middot; </span>
         <span>Android 7.0+ (API 24&ndash;36)</span>
       </div>
@@ -1110,35 +1061,41 @@
       </div>
     </div>
 
-    <!-- 1. HERO (PROPOSITION) -->
+    <div class="release-banner" id="release-banner" role="status">
+      Release status: BooKomX (v1.0.0) and AeBRen (v1.0.3) finished testing and await Google Play publication confirmation.
+    </div>
+
+    <!-- 1. HERO -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-grid">
         <div class="hero-copy">
-          <h1 id="hero-title">AeBRen — Free Offline eBook Batch Renamer &amp; File Manager</h1>
+          <h1 id="hero-title">BooKomX — Offline eBook Manager, Catalog &amp; Reader</h1>
           <p class="hero-hook" id="hero-hook">
-            Bring perfect order to your digital library right on your smartphone or tablet — 100% locally, with unlimited batch renaming and no PC required!
+            Take complete, 100% offline control of your digital library with #Gr3y’s Book Kommander eXtended (BooKomX) — the ad-free flagship e-book file manager, metadata studio, catalog, Knowledge Graph, and built-in reader for Android.
           </p>
           <p class="hero-lead" id="hero-lead">
-            #Gr3y’s Advanced eBook ReNamer (AeBRen) is a free, unlimited offline file manager and specialized batch renamer for e-books. AeBRen reads embedded book tags without modifying book containers and builds clean filenames using conditional if() formulas — missing nothing important and leaving nothing extra.
+            Built for large collections across internal storage, SD cards, and USB OTG drives — organize 20+ e-book, comic, and document formats with zero ads, zero accounts, and zero cloud uploads.
           </p>
           <div class="hero-actions">
             <a
               class="btn-primary"
               id="hero-cta-play"
-              href="https://play.google.com/store/apps/details?id=com.aebren.app"
+              href="https://play.google.com/store/apps/details?id=com.bookomx.app"
               target="_blank"
               rel="noopener noreferrer"
-            >Get on Google Play</a>
+            >BooKomX on Google Play</a>
             <a class="btn-secondary" id="hero-cta-screens" href="#screenshots">View Screenshots</a>
           </div>
         </div>
 
         <div class="hero-media">
           <img
-            src="./assets/screenshots/hero-showcase.jpg"
-            alt="AeBRen running on an Android smartphone and tablet showing an organized local e-book library"
+            id="hero-img"
+            src="./assets/screenshots/01-commander-dual-pane.png"
+            alt="BooKomX multi-panel commander, catalog, and reader on Android"
             referrerpolicy="no-referrer"
             loading="eager"
+            onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='./assets/screenshots/hero-showcase.jpg';}"
           />
         </div>
       </div>
@@ -1147,119 +1104,51 @@
     <!-- QUANTITATIVE FACT STRIP -->
     <dl class="fact-strip">
       <div class="fact-item">
-        <dt id="fact1-label">Processing</dt>
-        <dd id="fact1-value">100% On-Device</dd>
+        <dt id="fact1-label">Privacy &amp; Storage</dt>
+        <dd id="fact1-value">100% On-Device &middot; Zero Ads</dd>
       </div>
       <div class="fact-item">
         <dt id="fact2-label">Supported Formats</dt>
-        <dd id="fact2-value">15+ Formats &amp; Comics</dd>
+        <dd id="fact2-value">20+ Formats &amp; Comics</dd>
       </div>
       <div class="fact-item">
         <dt id="fact3-label">Interface Languages</dt>
         <dd id="fact3-value">40 Languages (incl. RTL)</dd>
       </div>
       <div class="fact-item">
-        <dt id="fact4-label">Batch Limit</dt>
-        <dd class="mono" id="fact4-value">Unlimited &middot; v1.0.3</dd>
+        <dt id="fact4-label">Flagship Build</dt>
+        <dd class="mono" id="fact4-value">BooKomX v1.0.0 &middot; API 24&ndash;36</dd>
       </div>
     </dl>
 
-    <!-- 2. SCREENSHOTS SHOWCASE (VISUAL PROOF + LIGHTBOX) -->
+    <!-- 2. 8-SCREENSHOT GALLERY -->
     <section class="section" id="screenshots">
       <div class="section-head">
-        <h2 id="screens-heading">Inside AeBRen &amp; BooKomX</h2>
-        <p id="screens-lead">Direct local library management in AeBRen — plus a preview of the ad-free BooKomX flagship. Select any screen to inspect it full size.</p>
+        <h2 id="screens-heading">Inside BooKomX</h2>
+        <p id="screens-lead">Explore the 3 integrated modules — File Commander, Library Catalog &amp; Knowledge Graph, and Built-in Reader. Click any screen to inspect it full size.</p>
       </div>
 
-      <div class="screens-row">
-        <article class="screen-card">
-          <button type="button" class="screen-trigger" data-lightbox-index="0" aria-label="Enlarge File Manager screenshot">
-            <div class="screen-frame-portrait">
-              <img
-                src="./assets/screenshots/01-file-manager.jpg"
-                alt="AeBRen offline e-book file manager interface on Android"
-                referrerpolicy="no-referrer"
-                loading="lazy"
-              />
-            </div>
-          </button>
-          <div class="screen-caption">
-            <h3 id="screen1-title">01. Offline File Manager &amp; Quick Filter</h3>
-            <p id="screen1-desc">Browse device storage, manage favorites, copy/move or delete with confirmation, and filter books instantly.</p>
-          </div>
-        </article>
-
-        <article class="screen-card">
-          <button type="button" class="screen-trigger" data-lightbox-index="1" aria-label="Enlarge Formula Builder screenshot">
-            <div class="screen-frame-portrait">
-              <img
-                src="./assets/screenshots/02-formula-builder.jpg"
-                alt="AeBRen visual conditional if() filename formula builder with live preview"
-                referrerpolicy="no-referrer"
-                loading="lazy"
-              />
-            </div>
-          </button>
-          <div class="screen-caption">
-            <h3 id="screen2-title">02. Visual if() Formula Builder</h3>
-            <p id="screen2-desc">Assemble conditional naming rules from 6 core tags and verify every filename before unlimited batch renaming.</p>
-          </div>
-        </article>
-
-        <article class="screen-card">
-          <button type="button" class="screen-trigger" data-lightbox-index="2" aria-label="Enlarge Book Info and BooKomX Editor screenshot">
-            <div class="screen-frame-portrait">
-              <img
-                src="./assets/screenshots/03-metadata-editor.jpg"
-                alt="Book metadata inspector in AeBRen and full in-place metadata editor in upcoming BooKomX"
-                referrerpolicy="no-referrer"
-                loading="lazy"
-              />
-            </div>
-          </button>
-          <div class="screen-caption">
-            <h3 id="screen3-title">03. Book Info &amp; BooKomX Metadata Editor</h3>
-            <p id="screen3-desc">Inspect covers &amp; tags read-only (+ manual filename rename) in AeBRen; full direct tag/cover writing &amp; OCR arrive in BooKomX.</p>
-          </div>
-        </article>
-      </div>
-
-      <article class="tablet-card">
-        <button type="button" class="screen-trigger" data-lightbox-index="3" aria-label="Enlarge BooKomX Multi-Panel Commander screenshot">
-          <div class="screen-frame-landscape">
-            <img
-              src="./assets/screenshots/04-tablet-dual-pane.jpg"
-              alt="BooKomX adaptive multi-panel tablet workspace showing folder tree and live batch rename comparison"
-              referrerpolicy="no-referrer"
-              loading="lazy"
-            />
-          </div>
-        </button>
-        <div class="tablet-caption">
-          <h3 id="screen4-title">04. BooKomX: Multi-Panel Commander (2–5 Panels)</h3>
-          <p id="screen4-desc">3-mode multi-panel workspace on tablets &amp; phones (Files / List / Quick View embedded reader with fullscreen expand, Ancient Parchment Scroll theme, highlight search, #tags &amp; Quote Cards), panel reordering, Drag &amp; Drop, folder-tree auto-sorting, and zero ads.</p>
-        </div>
-      </article>
+      <div class="screens-grid" id="screens-grid"></div>
     </section>
 
-    <!-- 3. INTERACTIVE FORMULA DEMO + ASYMMETRIC CAPABILITIES BENTO -->
+    <!-- 3. INTERACTIVE FORMULA DEMO + CAPABILITIES BENTO -->
     <section class="section" id="features">
       <div class="section-head">
-        <h2 id="demo-heading">See conditional if() renaming in action</h2>
-        <p id="demo-lead">Unlike generic renamers, AeBRen omits empty separators automatically whenever a book has no series or translator.</p>
+        <h2 id="demo-heading">Smart conditional if() renaming &amp; folder trees</h2>
+        <p id="demo-lead">BooKomX automatically omits empty brackets or separators whenever a book has no series and can build clean multi-level folder hierarchies.</p>
       </div>
 
-      <div class="demo-shell" style="margin-bottom: 48px;">
+      <div class="demo-shell">
         <div class="demo-top">
-          <p class="demo-formula-label" id="demo-formula-label" style="margin: 0;">Active formula</p>
+          <p class="demo-formula-label" id="demo-formula-label">Active formula</p>
           <div class="segmented" role="tablist" aria-label="Formula presets">
-            <button type="button" role="tab" data-demo-preset="free" aria-pressed="false" id="demo-tab-1">AeBRen Standard</button>
-            <button type="button" role="tab" data-demo-preset="conditional" aria-pressed="true" id="demo-tab-2">Conditional Series if()</button>
-            <button type="button" role="tab" data-demo-preset="pro" aria-pressed="false" id="demo-tab-3">BooKomX Folder Tree</button>
+            <button type="button" role="tab" data-demo-preset="tree" aria-pressed="true" id="demo-tab-1">BooKomX Folder Tree</button>
+            <button type="button" role="tab" data-demo-preset="conditional" aria-pressed="false" id="demo-tab-2">Conditional Series if()</button>
+            <button type="button" role="tab" data-demo-preset="simple" aria-pressed="false" id="demo-tab-3">AeBRen Simple</button>
           </div>
         </div>
 
-        <pre class="code-block bidi-ltr" id="demo-formula-code">{authors} - if({series}, "[{series} #{series_num}] ", "") + {title}</pre>
+        <pre class="code-block bidi-ltr" id="demo-formula-code">{authors} / if({series}, "{series} / {series_num} - ", "") + {title} ({year})</pre>
 
         <table class="demo-table">
           <thead>
@@ -1268,147 +1157,84 @@
               <th scope="col" id="demo-col-after">Renamed result</th>
             </tr>
           </thead>
-          <tbody id="demo-rows">
-            <tr>
-              <td class="mono rename-before bidi-ltr">download_book_0491_final.fb2.zip</td>
-              <td class="mono rename-after bidi-ltr">Frank Herbert - [Dune #01] Dune.fb2.zip</td>
-            </tr>
-            <tr>
-              <td class="mono rename-before bidi-ltr">standalone_novel_scan_2021.epub</td>
-              <td class="mono rename-after bidi-ltr">Andy Weir - Project Hail Mary.epub</td>
-            </tr>
-            <tr>
-              <td class="mono rename-before bidi-ltr">78231_asimov_foundation2.pdf</td>
-              <td class="mono rename-after bidi-ltr">Isaac Asimov - [Foundation #02] Foundation and Empire.pdf</td>
-            </tr>
-          </tbody>
+          <tbody id="demo-rows"></tbody>
         </table>
       </div>
 
       <div class="section-head">
-        <h2 id="features-heading">What Makes #Gr3y&#39;s AeBRen Unique</h2>
+        <h2 id="features-heading">Core File Management, Catalog &amp; Reader</h2>
       </div>
 
-      <div class="bento" id="features-bento">
-        <article class="cap-card span-7">
-          <h3>01. Built-in Offline File Manager &amp; Share Menu</h3>
-          <p>Browse local device folders, manage favorites, copy/cut/paste, delete with confirmation, use the quick inline filter, or send books straight to the rename queue via Android&#39;s Share menu.</p>
-        </article>
-        <article class="cap-card span-5">
-          <h3>02. 15+ e-Book, Comic &amp; Manga Formats</h3>
-          <p>FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, comics &amp; manga (CBZ, CBR via official read-only UnRAR, CB7, CBT, CBA recognition), plus compressed *.zip books (such as .fb2.zip).</p>
-        </article>
-        <article class="cap-card span-5">
-          <h3>03. Visual if() Formula Builder (6 Core Tags)</h3>
-          <p>Assemble templates from {authors}, {title}, {series}, {series_num}, {year}, and {ext}. Conditional blocks like if({series}, {series} + &quot; #&quot; + {series_num} + &quot; - &quot;, &quot;&quot;) automatically hide empty separators.</p>
-        </article>
-        <article class="cap-card span-7">
-          <h3>04. Book Info, Cover Zoom &amp; Manual Rename</h3>
-          <p>Inspect embedded metadata, annotations, and full-screen covers read-only without ever touching internal book containers, rename individual filenames manually, or open books in your favorite reader app.</p>
-        </article>
-        <article class="cap-card span-7">
-          <h3>05. Unlimited Safe Batch Renaming</h3>
-          <p>No daily rename limit! Live Before/After comparison (&quot;Original / Result&quot;), interactive conflict queue preventing accidental overwrites, transliteration, author formatting, and filename length cleanup.</p>
-        </article>
-        <article class="cap-card span-5">
-          <h3>06. 40 Languages + Porcelain &amp; E-Ink Themes</h3>
-          <p>Interface in 40 languages (including full RTL for Arabic and Hebrew), customizable font scale, light Porcelain tactile theme, and crisp light E-Ink modes for e-reader displays.</p>
-        </article>
-        <article class="cap-card span-5">
-          <h3>07. 100% Local Privacy</h3>
-          <p>All operations on your books run 100% locally on your device, with no accounts and no file uploads to servers.</p>
-        </article>
-        <article class="cap-card span-7">
-          <h3>08. Automatic 1-Tap Migration to BooKomX</h3>
-          <p>Your custom AeBRen templates are exposed locally via read-only FreeSettingsProvider — when you upgrade to the separate upcoming BooKomX flagship app, your templates transfer in one tap.</p>
-        </article>
-      </div>
+      <div class="bento" id="features-bento"></div>
     </section>
 
-    <!-- 4. TWO APPS (AEBREN FREE VS COMING SOON BOOKOMX), FORMATS MATRIX & WHAT'S NEW -->
+    <!-- 4. BOOKOMX (FLAGSHIP) VS AEBREN (COMPANION), FORMATS & CHANGELOGS -->
     <section class="section" id="editions">
       <div class="section-head">
-        <h2 id="editions-heading">AeBRen (Free) &amp; BooKomX (Ad-Free Flagship)</h2>
+        <h2 id="editions-heading">BooKomX (Ad-Free Flagship) &amp; AeBRen (Free Companion)</h2>
       </div>
 
       <div class="editions-grid">
-        <article class="edition-card">
-          <p class="edition-kicker" id="free-badge">AeBRen · Free &amp; Unlimited</p>
-          <p id="free-summary">
-            AeBRen (com.aebren.app) is completely free with unlimited batch renaming, non-intrusive Google AdMob ads, 6 core template tags + if(), author folder sorting ({authors}/), Porcelain &amp; light E-Ink themes, core file manager, read-only metadata/cover viewing, manual filename rename, and local template export for BooKomX.
-          </p>
+        <article class="edition-card edition-card-flagship">
+          <p class="edition-kicker" id="bookomx-badge">BooKomX &middot; Ad-Free Flagship (com.bookomx.app)</p>
+          <p id="bookomx-intro">Transparent Licensing (Zero Ads):</p>
+          <ul class="clean-list" id="bookomx-list"></ul>
         </article>
 
-        <article class="edition-card edition-card-pro">
-          <p class="edition-kicker" id="pro-badge">BooKomX · Ad-Free Flagship</p>
-          <p id="pro-intro">BooKomX — Book Kommander eXtended (com.bookomx.app) is a separate ad-free flagship app on Google Play (subscription with 3-day free trial or one-time lifetime license):</p>
-          <ul class="clean-list" id="pro-list">
-            <li>Zero ads + direct in-place embedded metadata &amp; cover editing (plus Markdown YAML support).</li>
-            <li>Offline fragment OCR, bibliographic catalog lookup, and a built-in e-book reader (fullscreen &amp; Quick View panel).</li>
-            <li>3-mode multi-panel commander (2–5 independent panels on tablets &amp; phones with reordering, 1-panel horizontal scrolling, Files / List / Preview), Drag &amp; Drop, and custom folder-tree auto-sorting.</li>
-            <li>Ancient Parchment Scroll reading theme (6 styles incl. Night &amp; E-Ink) + Bookmarks &amp; Highlights Knowledge Base: highlight search, tap-to-edit popover, #tags, PNG/SVG Quote Cards, and cross-book Catalog &ldquo;Bookmarks &amp; Quotes&rdquo; hub with 1-tap jump into the book.</li>
-            <li>Exact Duplicate Finder (SHA-256), local Recycle Bin (.BooKomXTrash), 14-field advanced search, Regex Workbench, dark &amp; Green Metal themes, JSON backup/restore, and 1-tap template migration from AeBRen.</li>
-          </ul>
+        <article class="edition-card">
+          <p class="edition-kicker" id="aebren-badge">AeBRen &middot; Free Lightweight Companion (com.aebren.app)</p>
+          <p id="aebren-summary"></p>
+          <p style="margin-top: auto; padding-top: 8px;">
+            <a class="contact-link" href="https://play.google.com/store/apps/details?id=com.aebren.app" target="_blank" rel="noopener noreferrer">
+              Google Play &middot; com.aebren.app
+            </a>
+          </p>
         </article>
       </div>
 
       <div class="section-head" style="margin-bottom: 20px;">
         <h2 id="formats-heading">Supported formats &amp; technical scope</h2>
-        <p id="formats-lead">Neither AeBRen nor BooKomX ever cracks or removes DRM. Protected files are skipped safely.</p>
+        <p id="formats-lead">Neither BooKomX nor AeBRen ever cracks or removes DRM. Protected files are safely skipped.</p>
       </div>
 
       <table class="spec-table">
         <tbody>
           <tr>
-            <th scope="row" id="fmt-rw-label">AeBRen (Read metadata &amp; rename)</th>
-            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, DjVu, CBZ, CBR (read-only UnRAR), CB7, CBT, CBA, *.fb2.zip / *.zip</td>
+            <th scope="row" id="fmt-rw-label">Direct metadata &amp; cover write (BooKomX)</th>
+            <td class="mono bidi-ltr">EPUB 2/3, KEPUB, FB2, FB3, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, CBZ (ComicInfo.xml), Markdown (YAML), *.fb2.zip / *.zip</td>
           </tr>
           <tr>
-            <th scope="row" id="fmt-ro-label">BooKomX (Direct metadata &amp; cover write)</th>
-            <td class="mono bidi-ltr">FB2, FB3, EPUB 2/3, KEPUB, MOBI, AZW / AZW3, AZW8 / KFX (unencrypted), PDF, CBZ (ComicInfo.xml), Markdown (YAML), *.zip (DjVu / CBR / CB7 / CBT / CBA read-only)</td>
+            <th scope="row" id="fmt-ro-label">Read, rename &amp; built-in viewing</th>
+            <td class="mono bidi-ltr">All formats above + DjVu, CBR (official read-only UnRAR), CB7, CBT, CBA, TXT, RTF, HTML, DOC, DOCX, ODT</td>
           </tr>
           <tr>
-            <th scope="row" id="fmt-drm-label">DRM &amp; safety</th>
-            <td id="fmt-drm-val">DRM-protected books are skipped safely; interactive conflict queue prevents accidental overwrites.</td>
+            <th scope="row" id="fmt-drm-label">DRM &amp; file safety</th>
+            <td id="fmt-drm-val">DRM-protected books are skipped safely; interactive conflict queue and local .BooKomXTrash protect your collection.</td>
           </tr>
         </tbody>
       </table>
 
       <div class="changelog-grid">
         <div class="changelog-box">
-          <h3 id="changelog-title">What’s New in v1.0.3</h3>
-          <ul class="clean-list" id="changelog-list">
-            <li>Unlimited free batch renaming — no daily file cap — with 6 core tags, conditional if() formulas, and author folder sorting ({authors}/).</li>
-            <li>Full e-book, comic &amp; manga format support (FB2/3, EPUB 2/3, KEPUB, MOBI, AZW/AZW3, AZW8, KFX, PDF, DjVu, CBZ, CBR via official read-only UnRAR, CB7, CBT, CBA, *.zip) with read-only metadata view &amp; manual filename rename.</li>
-            <li>Added crisp light E-Ink themes alongside Porcelain, streamlined file manager, and 40 languages (incl. RTL).</li>
-            <li>Added local FreeSettingsProvider for seamless 1-tap template migration to the BooKomX flagship app.</li>
-          </ul>
+          <h3 id="bookomx-changelog-title">BooKomX &middot; Version 1.0.0</h3>
+          <ul class="clean-list" id="bookomx-changelog-list"></ul>
         </div>
         <div class="changelog-box">
-          <h3 id="bookomx-changelog-title">BooKomX · Version 1.0.0</h3>
-          <ul class="clean-list" id="bookomx-changelog-list">
-            <li>Multi-Panel Commander (2–5 panels, Files/List/Preview) + Smart Paste &amp; compact toolbar.</li>
-            <li>Built-in reader: Ancient Parchment Scroll theme (6 styles), StarDict/DSL, TTS, Manga RTL &amp; Webtoon strip.</li>
-            <li>Bookmarks &amp; Highlights Knowledge Base: highlight search, #tags, Quote Cards (PNG/SVG) &amp; Catalog Quotes hub with jump-to-book.</li>
-            <li>Direct metadata/cover studio, offline OCR, SHA-256 duplicates, .BooKomXTrash &amp; 40 languages.</li>
-          </ul>
+          <h3 id="aebren-changelog-title">AeBRen &middot; Version 1.0.3</h3>
+          <ul class="clean-list" id="aebren-changelog-list"></ul>
         </div>
       </div>
     </section>
 
-    <!-- 5. PRIVACY, DEVELOPER SUPPORT & FINAL CONVERSION -->
+    <!-- 5. PRIVACY, SUPPORT & FINAL CTA -->
     <section class="section" id="privacy" style="border-bottom: 0;">
       <div class="privacy-grid">
         <div>
           <div class="section-head" style="margin-bottom: 18px;">
             <h2 id="privacy-heading">Local-first privacy by design</h2>
-            <p id="privacy-lead">Your books, directory trees, annotations, and covers never leave your Android device.</p>
+            <p id="privacy-lead">Your books, folder trees, quotes, Knowledge Graph, and covers stay strictly on your Android device.</p>
           </div>
-          <ul class="clean-list" id="privacy-list">
-            <li>No accounts, sign-in walls, or cloud uploads of your e-book library.</li>
-            <li>Storage permissions run strictly on your explicit file actions.</li>
-            <li>Free tier uses Google AdMob &amp; UMP solely for ad delivery and regional consent (GDPR/CCPA).</li>
-          </ul>
+          <ul class="clean-list" id="privacy-list"></ul>
           <p style="margin-top: 20px;">
             <a class="contact-link" id="privacy-cta" href="./privacy.html">Read Full Privacy Policy &amp; EULA</a>
           </p>
@@ -1418,9 +1244,9 @@
           <h3 id="support-heading">Developer &amp; Support</h3>
           <p>
             <strong>Serhiy Yuzchyshyn (#Gr3y)</strong><br />
-            <span class="mono bidi-ltr">com.aebren.app</span> &middot; <span class="mono bidi-ltr">com.bookomx.app</span>
+            <span class="mono bidi-ltr">com.bookomx.app</span> &middot; <span class="mono bidi-ltr">com.aebren.app</span>
           </p>
-          <p id="support-lead">Questions, bug reports, localization feedback, or legal inquiries:</p>
+          <p id="support-lead">Questions, bug reports, localization feedback, or legal inquiries (YouTube guides coming soon):</p>
           <p style="margin-bottom: 0;">
             <a class="contact-link bidi-ltr" href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>
           </p>
@@ -1429,16 +1255,16 @@
 
       <div class="final-cta">
         <div>
-          <h2 id="final-cta-heading">Bring lasting order to your e-book collection</h2>
-          <p id="final-cta-lead">Download AeBRen on Google Play and organize your library 100% offline.</p>
+          <h2 id="final-cta-heading">Take full offline control of your digital library</h2>
+          <p id="final-cta-lead">Explore BooKomX (v1.0.0) — awaiting Google Play release confirmation — or read the complete 40-language documentation.</p>
         </div>
         <a
           class="btn-primary"
           id="final-cta-play"
-          href="https://play.google.com/store/apps/details?id=com.aebren.app"
+          href="https://play.google.com/store/apps/details?id=com.bookomx.app"
           target="_blank"
           rel="noopener noreferrer"
-        >Get on Google Play</a>
+        >BooKomX on Google Play</a>
       </div>
     </section>
   </main>
@@ -1450,7 +1276,7 @@
         <div>&copy; 2026 Serhiy Yuzchyshyn (#Gr3y). All rights reserved.</div>
         <div class="footer-links">
           <a id="footer-privacy" href="./privacy.html">Privacy Policy &amp; Terms</a>
-          <a id="footer-play" href="https://play.google.com/store/apps/details?id=com.aebren.app" target="_blank" rel="noopener noreferrer">Google Play</a>
+          <a id="footer-play" href="https://play.google.com/store/apps/details?id=com.bookomx.app" target="_blank" rel="noopener noreferrer">Google Play (BooKomX)</a>
           <a class="bidi-ltr" href="mailto:gr8gr3y@gmail.com">gr8gr3y@gmail.com</a>
         </div>
       </div>
@@ -1478,21 +1304,21 @@
   <script src="./assets/locales-40.js"></script>
   <script>
     (function () {
-      var data = window.AEBREN_SITE_DATA;
+      var data = window.BOOKOMX_SITE_DATA || window.AEBREN_SITE_DATA;
       if (!data || !data.locales) return;
 
       var locales = data.locales;
       var order = data.order || Object.keys(locales);
       var currentCode = 'en-US';
-      var activeDemoKey = 'conditional';
+      var activeDemoKey = 'tree';
 
       var DEMO_PRESETS = {
-        free: {
-          formula: '{authors} - {title} - {year}',
+        tree: {
+          formula: '{authors} / if({series}, "{series} / {series_num} - ", "") + {title} ({year})',
           rows: [
-            ['download_book_0491_final.fb2.zip', 'Frank Herbert - Dune - 1965.fb2.zip'],
-            ['standalone_novel_scan_2021.epub', 'Andy Weir - Project Hail Mary - 2021.epub'],
-            ['78231_asimov_foundation2.pdf', 'Isaac Asimov - Foundation and Empire - 1952.pdf']
+            ['download_book_0491_final.fb2.zip', 'Frank Herbert/Dune/01 - Dune (1965).fb2.zip'],
+            ['standalone_novel_scan_2021.epub', 'Andy Weir/Project Hail Mary (2021).epub'],
+            ['78231_asimov_foundation2.pdf', 'Isaac Asimov/Foundation/02 - Foundation and Empire (1952).pdf']
           ]
         },
         conditional: {
@@ -1503,21 +1329,25 @@
             ['78231_asimov_foundation2.pdf', 'Isaac Asimov - [Foundation #02] Foundation and Empire.pdf']
           ]
         },
-        pro: {
-          formula: '{authors} / if({series}, "{series} / {series_num} - ", "") + {title} ({year})',
+        simple: {
+          formula: '{authors} - {title} - {year}',
           rows: [
-            ['download_book_0491_final.fb2.zip', 'Frank Herbert/Dune/01 - Dune (1965).fb2.zip'],
-            ['standalone_novel_scan_2021.epub', 'Andy Weir/Project Hail Mary (2021).epub'],
-            ['78231_asimov_foundation2.pdf', 'Isaac Asimov/Foundation/02 - Foundation and Empire (1952).pdf']
+            ['download_book_0491_final.fb2.zip', 'Frank Herbert - Dune - 1965.fb2.zip'],
+            ['standalone_novel_scan_2021.epub', 'Andy Weir - Project Hail Mary - 2021.epub'],
+            ['78231_asimov_foundation2.pdf', 'Isaac Asimov - Foundation and Empire - 1952.pdf']
           ]
         }
       };
 
-      var SCREEN_ASSETS = [
-        { src: './assets/screenshots/01-file-manager.jpg', titleKey: 'screen1Title', descKey: 'screen1Desc' },
-        { src: './assets/screenshots/02-formula-builder.jpg', titleKey: 'screen2Title', descKey: 'screen2Desc' },
-        { src: './assets/screenshots/03-metadata-editor.jpg', titleKey: 'screen3Title', descKey: 'screen3Desc' },
-        { src: './assets/screenshots/04-tablet-dual-pane.jpg', titleKey: 'screen4Title', descKey: 'screen4Desc' }
+      var SCREEN_FILES = [
+        '01-commander-dual-pane.png',
+        '02-template-builder.png',
+        '03-metadata-and-biblio.png',
+        '04-batch-preview.png',
+        '05-catalog-shelf.png',
+        '06-knowledge-graph.png',
+        '07-reader-main.png',
+        '08-reader-quotes-hub.png'
       ];
 
       function byId(id) {
@@ -1535,57 +1365,18 @@
         if (locales[clean]) return clean;
         var lower = clean.toLowerCase();
         var map = {
-          en: 'en-US',
-          'en-us': 'en-US',
-          'en-gb': 'en-US',
-          'en-in': 'en-IN',
-          uk: 'uk',
-          'uk-ua': 'uk',
-          ru: 'ru-RU',
-          'ru-ru': 'ru-RU',
-          de: 'de-DE',
-          es: 'es-ES',
-          fr: 'fr-FR',
-          pt: 'pt-BR',
-          it: 'it-IT',
-          nl: 'nl-NL',
-          pl: 'pl-PL',
-          cs: 'cs-CZ',
-          sk: 'sk',
-          hu: 'hu-HU',
-          ro: 'ro',
-          el: 'el-GR',
-          bg: 'bg',
-          sr: 'sr',
-          hr: 'hr',
-          sl: 'sl',
-          be: 'be',
-          sv: 'sv-SE',
-          nb: 'no-NO',
-          no: 'no-NO',
-          da: 'da-DK',
-          fi: 'fi-FI',
-          lt: 'lt',
-          lv: 'lv',
-          et: 'et',
-          ja: 'ja-JP',
-          'zh-cn': 'zh-CN',
-          'zh-hans': 'zh-CN',
-          zh: 'zh-CN',
-          'zh-tw': 'zh-TW',
-          'zh-hk': 'zh-TW',
-          'zh-hant': 'zh-TW',
-          ko: 'ko-KR',
-          hi: 'hi-IN',
-          ta: 'ta-IN',
-          bn: 'bn-BD',
-          id: 'id',
-          tr: 'tr-TR',
-          kk: 'kk',
-          ar: 'ar',
-          he: 'iw-IL',
-          iw: 'iw-IL',
-          'iw-il': 'iw-IL'
+          en: 'en-US', 'en-us': 'en-US', 'en-gb': 'en-US', 'en-in': 'en-IN',
+          uk: 'uk', 'uk-ua': 'uk', ru: 'ru-RU', 'ru-ru': 'ru-RU',
+          de: 'de-DE', es: 'es-ES', fr: 'fr-FR', pt: 'pt-BR', it: 'it-IT', nl: 'nl-NL',
+          pl: 'pl-PL', cs: 'cs-CZ', sk: 'sk', hu: 'hu-HU', ro: 'ro', el: 'el-GR',
+          bg: 'bg', sr: 'sr', hr: 'hr', sl: 'sl', be: 'be',
+          sv: 'sv-SE', nb: 'no-NO', no: 'no-NO', da: 'da-DK', fi: 'fi-FI',
+          lt: 'lt', lv: 'lv', et: 'et', ja: 'ja-JP',
+          'zh-cn': 'zh-CN', 'zh-hans': 'zh-CN', zh: 'zh-CN',
+          'zh-tw': 'zh-TW', 'zh-hk': 'zh-TW', 'zh-hant': 'zh-TW',
+          ko: 'ko-KR', hi: 'hi-IN', ta: 'ta-IN', bn: 'bn-BD',
+          id: 'id', tr: 'tr-TR', kk: 'kk', ar: 'ar',
+          he: 'iw-IL', iw: 'iw-IL', 'iw-il': 'iw-IL'
         };
         if (map[lower]) return map[lower];
         var base = lower.split('-')[0];
@@ -1647,15 +1438,77 @@
         }
       }
 
+      function renderScreenshots(shots) {
+        var grid = byId('screens-grid');
+        if (!grid) return;
+        grid.textContent = '';
+        for (var i = 0; i < SCREEN_FILES.length; i++) {
+          var file = SCREEN_FILES[i];
+          var pair = (shots && shots[i]) || [file, ''];
+          var card = document.createElement('article');
+          card.className = 'screen-card';
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'screen-trigger';
+          btn.setAttribute('aria-label', pair[0]);
+          (function (idx) {
+            btn.addEventListener('click', function () { showLightbox(idx); });
+          })(i);
+
+          var frame = document.createElement('div');
+          frame.className = 'screen-frame';
+
+          var img = document.createElement('img');
+          img.src = './assets/screenshots/' + file;
+          img.alt = pair[0];
+          img.loading = 'lazy';
+          img.referrerPolicy = 'no-referrer';
+          (function (frameEl) {
+            img.addEventListener('error', function () {
+              frameEl.classList.add('is-missing');
+            });
+          })(frame);
+
+          var fallback = document.createElement('div');
+          fallback.className = 'screen-fallback';
+          var fbTitle = document.createElement('strong');
+          fbTitle.textContent = pair[0];
+          var fbFile = document.createElement('span');
+          fbFile.className = 'mono bidi-ltr';
+          fbFile.textContent = file;
+          fallback.appendChild(fbTitle);
+          fallback.appendChild(fbFile);
+
+          frame.appendChild(img);
+          frame.appendChild(fallback);
+          btn.appendChild(frame);
+
+          var cap = document.createElement('div');
+          cap.className = 'screen-caption';
+          var h3 = document.createElement('h3');
+          h3.textContent = pair[0];
+          var p = document.createElement('p');
+          p.textContent = pair[1];
+          cap.appendChild(h3);
+          cap.appendChild(p);
+
+          card.appendChild(btn);
+          card.appendChild(cap);
+          grid.appendChild(card);
+        }
+      }
+
       function renderBento(features) {
         var bento = byId('features-bento');
         if (!bento) return;
         bento.textContent = '';
-        var spans = ['span-7', 'span-5', 'span-5', 'span-7', 'span-7', 'span-5', 'span-5', 'span-7'];
+        var spans = ['span-7', 'span-5', 'span-5', 'span-7', 'span-7', 'span-5', 'span-5', 'span-7', 'span-6', 'span-6', 'span-12'];
         for (var i = 0; i < features.length; i++) {
           var f = features[i];
           var card = document.createElement('article');
-          card.className = 'cap-card ' + (spans[i] || 'span-6');
+          var isOddLast = (i === features.length - 1) && (features.length % 2 === 1);
+          card.className = 'cap-card ' + (isOddLast ? 'span-12' : (spans[i] || 'span-6'));
 
           var h3 = document.createElement('h3');
           var num = (i + 1 < 10 ? '0' : '') + (i + 1) + '. ';
@@ -1696,6 +1549,7 @@
         setText('nav-privacy', ui.navPrivacy);
         setText('header-cta', ui.ctaPlay);
         setText('lang-label', ui.langLabel);
+        setText('release-banner', ui.releaseBanner);
 
         // Hero
         setText('hero-title', loc.pageTitle);
@@ -1714,17 +1568,10 @@
         setText('fact4-label', ui.fact4Label);
         setText('fact4-value', ui.fact4Value);
 
-        // Screenshots
+        // Screenshots (8 BooKomX cards)
         setText('screens-heading', ui.screensHeading);
         setText('screens-lead', ui.screensLead);
-        setText('screen1-title', ui.screen1Title);
-        setText('screen1-desc', ui.screen1Desc);
-        setText('screen2-title', ui.screen2Title);
-        setText('screen2-desc', ui.screen2Desc);
-        setText('screen3-title', ui.screen3Title);
-        setText('screen3-desc', ui.screen3Desc);
-        setText('screen4-title', ui.screen4Title);
-        setText('screen4-desc', ui.screen4Desc);
+        renderScreenshots(loc.screenshots);
 
         // Formula Demo
         setText('demo-heading', ui.demoHeading);
@@ -1740,28 +1587,27 @@
         setText('features-heading', loc.featuresHeading);
         renderBento(loc.features);
 
-        // Editions & Formats
-        setText('editions-heading', loc.editionsHeading);
-        setText('free-badge', ui.freeBadge);
-        setText('free-summary', loc.freeSummary);
-        setText('pro-badge', ui.proBadge);
-        setText('pro-intro', loc.proIntro);
-        renderBulletList('pro-list', loc.proBullets);
+        // Editions (BooKomX flagship first, AeBRen companion second)
+        setText('editions-heading', ui.editionsHeading);
+        setText('bookomx-badge', ui.bookomxBadge);
+        setText('bookomx-intro', loc.bookomxIntro);
+        renderBulletList('bookomx-list', loc.bookomxBullets);
+        setText('aebren-badge', ui.aebrenBadge);
+        setText('aebren-summary', loc.aebrenSummary);
 
+        // Formats
         setText('formats-heading', ui.formatsHeading);
         setText('formats-lead', ui.formatsLead);
-        setText('fmt-rw-label', ui.fmtReadWrite);
-        setText('fmt-ro-label', ui.fmtReadOnly);
-        setText('fmt-drm-label', ui.fmtDrm);
+        setText('fmt-rw-label', ui.fmtWriteLabel);
+        setText('fmt-ro-label', ui.fmtReadOnlyLabel);
+        setText('fmt-drm-label', ui.fmtDrmLabel);
         setText('fmt-drm-val', ui.fmtDrmVal);
 
-        // Changelog (AeBRen & BooKomX)
-        setText('changelog-title', ui.changelogTitle);
-        renderBulletList('changelog-list', loc.changelogItems);
-        if (loc.bookomxChangelogTitle) setText('bookomx-changelog-title', loc.bookomxChangelogTitle);
-        if (Array.isArray(loc.bookomxChangelogItems) && loc.bookomxChangelogItems.length) {
-          renderBulletList('bookomx-changelog-list', loc.bookomxChangelogItems);
-        }
+        // Changelogs (BooKomX v1.0.0 first, AeBRen v1.0.3 second)
+        setText('bookomx-changelog-title', loc.bookomxChangelogTitle);
+        renderBulletList('bookomx-changelog-list', loc.bookomxChangelogItems);
+        setText('aebren-changelog-title', loc.aebrenChangelogTitle);
+        renderBulletList('aebren-changelog-list', loc.aebrenChangelogItems);
 
         // Privacy, Support & Final CTA
         setText('privacy-heading', ui.privacyHeading);
@@ -1774,7 +1620,7 @@
         setText('final-cta-lead', ui.finalCtaLead);
         setText('final-cta-play', ui.ctaPlay);
 
-        // Footer & Privacy Links
+        // Footer
         var pHref = privacyHrefFor(resolved);
         var pCta = byId('privacy-cta');
         var fPriv = byId('footer-privacy');
@@ -1790,7 +1636,7 @@
         setText('lb-prev', ui.lightboxPrev);
         setText('lb-next', ui.lightboxNext);
 
-        // Honest MT disclaimer note for the 36 machine-translated languages
+        // MT disclaimer notice
         var mtEl = byId('mt-notice');
         if (mtEl) {
           if (loc.mtNotice) {
@@ -1802,7 +1648,6 @@
           }
         }
 
-        // Sync selector & quick official buttons
         var select = byId('lang-select');
         if (select) select.value = resolved;
         document.querySelectorAll('[data-quick-lang]').forEach(function (btn) {
@@ -1810,7 +1655,7 @@
         });
 
         if (persist) {
-          try { localStorage.setItem('aebren_site_lang', resolved); } catch (_) {}
+          try { localStorage.setItem('bookomx_site_lang', resolved); } catch (_) {}
         }
 
         if (syncUrl && window.history && window.history.replaceState) {
@@ -1823,9 +1668,9 @@
         }
       }
 
-      // Interactive Formula Demo wiring
+      // Formula Demo wiring
       function renderDemoPreset(key) {
-        var preset = DEMO_PRESETS[key] || DEMO_PRESETS.conditional;
+        var preset = DEMO_PRESETS[key] || DEMO_PRESETS.tree;
         activeDemoKey = key;
         setText('demo-formula-code', preset.formula);
         var tbody = byId('demo-rows');
@@ -1860,16 +1705,17 @@
       var lbIndex = 0;
 
       function showLightbox(idx) {
-        lbIndex = (idx + SCREEN_ASSETS.length) % SCREEN_ASSETS.length;
-        var asset = SCREEN_ASSETS[lbIndex];
-        var ui = locales[currentCode].ui;
+        lbIndex = (idx + SCREEN_FILES.length) % SCREEN_FILES.length;
+        var file = SCREEN_FILES[lbIndex];
+        var shots = locales[currentCode].screenshots || [];
+        var pair = shots[lbIndex] || [file, ''];
         var img = byId('lb-img');
         if (img) {
-          img.src = asset.src;
-          img.alt = ui[asset.titleKey] || '';
+          img.src = './assets/screenshots/' + file;
+          img.alt = pair[0];
         }
-        setText('lb-title', (ui[asset.titleKey] || '') + ' (' + (lbIndex + 1) + '/' + SCREEN_ASSETS.length + ')');
-        setText('lb-desc', ui[asset.descKey] || '');
+        setText('lb-title', pair[0] + ' (' + (lbIndex + 1) + '/' + SCREEN_FILES.length + ')');
+        setText('lb-desc', pair[1] || '');
         if (lb) {
           lb.hidden = false;
           document.body.style.overflow = 'hidden';
@@ -1882,12 +1728,6 @@
           document.body.style.overflow = '';
         }
       }
-
-      document.querySelectorAll('[data-lightbox-index]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          showLightbox(Number(btn.getAttribute('data-lightbox-index')) || 0);
-        });
-      });
 
       var lbClose = byId('lb-close');
       var lbPrev = byId('lb-prev');
@@ -1920,7 +1760,7 @@
         });
       });
 
-      // Initial language detection: URL ?lang -> localStorage -> navigator.languages -> en-US
+      // Initial language detection
       var browserDetected = detectBrowserLocale();
       populateLanguageSelect(browserDetected);
 
@@ -1930,7 +1770,9 @@
         initial = normalizeLocaleCode(params.get('lang'));
       } catch (_) {}
       if (!initial) {
-        try { initial = normalizeLocaleCode(localStorage.getItem('aebren_site_lang')); } catch (_) {}
+        try {
+          initial = normalizeLocaleCode(localStorage.getItem('bookomx_site_lang') || localStorage.getItem('aebren_site_lang'));
+        } catch (_) {}
       }
       if (!initial) initial = browserDetected;
 
