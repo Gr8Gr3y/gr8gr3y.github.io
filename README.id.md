@@ -14,7 +14,7 @@
 > **Status Rilis:** BooKomX (`com.bookomx.app`, v1.0.0) dan aplikasi pendamping ringan AeBRen (`com.aebren.app`, v1.0.3) telah menyelesaikan pengujian dan menunggu konfirmasi publikasi Google Play.  
 > **Dukungan & Masukan:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Komandan Berkas Multipanel](./assets/screenshots/01-commander-dual-pane.png)
+![01. Komandan Berkas Multipanel](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Blok bersyarat `if()` otomatis melewati pemisah kosong saat buku tidak memiliki 
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Pembuat Rumus Visual if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Pembuat Rumus Visual if()" />
   <figcaption><strong>02. Pembuat Rumus Visual if()</strong> — Susun aturan nama berkas dan folder bersyarat dengan pratinjau langsung tanpa tanda pemisah berlebih.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio Metadata & OCR Offline" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio Metadata & OCR Offline" />
   <figcaption><strong>03. Studio Metadata & OCR Offline</strong> — Edit tag dan sampul langsung di berkas, cari bibliografi, atau gunakan OCR offline.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Pratinjau Sebelum / Sesudah & Antrean Konflik" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Pratinjau Sebelum / Sesudah & Antrean Konflik" />
   <figcaption><strong>04. Pratinjau Sebelum / Sesudah & Antrean Konflik</strong> — Periksa setiap nama dan jalur baru sebelum diterapkan — tanpa risiko menimpa berkas.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Akses semua markah dan kutipan lintas buku di tab ke-4 “Kutipan” pembaca ser
 3. Ketuk “Buka di Buku” untuk langsung melompat ke bagian yang tepat.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Katalog Perpustakaan & Rak Cerdas" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Katalog Perpustakaan & Rak Cerdas" />
   <figcaption><strong>05. Katalog Perpustakaan & Rak Cerdas</strong> — Satukan e-book, komik, terjemahan, edisi, dan buku cetak dalam satu katalog lokal.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Buka Frankenstein di tema Sepia atau E-Ink, sorot Villa Diodati & Lord Byron lal
 Saat membaca Verne atau Dracula, buka Graf atau Backlinks di Mary Shelley—kutipan, terjemahan, dan 1816 muncul seketika secara luring.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Graf Pengetahuan Interaktif" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Graf Pengetahuan Interaktif" />
   <figcaption><strong>06. Graf Pengetahuan Interaktif</strong> — Jelajahi hubungan antar penulis, karya, penerjemah, tempat, dan era secara visual.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rancang inisial 3D dan bingkai halaman dengan Rust/WASM Art Core 7.0, impor pake
 > 💡 **Tips:** File Microsoft Word .doc dan .doc.zip lama terbuka sepenuhnya luring dengan parser OLE2 bawaan.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Pembaca Bawaan & Gulungan Perkamen Kuno" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Pembaca Bawaan & Gulungan Perkamen Kuno" />
   <figcaption><strong>07. Pembaca Bawaan & Gulungan Perkamen Kuno</strong> — Baca EPUB, FB2, PDF, DjVu, komik, dan manga dengan 12 tema (termasuk Perkamen & E-Ink), kamus, dan TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Markah, #Tag & Kartu Kutipan" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Markah, #Tag & Kartu Kutipan" />
   <figcaption><strong>08. Markah, #Tag & Kartu Kutipan</strong> — Cari sorotan di seluruh perpustakaan, buat Kartu Kutipan PNG/SVG, dan lompat langsung ke halamannya.</figcaption>
 </figure>
 

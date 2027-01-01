@@ -14,7 +14,7 @@
 > **Статус на изданието:** BooKomX (`com.bookomx.app`, v1.0.0) и лекият спътник AeBRen (`com.aebren.app`, v1.0.3) завършиха тестването и очакват потвърждение за публикация в Google Play.  
 > **Поддръжка и обратна връзка:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Многопанелен файлов мениджър](./assets/screenshots/01-commander-dual-pane.png)
+![01. Многопанелен файлов мениджър](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ BooKomX работи 100% офлайн без реклами, регистрац
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Визуален конструктор на формули if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Визуален конструктор на формули if()" />
   <figcaption><strong>02. Визуален конструктор на формули if()</strong> — Създавайте условни шаблони за имена и папки с преглед на живо без излишни знаци.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Студио за метаданни и офлайн OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Студио за метаданни и офлайн OCR" />
   <figcaption><strong>03. Студио за метаданни и офлайн OCR</strong> — Редактирайте тагове и корици директно във файла или разпознавайте корици чрез офлайн OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Преглед Преди / След и опашка за конфликти" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Преглед Преди / След и опашка за конфликти" />
   <figcaption><strong>04. Преглед Преди / След и опашка за конфликти</strong> — Проверете всяко ново име и път преди изпълнение — без риск от презаписване.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ BooKomX работи 100% офлайн без реклами, регистрац
 3. Натиснете „Отвори в книгата“ за точен преход към откъса.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Каталог на библиотеката и умни рафтове" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Каталог на библиотеката и умни рафтове" />
   <figcaption><strong>05. Каталог на библиотеката и умни рафтове</strong> — Обединете е-книги, комикси, преводи, издания и хартиени книги в един локален каталог.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ graph LR
 Докато четете Жул Верн или „Дракула“, отворете Графа или Обратните връзки при Мери Шели — цитатите, преводите и лятото на 1816 г. се появяват мигновено офлайн.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Интерактивен Граф на знанията" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Интерактивен Граф на знанията" />
   <figcaption><strong>06. Интерактивен Граф на знанията</strong> — Изследвайте визуално връзките между автори, произведения, преводачи, места и епохи.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ graph LR
 > 💡 **Съвет:** Старите Word .doc и .doc.zip файлове се отварят изцяло офлайн чрез вградения OLE2 парсер.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Вграден четец и Древен свитък" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Вграден четец и Древен свитък" />
   <figcaption><strong>07. Вграден четец и Древен свитък</strong> — Четете EPUB, FB2, PDF, DjVu, комикси и манга с 12 теми (вкл. Свитък и E-Ink), речници и TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Отметки, #тагове и Карти с цитати" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Отметки, #тагове и Карти с цитати" />
   <figcaption><strong>08. Отметки, #тагове и Карти с цитати</strong> — Търсете отбелязвания в цялата библиотека, създавайте PNG/SVG карти и се връщайте на страницата с едно докосване.</figcaption>
 </figure>
 

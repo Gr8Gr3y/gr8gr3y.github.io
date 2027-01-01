@@ -14,7 +14,7 @@
 > **Κατάσταση κυκλοφορίας:** Το BooKomX (`com.bookomx.app`, v1.0.0) και η ελαφριά συνοδευτική εφαρμογή AeBRen (`com.aebren.app`, v1.0.3) ολοκλήρωσαν τις δοκιμές και αναμένουν έγκριση δημοσίευσης στο Google Play.  
 > **Υποστήριξη & επικοινωνία:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Πολυπαραθυρικός διαχειριστής αρχείων](./assets/screenshots/01-commander-dual-pane.png)
+![01. Πολυπαραθυρικός διαχειριστής αρχείων](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Οπτικός δημιουργός τύπων if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Οπτικός δημιουργός τύπων if()" />
   <figcaption><strong>02. Οπτικός δημιουργός τύπων if()</strong> — Δημιουργήστε έξυπνα πρότυπα ονομάτων και φακέλων με ζωντανή προεπισκόπηση χωρίς περιττά σύμβολα.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Στούντιο μεταδεδομένων & Offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Στούντιο μεταδεδομένων & Offline OCR" />
   <figcaption><strong>03. Στούντιο μεταδεδομένων & Offline OCR</strong> — Επεξεργαστείτε ετικέτες και εξώφυλλα απευθείας στο αρχείο ή αναγνωρίστε εξώφυλλα μέσω offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Προεπισκόπηση Πριν / Μετά & ουρά συγκρούσεων" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Προεπισκόπηση Πριν / Μετά & ουρά συγκρούσεων" />
   <figcaption><strong>04. Προεπισκόπηση Πριν / Μετά & ουρά συγκρούσεων</strong> — Ελέγξτε κάθε νέο όνομα και διαδρομή πριν την εκτέλεση — χωρίς κίνδυνο αντικατάστασης.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@
 3. Πατήστε «Άνοιγμα στο βιβλίο» για άμεση μετάβαση στο ακριβές σημείο.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Κατάλογος βιβλιοθήκης & έξυπνα ράφια" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Κατάλογος βιβλιοθήκης & έξυπνα ράφια" />
   <figcaption><strong>05. Κατάλογος βιβλιοθήκης & έξυπνα ράφια</strong> — Ενώστε e-books, κόμικς, μεταφράσεις, εκδόσεις και έντυπα βιβλία σε έναν τοπικό κατάλογο.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ graph LR
 Καθώς διαβάζετε Ιούλιο Βερν ή Δράκουλα, ανοίξτε τον Γράφο ή τα Backlinks στη Μαίρη Σέλεϊ — όλα τα αποσπάσματα, οι μεταφράσεις και το 1816 εμφανίζονται αμέσως εκτός σύνδεσης.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Διαδραστικός Γράφος γνώσης" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Διαδραστικός Γράφος γνώσης" />
   <figcaption><strong>06. Διαδραστικός Γράφος γνώσης</strong> — Εξερευνήστε οπτικά τις συνδέσεις μεταξύ συγγραφέων, έργων, μεταφραστών, τόπων και εποχών.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ graph LR
 > 💡 **Συμβουλή:** Τα παλαιά αρχεία Word .doc και .doc.zip ανοίγουν πλήρως εκτός σύνδεσης με τον ενσωματωμένο OLE2 αναλυτή.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Ενσωματωμένος αναγνώστης & Αρχαίος Πάπυρος" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Ενσωματωμένος αναγνώστης & Αρχαίος Πάπυρος" />
   <figcaption><strong>07. Ενσωματωμένος αναγνώστης & Αρχαίος Πάπυρος</strong> — Διαβάστε EPUB, FB2, PDF, DjVu, κόμικς και μάνγκα με 12 θέματα (Πάπυρος & E-Ink), λεξικά και TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Σελιδοδείκτες, #ετικέτες & Κάρτες αποσπασμάτων" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Σελιδοδείκτες, #ετικέτες & Κάρτες αποσπασμάτων" />
   <figcaption><strong>08. Σελιδοδείκτες, #ετικέτες & Κάρτες αποσπασμάτων</strong> — Αναζητήστε επισημάνσεις σε όλη τη βιβλιοθήκη, δημιουργήστε κάρτες PNG/SVG και μεταβείτε αμέσως στη σελίδα.</figcaption>
 </figure>
 

@@ -14,7 +14,7 @@
 > **发布状态:** BooKomX（`com.bookomx.app`，v1.0.0）与轻量伴侣 AeBRen（`com.aebren.app`，v1.0.3）已完成测试，正在等待 Google Play 上架审核确认。  
 > **支持与反馈:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. 多面板文件管理器](./assets/screenshots/01-commander-dual-pane.png)
+![01. 多面板文件管理器](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ BooKomX 100% 离线运行，无广告、无账号、无云端追踪，支持 20+
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. 可视化 if() 公式构建器" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. 可视化 if() 公式构建器" />
   <figcaption><strong>02. 可视化 if() 公式构建器</strong> — 实时预览条件命名与目录树模板，彻底告别多余的括号与连字符。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. 元数据工作室与离线 OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. 元数据工作室与离线 OCR" />
   <figcaption><strong>03. 元数据工作室与离线 OCR</strong> — 直接写回文件标签与封面，支持书目查询和本地离线 OCR 识别。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. 安全的重命名前后对比与冲突队列" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. 安全的重命名前后对比与冲突队列" />
   <figcaption><strong>04. 安全的重命名前后对比与冲突队列</strong> — 应用前逐条核对新文件名与路径，避免意外覆盖。</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ BooKomX 100% 离线运行，无广告、无账号、无云端追踪，支持 20+
 3. 点击任意引文的“在书中打开”，直接精准跳转至对应章节和段落。
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. 藏书目录与智能书架" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. 藏书目录与智能书架" />
   <figcaption><strong>05. 藏书目录与智能书架</strong> — 将电子书、漫画、译本、不同版本与纸质书统一管理在同一本地目录中。</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ graph LR
 之后读凡尔纳或《德古拉》时，打开玛丽·雪莱的图谱或反向链接，所有摘录、译本与 1816 时间线离线即现。
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. 交互式知识图谱" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. 交互式知识图谱" />
   <figcaption><strong>06. 交互式知识图谱</strong> — 以可视化图谱探索作者、作品、译者、地点与时代之间的关联。</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ graph LR
 > 💡 **小贴士:** 内置零依赖 OLE2 解析器，无需任何外部办公软件即可离线打开经典 Word .doc 与 .doc.zip 文件。
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. 内置阅读器与古羊皮卷主题" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. 内置阅读器与古羊皮卷主题" />
   <figcaption><strong>07. 内置阅读器与古羊皮卷主题</strong> — 畅读 EPUB、FB2、PDF、DjVu、漫画与日漫，支持 12 款主题（含羊皮卷与 E-Ink）、词典与 TTS 朗读。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. 书签、#标签与金句卡片中心" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. 书签、#标签与金句卡片中心" />
   <figcaption><strong>08. 书签、#标签与金句卡片中心</strong> — 跨书检索高亮笔记，生成 PNG/SVG 金句卡片并一键跳回原页。</figcaption>
 </figure>
 

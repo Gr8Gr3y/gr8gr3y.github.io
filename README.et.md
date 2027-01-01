@@ -14,7 +14,7 @@
 > **Avaldamise staatus:** BooKomX (`com.bookomx.app`, v1.0.0) ja kerge kaasrakendus AeBRen (`com.aebren.app`, v1.0.3) on testimise lõpetanud ning ootavad Google Play avaldamiskinnitust.  
 > **Tugi ja tagasiside:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Mitmepaneeliline failihaldur](./assets/screenshots/01-commander-dual-pane.png)
+![01. Mitmepaneeliline failihaldur](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Tingimuslikud `if()`-plokid jätavad tühjad eraldajad automaatselt vahele, kui 
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visuaalne if()-valemikoostaja" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visuaalne if()-valemikoostaja" />
   <figcaption><strong>02. Visuaalne if()-valemikoostaja</strong> — Loo tingimuslikke nime- ja kaustamalle reaalajas eelvaatega ilma üleliigsete märkideta.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metaandmete stuudio ja võrguühenduseta OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metaandmete stuudio ja võrguühenduseta OCR" />
   <figcaption><strong>03. Metaandmete stuudio ja võrguühenduseta OCR</strong> — Muuda silte ja kaasi otse failis, otsi bibliograafiat või kasuta võrguühenduseta OCR-i.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Turvaline Enne / Pärast eelvaade" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Turvaline Enne / Pärast eelvaade" />
   <figcaption><strong>04. Turvaline Enne / Pärast eelvaade</strong> — Kontrolli iga uut nime ja teed enne käivitamist — ilma ülekirjutamise ohuta.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Kõik järjehoidjad ja tsitaadid on koondatud lugeja 4. vahekaardile „Tsitaadi
 3. Puuduta „Ava raamatus“, et hüpata täpsesse kohta.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Raamatukogu kataloog ja nutiriiulid" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Raamatukogu kataloog ja nutiriiulid" />
   <figcaption><strong>05. Raamatukogu kataloog ja nutiriiulid</strong> — Koonda e-raamatud, koomiksid, tõlked, väljaanded ja paberraamatud ühte kohalikku kataloogi.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Ava „Frankenstein“ Seepia või E-Ink teemas, tõsta esile Villa Diodati ja L
 Lugedes Verne’i või „Draculat“, ava Graaf või Backlinks Mary Shelley juures — tsitaadid, tõlked ja 1816. aasta on kohe võrguühenduseta käepärast.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktiivne Teadmusgraaf" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktiivne Teadmusgraaf" />
   <figcaption><strong>06. Interaktiivne Teadmusgraaf</strong> — Uuri visuaalselt seoseid autorite, teoste, tõlkijate, kohtade ja ajastute vahel.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Loo 3D-initsiaale ja leheraame Rust/WASM Art Core 7.0 abil, kasuta kohalikke tä
 > 💡 **Nipp:** Vanemad Word .doc ja .doc.zip failid avanevad täielikult võrguühenduseta sisseehitatud OLE2 parseriga.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Sisseehitatud lugeja ja Iidne pärgamendirull" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Sisseehitatud lugeja ja Iidne pärgamendirull" />
   <figcaption><strong>07. Sisseehitatud lugeja ja Iidne pärgamendirull</strong> — Loe EPUB-, FB2-, PDF-, DjVu-, koomiksi- ja mangafaile 12 teemaga (sh Pärgament ja E-Ink), sõnastike ja TTS-iga.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Järjehoidjad, #sildid ja Tsitaadikaardid" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Järjehoidjad, #sildid ja Tsitaadikaardid" />
   <figcaption><strong>08. Järjehoidjad, #sildid ja Tsitaadikaardid</strong> — Otsi esiletõsteid kogu raamatukogust, loo PNG/SVG-kaarte ja hüppa ühe puudutusega lehele tagasi.</figcaption>
 </figure>
 

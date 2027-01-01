@@ -14,7 +14,7 @@
 > **Статус издања:** BooKomX (`com.bookomx.app`, v1.0.0) и лагани пратилац AeBRen (`com.aebren.app`, v1.0.3) завршили су тестирање и чекају потврду објављивања на Google Play-у.  
 > **Подршка и повратне информације:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Вишепанелни менаџер датотека](./assets/screenshots/01-commander-dual-pane.png)
+![01. Вишепанелни менаџер датотека](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ BooKomX ради 100% офлајн без реклама, налога и пра
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Визуелни конструктор формула if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Визуелни конструктор формула if()" />
   <figcaption><strong>02. Визуелни конструктор формула if()</strong> — Креирајте условне шаблоне имена и фасцикли са прегледом уживо без сувишних знакова.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Студио метаподатака и офлајн OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Студио метаподатака и офлајн OCR" />
   <figcaption><strong>03. Студио метаподатака и офлајн OCR</strong> — Мењајте ознаке и корице директно у датотеци или користите офлајн OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Преглед Пре / После и ред сукоба" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Преглед Пре / После и ред сукоба" />
   <figcaption><strong>04. Преглед Пре / После и ред сукоба</strong> — Проверите свако ново име и путању пре примене — без ризика од преписивања.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Svi obeleživači i citati iz cele biblioteke dostupni su u 4. kartici „Citati
 3. Dodirnite „Otvori u knjizi“ za direktan skok na tačan odlomak.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Каталог библиотеке и паметне полице" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Каталог библиотеке и паметне полице" />
   <figcaption><strong>05. Каталог библиотеке и паметне полице</strong> — Обједините е-књиге, стрипове, преводе, издања и штампане књиге у једном локалном каталогу.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ graph LR
 Док читате Верна или „Дракулу“, отворите Граф или Повратне везе код Мери Шели — цитати, преводи и 1816. година чекају офлајн.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Интерактивни Граф знања" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Интерактивни Граф знања" />
   <figcaption><strong>06. Интерактивни Граф знања</strong> — Визуелно истражите везе између аутора, дела, преводилаца, места и епоха.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Prebacujte pretragu između „Ceo tekst“ i „Isticanja“, dodirnite istaknu
 > 💡 **Савет:** Старији Word .doc и .doc.zip фајлови се отварају потпуно офлајн уграђеним OLE2 парсером.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Уграђени читач и Древни свитак" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Уграђени читач и Древни свитак" />
   <figcaption><strong>07. Уграђени читач и Древни свитак</strong> — Читајте EPUB, FB2, PDF, DjVu, стрипове и мангу уз 12 тема (укљ. Свитак и E-Ink), речнике и TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Обележивачи, #ознаке и Картице цитата" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Обележивачи, #ознаке и Картице цитата" />
   <figcaption><strong>08. Обележивачи, #ознаке и Картице цитата</strong> — Претражујте истицања кроз целу библиотеку, правите PNG/SVG картице и вратите се на страницу једним додиром.</figcaption>
 </figure>
 

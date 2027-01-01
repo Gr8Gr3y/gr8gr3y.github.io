@@ -14,7 +14,7 @@
 > **Veröffentlichungsstatus:** BooKomX (`com.bookomx.app`, v1.0.0) und der schlanke Begleiter AeBRen (`com.aebren.app`, v1.0.3) haben die Testphase abgeschlossen und warten auf die Freigabe bei Google Play.  
 > **Support & Feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Multi-Panel-Dateicommander](./assets/screenshots/01-commander-dual-pane.png)
+![01. Multi-Panel-Dateicommander](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -226,17 +226,17 @@ Bedingte `if()`-Blöcke blenden leere Trennzeichen automatisch aus, wenn ein Buc
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visueller if()-Formel-Baukasten" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visueller if()-Formel-Baukasten" />
   <figcaption><strong>02. Visueller if()-Formel-Baukasten</strong> — Erstellen Sie bedingte Dateinamen- und Ordnerbaum-Vorlagen mit Live-Vorschau ohne überflüssige Trennzeichen.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metadaten-Studio & Offline-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metadaten-Studio & Offline-OCR" />
   <figcaption><strong>03. Metadaten-Studio & Offline-OCR</strong> — Bearbeiten Sie Tags und Cover direkt in der Datei, suchen Sie Bibliografiedaten oder nutzen Sie Offline-OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Sichere Vorher/Nachher-Vorschau" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Sichere Vorher/Nachher-Vorschau" />
   <figcaption><strong>04. Sichere Vorher/Nachher-Vorschau</strong> — Prüfen Sie jeden neuen Dateinamen und Pfad vor der Ausführung — mit interaktiver Konfliktwarteschlange.</figcaption>
 </figure>
 
@@ -283,7 +283,7 @@ Finden Sie alle Lesezeichen und Zitate buchübergreifend im 4. Tab „Zitate“ 
 3. Tippen Sie auf „Im Buch öffnen“, um direkt zum exakten Kapitel und Zitat im Reader zu springen.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Bibliothekskatalog & Intelligente Regale" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Bibliothekskatalog & Intelligente Regale" />
   <figcaption><strong>05. Bibliothekskatalog & Intelligente Regale</strong> — Vereinen Sie E-Books, Comics, Übersetzungen, Ausgaben und gedruckte Bücher in einem lokalen Katalog.</figcaption>
 </figure>
 
@@ -353,7 +353,7 @@ Fassen Sie Poes Original und Baudelaires Übersetzung unter einem Werk zusammen 
 Wenn Sie später Jules Verne oder Dracula lesen, zeigt ein Blick in Graph-Explorer oder Backlinks sofort alle Zitate, Übersetzungen und Ereignisse von 1816 – komplett offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktiver Wissensgraph" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktiver Wissensgraph" />
   <figcaption><strong>06. Interaktiver Wissensgraph</strong> — Entdecken Sie Verbindungen zwischen Autoren, Werken, Übersetzern, Orten und Epochen visuell im Graphen.</figcaption>
 </figure>
 
@@ -444,12 +444,12 @@ Gestalten Sie 3D-Initialen und Seitenrahmen mit Rust/WASM Art Core 7.0, laden Si
 > 💡 **Tipp:** Ältere Word-.doc- und .doc.zip-Dokumente werden vollständig offline per Clean-Room-OLE2-Parser geöffnet.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Integrierter Reader & Alte Pergamentrolle" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Integrierter Reader & Alte Pergamentrolle" />
   <figcaption><strong>07. Integrierter Reader & Alte Pergamentrolle</strong> — Lesen Sie EPUB, FB2, PDF, DjVu, Comics und Manga mit 12 Themes (inkl. Pergamentrolle & E-Ink), Wörterbüchern und TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Lesezeichen, #Tags & Zitatkarten-Hub" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Lesezeichen, #Tags & Zitatkarten-Hub" />
   <figcaption><strong>08. Lesezeichen, #Tags & Zitatkarten-Hub</strong> — Durchsuchen Sie Markierungen bibliotheksweit, erstellen Sie PNG/SVG-Zitatkarten und springen Sie direkt zur Textstelle.</figcaption>
 </figure>
 

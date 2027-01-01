@@ -14,7 +14,7 @@
 > **Stato di rilascio:** BooKomX (`com.bookomx.app`, v1.0.0) e il compagno leggero AeBRen (`com.aebren.app`, v1.0.3) hanno completato i test e attendono conferma di pubblicazione su Google Play.  
 > **Supporto e feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Gestore file multipannello](./assets/screenshots/01-commander-dual-pane.png)
+![01. Gestore file multipannello](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -192,17 +192,17 @@ I blocchi condizionali `if()` omettono automaticamente i separatori vuoti quando
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Costruttore visivo di formule if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Costruttore visivo di formule if()" />
   <figcaption><strong>02. Costruttore visivo di formule if()</strong> — Crea regole condizionali per nomi e cartelle con anteprima live e senza separatori superflui.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio metadati e OCR offline" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio metadati e OCR offline" />
   <figcaption><strong>03. Studio metadati e OCR offline</strong> — Modifica tag e copertine direttamente nel file, cerca bibliografia o usa l’OCR offline.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Anteprima Prima / Dopo e coda conflitti" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Anteprima Prima / Dopo e coda conflitti" />
   <figcaption><strong>04. Anteprima Prima / Dopo e coda conflitti</strong> — Controlla ogni nuovo nome e percorso prima della rinomina in blocco, evitando sovrascritture.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ Ritrova tutti i segnalibri e le citazioni della biblioteca nella 4ª scheda «Ci
 3. Tocca «Apri nel libro» per saltare direttamente al capitolo e al brano esatto.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Catalogo libreria e scaffali intelligenti" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Catalogo libreria e scaffali intelligenti" />
   <figcaption><strong>05. Catalogo libreria e scaffali intelligenti</strong> — Unisci e-book, fumetti, traduzioni, edizioni e libri cartacei in un unico catalogo locale.</figcaption>
 </figure>
 
@@ -311,7 +311,7 @@ Apri Frankenstein in tema Seppia o E-Ink, evidenzia il passo su Villa Diodati e 
 Leggendo Jules Verne o Dracula, apri Grafo o Backlink su Mary Shelley: citazioni, traduzioni ed eventi del 1816 appaiono subito, offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Grafo della conoscenza interattivo" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Grafo della conoscenza interattivo" />
   <figcaption><strong>06. Grafo della conoscenza interattivo</strong> — Esplora visivamente i legami tra autori, opere, traduttori, luoghi ed epoche.</figcaption>
 </figure>
 
@@ -402,12 +402,12 @@ Crea capilettera 3D e cornici decorative con Rust/WASM Art Core 7.0, carica pacc
 > 💡 **Suggerimento:** I file Microsoft Word .doc e .doc.zip si aprono offline grazie al parser OLE2 integrato.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Lettore integrato e Pergamena Antica" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Lettore integrato e Pergamena Antica" />
   <figcaption><strong>07. Lettore integrato e Pergamena Antica</strong> — Leggi EPUB, FB2, PDF, DjVu, fumetti e manga con 12 temi (incl. Pergamena ed E-Ink), dizionari e sintesi vocale TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Segnalibri, #tag e Schede citazione" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Segnalibri, #tag e Schede citazione" />
   <figcaption><strong>08. Segnalibri, #tag e Schede citazione</strong> — Cerca evidenziazioni in tutta la libreria, genera schede PNG/SVG e torna subito alla pagina esatta.</figcaption>
 </figure>
 

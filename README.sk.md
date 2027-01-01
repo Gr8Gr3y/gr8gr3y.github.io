@@ -14,7 +14,7 @@
 > **Stav vydania:** BooKomX (`com.bookomx.app`, v1.0.0) a ľahký doplnok AeBRen (`com.aebren.app`, v1.0.3) ukončili testovanie a čakajú na potvrdenie publikácie na Google Play.  
 > **Podpora a spätná väzba:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Viacpanelový správca súborov](./assets/screenshots/01-commander-dual-pane.png)
+![01. Viacpanelový správca súborov](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -198,17 +198,17 @@ Podmienkové bloky `if()` automaticky skryjú prázdne oddeľovače, ak kniha ne
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Vizuálny tvorca vzorcov if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Vizuálny tvorca vzorcov if()" />
   <figcaption><strong>02. Vizuálny tvorca vzorcov if()</strong> — Vytvárajte šikovné šablóny názvov a priečinkov so živým náhľadom bez nadbytočných znakov.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Štúdio metadát a offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Štúdio metadát a offline OCR" />
   <figcaption><strong>03. Štúdio metadát a offline OCR</strong> — Upravujte tagy a obálky priamo v súbore, hľadajte bibliografiu alebo použite offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Náhľad Pred / Po a front konfliktov" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Náhľad Pred / Po a front konfliktov" />
   <figcaption><strong>04. Náhľad Pred / Po a front konfliktov</strong> — Skontrolujte každý nový názov a cestu pred spustením — bez rizika prepísania.</figcaption>
 </figure>
 
@@ -247,7 +247,7 @@ Všetky záložky a citáty z celej knižnice nájdete na 4. karte „Citáty“
 3. Ťuknite na „Otvoriť v knihe“ pre okamžitý prechod na presné miesto.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Katalóg knižnice a šikovné police" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Katalóg knižnice a šikovné police" />
   <figcaption><strong>05. Katalóg knižnice a šikovné police</strong> — Zjednoťte e-knihy, komiksy, preklady, vydania a papierové knihy v jednom katalógu.</figcaption>
 </figure>
 
@@ -317,7 +317,7 @@ Otvorte Frankensteina v téme Sépia alebo E-Ink, zvýraznite zmienku o Vile Dio
 Pri čítaní Verna či Draculu otvorte Graf alebo Spätné odkazy pri Mary Shelley — citáty, preklady aj rok 1816 sú pripravené offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktívny Graf znalostí" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktívny Graf znalostí" />
   <figcaption><strong>06. Interaktívny Graf znalostí</strong> — Preskúmajte vizuálne vzťahy medzi autormi, dielami, prekladateľmi, miestami a obdobiami.</figcaption>
 </figure>
 
@@ -404,12 +404,12 @@ Tvorte 3D iniciály a rámy strán s Rust/WASM Art Core 7.0, inštalujte lokaliz
 > 💡 **Tip:** Staršie súbory Word .doc a .doc.zip sa otvárajú plne offline vstavaným OLE2 parserom.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Vstavaná čítačka a Staroveký zvitok" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Vstavaná čítačka a Staroveký zvitok" />
   <figcaption><strong>07. Vstavaná čítačka a Staroveký zvitok</strong> — Čítajte EPUB, FB2, PDF, DjVu, komiksy a mangu s 12 motívmi (vrát. Zvitku a E-Ink), slovníkmi a TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Záložky, #tagy a Karty citátov" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Záložky, #tagy a Karty citátov" />
   <figcaption><strong>08. Záložky, #tagy a Karty citátov</strong> — Hľadajte zvýraznenia v celej knižnici, tvorte PNG/SVG karty a vracajte sa na stránku jedným ťuknutím.</figcaption>
 </figure>
 

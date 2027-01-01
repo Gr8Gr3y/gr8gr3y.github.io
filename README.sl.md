@@ -14,7 +14,7 @@
 > **Status izdaje:** BooKomX (`com.bookomx.app`, v1.0.0) in lahki spremljevalec AeBRen (`com.aebren.app`, v1.0.3) sta zaključila testiranje in čakata na potrditev objave v Google Play.  
 > **Podpora in povratne informacije:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Večpanelni upravljalnik datotek](./assets/screenshots/01-commander-dual-pane.png)
+![01. Večpanelni upravljalnik datotek](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Pogojni bloki `if()` samodejno izpustijo prazna ločila, kadar knjiga ne pripada
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Vizualni graditelj formul if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Vizualni graditelj formul if()" />
   <figcaption><strong>02. Vizualni graditelj formul if()</strong> — Sestavite pogojne predloge imen in map s predogledom v živo brez odvečnih znakov.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio metapodatkov in offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio metapodatkov in offline OCR" />
   <figcaption><strong>03. Studio metapodatkov in offline OCR</strong> — Urejajte oznake in naslovnice neposredno v datoteki ali uporabite offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Predogled Prej / Potem in vrsta sporov" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Predogled Prej / Potem in vrsta sporov" />
   <figcaption><strong>04. Predogled Prej / Potem in vrsta sporov</strong> — Preverite vsako novo ime in pot pred uporabo — brez tveganja prepisa.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Vsi zaznamki in citati iz celotne knjižnice so zbrani v 4. zavihku „Citati“
 3. Tapnite „Odpri v knjigi“ za neposreden skok na točen odlomek.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Knjižnični katalog in pametne police" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Knjižnični katalog in pametne police" />
   <figcaption><strong>05. Knjižnični katalog in pametne police</strong> — Združite e-knjige, stripe, prevode, izdaje in tiskane knjige v enem lokalnem katalogu.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Odprite Frankensteina v temi Sepija ali E-Ink, označite Vilo Diodati in Lorda B
 Med branjem Verna ali Drakule odprite Graf ali Povratne povezave pri Mary Shelley — citati, prevodi in leto 1816 so takoj na voljo brez povezave.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktivni Graf znanja" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktivni Graf znanja" />
   <figcaption><strong>06. Interaktivni Graf znanja</strong> — Vizualno raziščite povezave med avtorji, deli, prevajalci, kraji in obdobji.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Ustvarjajte 3D začetnice in okvire strani z Rust/WASM Art Core 7.0, uvozite lok
 > 💡 **Nasvet:** Starejše Word .doc in .doc.zip datoteke se odpirajo popolnoma brez povezave z vgrajenim razčlenjevalnikom OLE2.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Vgrajeni bralnik in Starodavni zvitek" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Vgrajeni bralnik in Starodavni zvitek" />
   <figcaption><strong>07. Vgrajeni bralnik in Starodavni zvitek</strong> — Berite EPUB, FB2, PDF, DjVu, stripe in mango z 12 temami (vklj. Zvitek in E-Ink), slovarji in TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Zaznamki, #oznake in Kartice citatov" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Zaznamki, #oznake in Kartice citatov" />
   <figcaption><strong>08. Zaznamki, #oznake in Kartice citatov</strong> — Iščite poudarke po vsej knjižnici, ustvarjajte PNG/SVG kartice in skočite nazaj na stran z enim dotikom.</figcaption>
 </figure>
 

@@ -14,7 +14,7 @@
 > **வெளியீட்டு நிலை:** BooKomX (`com.bookomx.app`, v1.0.0) மற்றும் இலகுவான துணை செயலி AeBRen (`com.aebren.app`, v1.0.3) சோதனைகளை முடித்து Google Play வெளியீட்டு ஒப்புதலுக்காகக் காத்திருக்கின்றன.  
 > **ஆதரவு & கருத்து:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. பல-பலகை கோப்பு மேலாளர்](./assets/screenshots/01-commander-dual-pane.png)
+![01. பல-பலகை கோப்பு மேலாளர்](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen மற்றும் BooKomX இரண்டிலும் புத்
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. காட்சி if() சூத்திர உருவாக்கி" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. காட்சி if() சூத்திர உருவாக்கி" />
   <figcaption><strong>02. காட்சி if() சூத்திர உருவாக்கி</strong> — நேரடி முன்னோட்டத்துடன் வெற்று குறியீடுகள் இல்லாத நிபந்தனை பெயர் & கோப்புறை வார்ப்புருக்கள்.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. மெட்டாடேட்டா ஸ்டுடியோ & ஆஃப்லைன் OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. மெட்டாடேட்டா ஸ்டுடியோ & ஆஃப்லைன் OCR" />
   <figcaption><strong>03. மெட்டாடேட்டா ஸ்டுடியோ & ஆஃப்லைன் OCR</strong> — கோப்பில் நேரடியாகக் குறிச்சொற்கள் & அட்டைகளைத் திருத்தவும் அல்லது ஆஃப்லைன் OCR பயன்படுத்தவும்.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. பாதுகாப்பான முன் / பின் முன்னோட்டம்" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. பாதுகாப்பான முன் / பின் முன்னோட்டம்" />
   <figcaption><strong>04. பாதுகாப்பான முன் / பின் முன்னோட்டம்</strong> — மாற்றங்களைச் செயல்படுத்தும் முன் ஒவ்வொரு பெயரையும் பாதையையும் சரிபார்க்கவும்.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen மற்றும் BooKomX இரண்டிலும் புத்
 3. சரியான பகுதிக்குச் செல்ல “புத்தகத்தில் திற” என்பதைத் தட்டவும்.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. நூலகப் பட்டியல் & திறன் அலமாரிகள்" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. நூலகப் பட்டியல் & திறன் அலமாரிகள்" />
   <figcaption><strong>05. நூலகப் பட்டியல் & திறன் அலமாரிகள்</strong> — மின்நூல்கள், காமிக்ஸ், மொழிபெயர்ப்புகள், பதிப்புகள் மற்றும் அச்சுப் புத்தகங்களை ஒரே பட்டியலில் ஒருங்கிணைக்கவும்.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB, FB2, PDF கோப்புகளை தொகுதிப் பட்ட
 வெர்ன் அல்லது டிராகுலா படிக்கும்போது மேரி ஷெல்லியின் வரைபடம் அல்லது Backlinks திறந்தால் அனைத்தும் ஆஃப்லைனில் தயார்.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. ஊடாடும் அறிவு வரைபடம்" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. ஊடாடும் அறிவு வரைபடம்" />
   <figcaption><strong>06. ஊடாடும் அறிவு வரைபடம்</strong> — ஆசிரியர்கள், படைப்புகள், மொழிபெயர்ப்பாளர்கள், இடங்கள் மற்றும் காலங்களுக்கு இடையிலான தொடர்புகளைக் காண்க.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0 கொண்டு 3D முதல் எழுத்த�
 > 💡 **குறிப்பு:** பழைய Word .doc மற்றும் .doc.zip கோப்புகள் உள்ளமைந்த OLE2 பாகுபடுத்தியால் இணையமின்றி திறக்கும்.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. உள்ளமைந்த வாசிப்பாளர் & பழங்கால சுருள்" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. உள்ளமைந்த வாசிப்பாளர் & பழங்கால சுருள்" />
   <figcaption><strong>07. உள்ளமைந்த வாசிப்பாளர் & பழங்கால சுருள்</strong> — EPUB, FB2, PDF, DjVu, காமிக்ஸ் மற்றும் மங்காவை 12 தீம்கள் (சுருள் & E-Ink உட்பட), அகராதிகள் & TTS-உடன் படிக்கவும்.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. புத்தகக்குறிகள், #குறிச்சொற்கள் & மேற்கோள் அட்டைகள்" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. புத்தகக்குறிகள், #குறிச்சொற்கள் & மேற்கோள் அட்டைகள்" />
   <figcaption><strong>08. புத்தகக்குறிகள், #குறிச்சொற்கள் & மேற்கோள் அட்டைகள்</strong> — நூலகம் முழுவதும் சிறப்பம்சங்களைத் தேடி PNG/SVG அட்டைகளை உருவாக்கி உடனே பக்கத்திற்குச் செல்லவும்.</figcaption>
 </figure>
 

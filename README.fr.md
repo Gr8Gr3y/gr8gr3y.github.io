@@ -14,7 +14,7 @@
 > **Statut de sortie:** BooKomX (`com.bookomx.app`, v1.0.0) et son compagnon léger AeBRen (`com.aebren.app`, v1.0.3) ont terminé leurs tests et attendent la confirmation de publication sur Google Play.  
 > **Support & retours:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Gestionnaire de fichiers multi-panneaux](./assets/screenshots/01-commander-dual-pane.png)
+![01. Gestionnaire de fichiers multi-panneaux](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -207,17 +207,17 @@ Les blocs conditionnels `if()` masquent automatiquement les séparateurs vides l
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Constructeur visuel de formules if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Constructeur visuel de formules if()" />
   <figcaption><strong>02. Constructeur visuel de formules if()</strong> — Créez des règles conditionnelles de nommage et de dossiers avec aperçu instantané sans séparateurs superflus.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio de métadonnées et OCR hors ligne" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio de métadonnées et OCR hors ligne" />
   <figcaption><strong>03. Studio de métadonnées et OCR hors ligne</strong> — Modifiez tags et couvertures directement dans le fichier, consultez la bibliographie ou utilisez l’OCR hors ligne.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Aperçu Avant / Après et gestion des conflits" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Aperçu Avant / Après et gestion des conflits" />
   <figcaption><strong>04. Aperçu Avant / Après et gestion des conflits</strong> — Vérifiez chaque nom et chemin avant le renommage par lots, sans risque d’écrasement.</figcaption>
 </figure>
 
@@ -256,7 +256,7 @@ Retrouvez tous vos marque-pages et citations de la bibliothèque dans le 4e ongl
 3. Touchez « Ouvrir dans le livre » pour revenir directement au passage exact dans la liseuse.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Catalogue et étagères intelligentes" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Catalogue et étagères intelligentes" />
   <figcaption><strong>05. Catalogue et étagères intelligentes</strong> — Réunissez e-books, BD, traductions, éditions et livres papier dans un même catalogue local.</figcaption>
 </figure>
 
@@ -326,7 +326,7 @@ Ouvrez Frankenstein en thème Sépia ou E-Ink, surlignez le passage sur la Villa
 En lisant Jules Verne ou Dracula, ouvrez le Graphe ou les Backlinks de Mary Shelley : citations, traductions et repères de 1816 s’affichent aussitôt hors ligne.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Graphe de connaissances interactif" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Graphe de connaissances interactif" />
   <figcaption><strong>06. Graphe de connaissances interactif</strong> — Explorez visuellement les liens entre auteurs, œuvres, traducteurs, lieux et époques.</figcaption>
 </figure>
 
@@ -417,12 +417,12 @@ Créez des lettrines 3D et cadres de page via Rust/WASM Art Core 7.0, importez d
 > 💡 **Astuce:** Les fichiers Word .doc et .doc.zip s’ouvrent hors ligne grâce au parseur OLE2 intégré sans suite bureautique externe.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Lecteur intégré et Parchemin Ancien" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Lecteur intégré et Parchemin Ancien" />
   <figcaption><strong>07. Lecteur intégré et Parchemin Ancien</strong> — Lisez EPUB, FB2, PDF, DjVu, BD et mangas avec 12 thèmes (dont Parchemin et E-Ink), dictionnaires et synthèse vocale TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Signets, #tags et Cartes de citations" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Signets, #tags et Cartes de citations" />
   <figcaption><strong>08. Signets, #tags et Cartes de citations</strong> — Recherchez vos surlignages dans toute la bibliothèque, générez des cartes PNG/SVG et revenez à la page en un clic.</figcaption>
 </figure>
 

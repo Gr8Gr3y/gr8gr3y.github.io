@@ -14,7 +14,7 @@
 > **Izlaiduma statuss:** BooKomX (`com.bookomx.app`, v1.0.0) un vieglais pavadonis AeBRen (`com.aebren.app`, v1.0.3) ir pabeiguši testēšanu un gaida publicēšanas apstiprinājumu Google Play.  
 > **Atbalsts un atsauksmes:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Daudzpaneļu failu pārvaldnieks](./assets/screenshots/01-commander-dual-pane.png)
+![01. Daudzpaneļu failu pārvaldnieks](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Nosacījuma `if()` bloki automātiski izlaiž tukšus atdalītājus, ja grāmata
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Vizuālais if() formulu veidotājs" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Vizuālais if() formulu veidotājs" />
   <figcaption><strong>02. Vizuālais if() formulu veidotājs</strong> — Veidojiet nosacījuma nosaukumu un mapju veidnes ar tiešraides priekšskatījumu bez liekiem simboliem.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metadatu studija un bezsaistes OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metadatu studija un bezsaistes OCR" />
   <figcaption><strong>03. Metadatu studija un bezsaistes OCR</strong> — Rediģējiet tagus un vākus tieši failā, meklējiet bibliogrāfiju vai izmantojiet bezsaistes OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Drošs Pirms / Pēc priekšskatījums" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Drošs Pirms / Pēc priekšskatījums" />
   <figcaption><strong>04. Drošs Pirms / Pēc priekšskatījums</strong> — Pārbaudiet katru jauno nosaukumu un ceļu pirms izpildes — bez pārrakstīšanas riska.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Visas grāmatzīmes un citāti pieejami 4. cilnē “Citāti” lasītājā un s
 3. Pieskarieties “Atvērt grāmatā”, lai pārietu tieši uz fragmentu.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Bibliotēkas katalogs un viedie plaukti" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Bibliotēkas katalogs un viedie plaukti" />
   <figcaption><strong>05. Bibliotēkas katalogs un viedie plaukti</strong> — Apvienojiet e-grāmatas, komiksus, tulkojumus, izdevumus un papīra grāmatas vienā katalogā.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Atveriet “Frankenšteinu” Sēpijas vai E-Ink tēmā, iezīmējiet Villu Diod
 Lasot Vernu vai “Drakulu”, atveriet Grafu vai Backlinks pie Mērijas Šellijas — citāti, tulkojumi un 1816. gads ir uzreiz gatavi bezsaistē.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktīvais Zināšanu grafs" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktīvais Zināšanu grafs" />
   <figcaption><strong>06. Interaktīvais Zināšanu grafs</strong> — Vizuāli izpētiet saites starp autoriem, darbiem, tulkotājiem, vietām un laikmetiem.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Veidojiet 3D iniciāļus un lapas rāmjus ar Rust/WASM Art Core 7.0, pievienojie
 > 💡 **Padoms:** Vecie Word .doc un .doc.zip faili atveras pilnībā bezsaistē ar iebūvēto OLE2 parsētāju.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Iebūvētais lasītājs un Senais pergaments" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Iebūvētais lasītājs un Senais pergaments" />
   <figcaption><strong>07. Iebūvētais lasītājs un Senais pergaments</strong> — Lasiet EPUB, FB2, PDF, DjVu, komiksus un mangu ar 12 tēmām (t.sk. Pergaments un E-Ink), vārdnīcām un TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Grāmatzīmes, #tagi un Citātu kartītes" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Grāmatzīmes, #tagi un Citātu kartītes" />
   <figcaption><strong>08. Grāmatzīmes, #tagi un Citātu kartītes</strong> — Meklējiet izcēlumus visā bibliotēkā, veidojiet PNG/SVG kartītes un atgriezieties lapā ar vienu pieskārienu.</figcaption>
 </figure>
 

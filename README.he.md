@@ -16,7 +16,7 @@
 > **סטטוס שחרור:** BooKomX (`com.bookomx.app`, v1.0.0) והאפליקציה המשלימה הקלה AeBRen (`com.aebren.app`, v1.0.3) סיימו את הבדיקות וממתינות לאישור פרסום ב-Google Play.  
 > **תמיכה ומשוב:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. מנהל קבצים רב-לוחי](./assets/screenshots/01-commander-dual-pane.png)
+![01. מנהל קבצים רב-לוחי](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -196,17 +196,17 @@ BooKomX פועלת 100% ללא אינטרנט, ללא פרסומות, הרשמה
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. בונה נוסחאות if() חזותי" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. בונה נוסחאות if() חזותי" />
   <figcaption><strong>02. בונה נוסחאות if() חזותי</strong> — צרו תבניות שמות ותיקיות מותנות עם תצוגה מקדימה חיה ללא מפרידים מיותרים.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. סטודיו מטא-דאטה ו-OCR מקומי" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. סטודיו מטא-דאטה ו-OCR מקומי" />
   <figcaption><strong>03. סטודיו מטא-דאטה ו-OCR מקומי</strong> — ערכו תגיות וכריכות ישירות בקובץ, חפשו ביבליוגרפיה או השתמשו ב-OCR ללא אינטרנט.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. תצוגה מקדימה לפני / אחרי ותור התנגשויות" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. תצוגה מקדימה לפני / אחרי ותור התנגשויות" />
   <figcaption><strong>04. תצוגה מקדימה לפני / אחרי ותור התנגשויות</strong> — בדקו כל שם ונתיב חדש לפני הביצוע — ללא סיכון לדריסה בטעות.</figcaption>
 </figure>
 
@@ -245,7 +245,7 @@ BooKomX פועלת 100% ללא אינטרנט, ללא פרסומות, הרשמה
 3. הקש על «פתח בספר» לקפיצה ישירה לפרק ולקטע המדויק.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. קטלוג ספרייה ומדפים חכמים" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. קטלוג ספרייה ומדפים חכמים" />
   <figcaption><strong>05. קטלוג ספרייה ומדפים חכמים</strong> — אחדו ספרים דיגיטליים, קומיקס, תרגומים, מהדורות וספרי נייר בקטלוג מקומי אחד.</figcaption>
 </figure>
 
@@ -315,7 +315,7 @@ graph LR
 בקריאת ורן או דרקולה, פתחו את הגרף או הקישורים החוזרים אצל מרי שלי — הציטוטים, התרגומים ושנת 1816 זמינים מיד ללא אינטרנט.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. גרף ידע אינטראקטיבי" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. גרף ידע אינטראקטיבי" />
   <figcaption><strong>06. גרף ידע אינטראקטיבי</strong> — גלו חזותית קשרים בין מחברים, יצירות, מתרגמים, מקומות ותקופות.</figcaption>
 </figure>
 
@@ -402,12 +402,12 @@ graph LR
 > 💡 **טיפ:** מסמכי Word ישנים מסוג .doc ו-.doc.zip נפתחים לחלוטין ללא אינטרנט באמצעות מנתח OLE2 מובנה.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. קורא מובנה ומגילת קלף עתיקה" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. קורא מובנה ומגילת קלף עתיקה" />
   <figcaption><strong>07. קורא מובנה ומגילת קלף עתיקה</strong> — קראו EPUB, FB2, PDF, DjVu, קומיקס ומנגה עם 12 ערכות (כולל קלף ו-E-Ink), מילונים ו-TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. סימניות, #תגיות וכרטיסי ציטוט" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. סימניות, #תגיות וכרטיסי ציטוט" />
   <figcaption><strong>08. סימניות, #תגיות וכרטיסי ציטוט</strong> — חפשו הדגשות בכל הספרייה, צרו כרטיסי PNG/SVG וקפצו חזרה לעמוד בהקשה אחת.</figcaption>
 </figure>
 

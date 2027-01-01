@@ -14,7 +14,7 @@
 > **Yayın Durumu:** BooKomX (`com.bookomx.app`, v1.0.0) ve hafif eşlikçi AeBRen (`com.aebren.app`, v1.0.3) test aşamasını tamamladı ve Google Play yayın onayını bekliyor.  
 > **Destek ve Geri Bildirim:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Çok Panelli Dosya Yöneticisi](./assets/screenshots/01-commander-dual-pane.png)
+![01. Çok Panelli Dosya Yöneticisi](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Koşullu `if()` blokları, kitabın serisi olmadığında boş ayırıcıları o
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Görsel if() Formül Oluşturucu" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Görsel if() Formül Oluşturucu" />
   <figcaption><strong>02. Görsel if() Formül Oluşturucu</strong> — Boş ayırıcılar olmadan canlı önizlemeli koşullu dosya adı ve klasör şablonları oluşturun.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Meta Veri Stüdyosu & Çevrimdışı OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Meta Veri Stüdyosu & Çevrimdışı OCR" />
   <figcaption><strong>03. Meta Veri Stüdyosu & Çevrimdışı OCR</strong> — Etiketleri ve kapakları doğrudan dosyada düzenleyin veya çevrimdışı OCR kullanın.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Güvenli Önce / Sonra Önizleme" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Güvenli Önce / Sonra Önizleme" />
   <figcaption><strong>04. Güvenli Önce / Sonra Önizleme</strong> — Uygulamadan önce her yeni adı ve yolu doğrulayın — yanlışlıkla üzerine yazma riski olmadan.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Tüm kitaplardaki yer imleri ve alıntılar okuyucunun 4. “Alıntılar” sekm
 3. Doğrudan ilgili pasaja gitmek için “Kitapta Aç” düğmesine dokunun.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Kütüphane Kataloğu & Akıllı Raflar" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Kütüphane Kataloğu & Akıllı Raflar" />
   <figcaption><strong>05. Kütüphane Kataloğu & Akıllı Raflar</strong> — E-kitapları, çizgi romanları, çevirileri, baskıları ve basılı kitapları tek yerel katalogda birleştirin.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Frankenstein’ı Sepya veya E-Ink temasında açın, Villa Diodati ve Lord Byro
 Verne veya Drakula okurken Mary Shelley’de Graf’ı veya Geri Bağlantıları açın—alıntılar, çeviriler ve 1816 yılı çevrimdışı olarak anında karşınızda.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Etkileşimli Bilgi Grafı" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Etkileşimli Bilgi Grafı" />
   <figcaption><strong>06. Etkileşimli Bilgi Grafı</strong> — Yazarlar, eserler, çevirmenler, yerler ve dönemler arasındaki bağları görsel olarak keşfedin.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0 ile 3D baş harfler ve sayfa çerçeveleri tasarlayın, y
 > 💡 **İpucu:** Eski Microsoft Word .doc ve .doc.zip belgeleri yerleşik OLE2 ayrıştırıcıyla tamamen çevrimdışı açılır.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Dahili Okuyucu & Antik Parşömen" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Dahili Okuyucu & Antik Parşömen" />
   <figcaption><strong>07. Dahili Okuyucu & Antik Parşömen</strong> — EPUB, FB2, PDF, DjVu, çizgi roman ve mangaları 12 tema (Parşömen ve E-Ink dahil), sözlükler ve TTS ile okuyun.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Yer İmleri, #Etiketler & Alıntı Kartları" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Yer İmleri, #Etiketler & Alıntı Kartları" />
   <figcaption><strong>08. Yer İmleri, #Etiketler & Alıntı Kartları</strong> — Tüm kütüphanede vurguları arayın, PNG/SVG alıntı kartları oluşturun ve tek dokunuşla sayfaya dönün.</figcaption>
 </figure>
 

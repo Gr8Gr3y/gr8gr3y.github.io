@@ -14,7 +14,7 @@
 > **Julkaisutila:** BooKomX (`com.bookomx.app`, v1.0.0) ja kevyt rinnakkaissovellus AeBRen (`com.aebren.app`, v1.0.3) ovat läpäisseet testauksen ja odottavat Google Play -julkaisuvahvistusta.  
 > **Tuki ja palaute:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Monipaneelinen tiedostonhallinta](./assets/screenshots/01-commander-dual-pane.png)
+![01. Monipaneelinen tiedostonhallinta](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Ehdolliset `if()`-lohkot jättävät tyhjät erottimet automaattisesti pois, jos
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visuaalinen if()-kaavanrakentaja" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visuaalinen if()-kaavanrakentaja" />
   <figcaption><strong>02. Visuaalinen if()-kaavanrakentaja</strong> — Luo ehdollisia tiedostonimi- ja kansiomalleja reaaliaikaisella esikatselulla ilman turhia merkkejä.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metatietostudio & Offline-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metatietostudio & Offline-OCR" />
   <figcaption><strong>03. Metatietostudio & Offline-OCR</strong> — Muokkaa tunnisteita ja kansia suoraan tiedostossa, hae bibliografiaa tai käytä offline-OCR:ää.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Turvallinen Ennen / Jälkeen -esikatselu" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Turvallinen Ennen / Jälkeen -esikatselu" />
   <figcaption><strong>04. Turvallinen Ennen / Jälkeen -esikatselu</strong> — Tarkista jokainen uusi nimi ja polku ennen ajoa — interaktiivisella ristiriitajonolla.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Kaikki kirjanmerkit ja lainaukset löytyvät lukijan 4. ”Lainaukset”-välile
 3. Napauta ”Avaa kirjassa” siirtyäksesi suoraan tarkkaan kohtaan.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Kirjastoluettelo & Älyhyllyt" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Kirjastoluettelo & Älyhyllyt" />
   <figcaption><strong>05. Kirjastoluettelo & Älyhyllyt</strong> — Yhdistä e-kirjat, sarjakuvat, käännökset, painokset ja paperikirjat yhteen paikalliseen luetteloon.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Avaa Frankenstein Seepia- tai E-Ink-teemassa, korosta Villa Diodati ja Lordi Byr
 Lukiessasi Verneä tai Draculaa avaa Graafi tai Backlinks Mary Shelleyltä — lainaukset, käännökset ja kesä 1816 avautuvat heti offline-tilassa.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktiivinen Tietograafi" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktiivinen Tietograafi" />
   <figcaption><strong>06. Interaktiivinen Tietograafi</strong> — Tutki visuaalisesti tekijöiden, teosten, kääntäjien, paikkojen ja aikakausien yhteyksiä.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Luo 3D-alkukirjaimia ja sivukehyksiä Rust/WASM Art Core 7.0 -moottorilla, tuo p
 > 💡 **Vinkki:** Vanhat Microsoft Word .doc- ja .doc.zip-tiedostot avautuvat täysin offline-tilassa sisäänrakennetulla OLE2-jäsentimellä.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Sisäinen lukija & Muinainen pergamenttikäärö" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Sisäinen lukija & Muinainen pergamenttikäärö" />
   <figcaption><strong>07. Sisäinen lukija & Muinainen pergamenttikäärö</strong> — Lue EPUB-, FB2-, PDF-, DjVu-, sarjakuva- ja mangatiedostoja 12 teemalla (myös Pergamentti & E-Ink), sanakirjoilla ja TTS:llä.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Kirjanmerkit, #tunnisteet & Sitaattikortit" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Kirjanmerkit, #tunnisteet & Sitaattikortit" />
   <figcaption><strong>08. Kirjanmerkit, #tunnisteet & Sitaattikortit</strong> — Hae korostuksia koko kirjastosta, luo PNG/SVG-sitaattikortteja ja hyppää heti takaisin sivulle.</figcaption>
 </figure>
 

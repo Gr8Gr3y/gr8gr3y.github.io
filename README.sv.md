@@ -14,7 +14,7 @@
 > **Utgivningsstatus:** BooKomX (`com.bookomx.app`, v1.0.0) och den lätta följeslagaren AeBRen (`com.aebren.app`, v1.0.3) har slutfört testerna och inväntar publiceringsgodkännande på Google Play.  
 > **Support & återkoppling:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Flerpanels-filhanterare](./assets/screenshots/01-commander-dual-pane.png)
+![01. Flerpanels-filhanterare](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Villkorliga `if()`-block hoppar automatiskt över tomma avgränsare när en bok 
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visuell if()-formelbyggare" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visuell if()-formelbyggare" />
   <figcaption><strong>02. Visuell if()-formelbyggare</strong> — Bygg villkorliga namn- och mappmallar med direkt förhandsvisning utan trasiga tecken.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metadatastudio & Offline-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metadatastudio & Offline-OCR" />
   <figcaption><strong>03. Metadatastudio & Offline-OCR</strong> — Redigera taggar och omslag direkt i filen, slå upp bibliografi eller använd offline-OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Säker Före / Efter-förhandsvisning" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Säker Före / Efter-förhandsvisning" />
   <figcaption><strong>04. Säker Före / Efter-förhandsvisning</strong> — Kontrollera varje filnamn och sökväg före körning — med interaktiv konfliktkö.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Hitta alla bokmärken och citat i hela biblioteket via läsarens 4:e flik ”Cit
 3. Tryck på ”Öppna i bok” för att hoppa direkt till rätt ställe.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Bibliotekskatalog & Smarta hyllor" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Bibliotekskatalog & Smarta hyllor" />
   <figcaption><strong>05. Bibliotekskatalog & Smarta hyllor</strong> — Samla e-böcker, serier, översättningar, utgåvor och pappersböcker i en lokal katalog.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Samla Poes original och Baudelaires översättning under samma Verk, lägg till 
 När du läser Verne eller Dracula öppnar du Grafen eller Backlinks hos Mary Shelley — citat, översättningar och 1816 finns direkt offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktiv Kunskapsgraf" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktiv Kunskapsgraf" />
   <figcaption><strong>06. Interaktiv Kunskapsgraf</strong> — Utforska samband mellan författare, verk, översättare, platser och epoker visuellt.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Skapa 3D-anfanger och sidramar med Rust/WASM Art Core 7.0, importera lokala alfa
 > 💡 **Tips:** Äldre Word .doc- och .doc.zip-filer öppnas helt offline via den inbyggda OLE2-tolken.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Inbyggd läsare & Forntida pergamentrulle" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Inbyggd läsare & Forntida pergamentrulle" />
   <figcaption><strong>07. Inbyggd läsare & Forntida pergamentrulle</strong> — Läs EPUB, FB2, PDF, DjVu, serier och manga med 12 teman (inkl. Pergament & E-Ink), ordböcker och TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Bokmärken, #taggar & Citatkort" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Bokmärken, #taggar & Citatkort" />
   <figcaption><strong>08. Bokmärken, #taggar & Citatkort</strong> — Sök markeringar i hela biblioteket, skapa PNG/SVG-citatkort och hoppa direkt tillbaka till sidan.</figcaption>
 </figure>
 

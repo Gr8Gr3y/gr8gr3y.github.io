@@ -14,7 +14,7 @@
 > **Релиз мәртебесі:** BooKomX (`com.bookomx.app`, v1.0.0) және жеңіл серіктесі AeBRen (`com.aebren.app`, v1.0.3) тестілеуді аяқтап, Google Play-де жариялану растауын күтуде.  
 > **Қолдау және кері байланыс:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Көппанельді файл менеджері](./assets/screenshots/01-commander-dual-pane.png)
+![01. Көппанельді файл менеджері](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen және BooKomX қолданбаларында кітаптармен б
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Визуалды if() формула құрастырушы" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Визуалды if() формула құрастырушы" />
   <figcaption><strong>02. Визуалды if() формула құрастырушы</strong> — Артық белгілерсіз тікелей алдын ала қараумен шартты атау мен қалта үлгілерін жасаңыз.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Метадеректер студиясы және офлайн-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Метадеректер студиясы және офлайн-OCR" />
   <figcaption><strong>03. Метадеректер студиясы және офлайн-OCR</strong> — Тегтер мен мұқабаларды тікелей файлда өңдеңіз немесе офлайн-OCR қолданыңыз.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Қауіпсіз Дейін / Кейін алдын ала қарау" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Қауіпсіз Дейін / Кейін алдын ала қарау" />
   <figcaption><strong>04. Қауіпсіз Дейін / Кейін алдын ала қарау</strong> — Орындаудан бұрын әр жаңа атау мен жолды тексеріңіз — кездейсоқ қайта жазусыз.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen және BooKomX қолданбаларында кітаптармен б
 3. Дәл сол үзіндіге өту үшін «Кітапта ашу» батырмасын басыңыз.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Кітапхана каталогы және ақылды сөрелер" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Кітапхана каталогы және ақылды сөрелер" />
   <figcaption><strong>05. Кітапхана каталогы және ақылды сөрелер</strong> — Электронды кітаптарды, комикстерді, аудармаларды, басылымдар мен қағаз кітаптарды бір каталогта біріктіріңіз.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB, FB2 және PDF файлдарын Топтық тізімге қосып
 Верн немесе «Дракуланы» оқығанда Мэри Шеллидің Графын немесе Кері сілтемелерін ашыңыз — дәйексөздер, аудармалар және 1816 жыл офлайн дайын тұрады.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Интерактивті Білім графы" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Интерактивті Білім графы" />
   <figcaption><strong>06. Интерактивті Білім графы</strong> — Авторлар, шығармалар, аудармашылар, орындар мен дәуірлер арасындағы байланыстарды көрнекі зерттеңіз.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0 көмегімен 3D бас әріптер мен бет
 > 💡 **Кеңес:** Ескі Word .doc және .doc.zip құжаттары кіріктірілген OLE2 парсерімен толық офлайн ашылады.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Кіріктірілген оқырман және Көне шиыршық" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Кіріктірілген оқырман және Көне шиыршық" />
   <figcaption><strong>07. Кіріктірілген оқырман және Көне шиыршық</strong> — EPUB, FB2, PDF, DjVu, комикс пен манганы 12 тақырыппен (Шиыршық пен E-Ink қоса), сөздіктермен және TTS-пен оқыңыз.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Бетбелгілер, #тегтер және Дәйексөз карталары" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Бетбелгілер, #тегтер және Дәйексөз карталары" />
   <figcaption><strong>08. Бетбелгілер, #тегтер және Дәйексөз карталары</strong> — Бүкіл кітапханадан белгілеулерді іздеп, PNG/SVG карталар жасаңыз және бір түртумен бетке оралыңыз.</figcaption>
 </figure>
 

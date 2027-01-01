@@ -16,7 +16,7 @@
 > **حالة الإصدار:** أتمّ كل من BooKomX (`com.bookomx.app`, v1.0.0) والرفيق الخفيف AeBRen (`com.aebren.app`, v1.0.3) مرحلة الاختبار وينتظران تأكيد النشر على Google Play.  
 > **الدعم والملاحظات:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. مدير الملفات متعدد الألواح](./assets/screenshots/01-commander-dual-pane.png)
+![01. مدير الملفات متعدد الألواح](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -196,17 +196,17 @@
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. منشئ صيغ if() المرئي" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. منشئ صيغ if() المرئي" />
   <figcaption><strong>02. منشئ صيغ if() المرئي</strong> — صمّم قوالب تسمية ومجلدات شرطية مع معاينة فورية دون فواصل زائدة.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. استوديو البيانات الوصفية وOCR المحلي" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. استوديو البيانات الوصفية وOCR المحلي" />
   <figcaption><strong>03. استوديو البيانات الوصفية وOCR المحلي</strong> — عدّل الوسوم والأغلفة داخل الملف مباشرة أو استخدم التعرف الضوئي OCR دون إنترنت.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. معاينة آمنة قبل / بعد وقائمة التعارضات" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. معاينة آمنة قبل / بعد وقائمة التعارضات" />
   <figcaption><strong>04. معاينة آمنة قبل / بعد وقائمة التعارضات</strong> — راجع كل اسم ومسار جديد قبل التنفيذ دون خطر الكتابة فوق الملفات.</figcaption>
 </figure>
 
@@ -245,7 +245,7 @@
 3. اضغط «فتح في الكتاب» للانتقال مباشرة إلى الفصل والمقطع المحدد.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. فهرس المكتبة والرفوف الذكية" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. فهرس المكتبة والرفوف الذكية" />
   <figcaption><strong>05. فهرس المكتبة والرفوف الذكية</strong> — اجمع الكتب الإلكترونية والكوميكس والترجمات والطبعات والكتب الورقية في فهرس محلي واحد.</figcaption>
 </figure>
 
@@ -315,7 +315,7 @@ graph LR
 عند قراءة فيرن أو دراكولا، افتح المخطط أو الروابط الخلفية لدى ماري شيلي لتظهر اقتباساتك والترجمات وصيف ١٨١٦ فوراً دون إنترنت.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. مخطط المعرفة التفاعلي" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. مخطط المعرفة التفاعلي" />
   <figcaption><strong>06. مخطط المعرفة التفاعلي</strong> — استكشف بصرياً الروابط بين المؤلفين والأعمال والمترجمين والأماكن والعصور.</figcaption>
 </figure>
 
@@ -402,12 +402,12 @@ graph LR
 > 💡 **نصيحة:** تُفتح مستندات Word القديمة .doc و.doc.zip بالكامل دون اتصال عبر محلل OLE2 المدمج.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. القارئ المدمج ولفافة الرق القديم" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. القارئ المدمج ولفافة الرق القديم" />
   <figcaption><strong>07. القارئ المدمج ولفافة الرق القديم</strong> — اقرأ EPUB وFB2 وPDF وDjVu والكوميكس والمانغا مع 12 سمة (بما فيها الرق وE-Ink) والقواميس وTTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. الإشارات و#الوسوم وبطاقات الاقتباس" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. الإشارات و#الوسوم وبطاقات الاقتباس" />
   <figcaption><strong>08. الإشارات و#الوسوم وبطاقات الاقتباس</strong> — ابحث في التظليلات عبر مكتبتك كاملة، وأنشئ بطاقات PNG/SVG وعد إلى الصفحة بلمسة واحدة.</figcaption>
 </figure>
 

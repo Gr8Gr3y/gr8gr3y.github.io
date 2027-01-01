@@ -14,7 +14,7 @@
 > **發佈狀態:** BooKomX（`com.bookomx.app`，v1.0.0）與輕量夥伴 AeBRen（`com.aebren.app`，v1.0.3）已完成測試，正等待 Google Play 上架確認。  
 > **支援與回饋:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. 多面板檔案管理員](./assets/screenshots/01-commander-dual-pane.png)
+![01. 多面板檔案管理員](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ BooKomX 100% 離線運作，無廣告、無帳號與追蹤，支援 20+ 種書�
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. 視覺化 if() 公式建構器" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. 視覺化 if() 公式建構器" />
   <figcaption><strong>02. 視覺化 if() 公式建構器</strong> — 即時預覽條件命名與資料夾樹範本，不殘留空分隔符。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. 中繼資料工作室與離線 OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. 中繼資料工作室與離線 OCR" />
   <figcaption><strong>03. 中繼資料工作室與離線 OCR</strong> — 直接寫回檔案標籤與封面，支援書目查詢與離線 OCR。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. 安全的更名前後預覽與衝突佇列" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. 安全的更名前後預覽與衝突佇列" />
   <figcaption><strong>04. 安全的更名前後預覽與衝突佇列</strong> — 套用前逐一核對新檔名與路徑，避免誤覆寫。</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ BooKomX 100% 離線運作，無廣告、無帳號與追蹤，支援 20+ 種書�
 3. 點擊「在書中開啟」即可精準跳轉至原章節與段落。
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. 藏書目錄與智慧書架" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. 藏書目錄與智慧書架" />
   <figcaption><strong>05. 藏書目錄與智慧書架</strong> — 將電子書、漫畫、譯本、各版本與紙本書整合在同一本機目錄。</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ graph LR
 日後閱讀凡爾納或《德古拉》時，開啟瑪麗·雪萊的圖譜或反向連結，摘錄、譯本與 1816 年表離線即現。
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. 互動式知識圖譜" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. 互動式知識圖譜" />
   <figcaption><strong>06. 互動式知識圖譜</strong> — 以視覺化圖譜探索作者、作品、譯者、地點與時代關聯。</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ graph LR
 > 💡 **小技巧:** 內建純淨 OLE2 解析器，無須外部辦公軟體即可離線開啟經典 Word .doc 與 .doc.zip 檔案。
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. 內建閱讀器與古羊皮卷" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. 內建閱讀器與古羊皮卷" />
   <figcaption><strong>07. 內建閱讀器與古羊皮卷</strong> — 閱讀 EPUB、FB2、PDF、DjVu、漫畫與日漫，支援 12 主題（含羊皮卷與 E-Ink）、辭典與 TTS。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. 書籤、#標籤與金句卡片中心" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. 書籤、#標籤與金句卡片中心" />
   <figcaption><strong>08. 書籤、#標籤與金句卡片中心</strong> — 跨書搜尋畫線筆記，製作 PNG/SVG 金句卡片並一鍵跳回原頁。</figcaption>
 </figure>
 

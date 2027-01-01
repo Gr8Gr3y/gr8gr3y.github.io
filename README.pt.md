@@ -14,7 +14,7 @@
 > **Status de lançamento:** BooKomX (`com.bookomx.app`, v1.0.0) e seu companheiro leve AeBRen (`com.aebren.app`, v1.0.3) concluíram os testes e aguardam confirmação de publicação no Google Play.  
 > **Suporte e feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Gerenciador multipainel](./assets/screenshots/01-commander-dual-pane.png)
+![01. Gerenciador multipainel](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -192,17 +192,17 @@ Blocos condicionais `if()` ocultam automaticamente separadores vazios quando um 
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Construtor visual de fórmulas if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Construtor visual de fórmulas if()" />
   <figcaption><strong>02. Construtor visual de fórmulas if()</strong> — Monte modelos condicionais de nomes e pastas com prévia ao vivo e sem separadores quebrados.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Estúdio de metadados e OCR offline" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Estúdio de metadados e OCR offline" />
   <figcaption><strong>03. Estúdio de metadados e OCR offline</strong> — Edite tags e capas diretamente no arquivo, pesquise bibliografia ou use OCR offline.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Prévia Antes / Depois e fila de conflitos" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Prévia Antes / Depois e fila de conflitos" />
   <figcaption><strong>04. Prévia Antes / Depois e fila de conflitos</strong> — Confira cada nome e caminho antes de renomear em lote, evitando sobrescritas acidentais.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ Veja todos os marcadores e citações de todos os livros na 4.ª aba «Citaçõe
 3. Toque em «Abrir no livro» para ir exatamente ao capítulo e trecho no leitor.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Catálogo da biblioteca e estantes" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Catálogo da biblioteca e estantes" />
   <figcaption><strong>05. Catálogo da biblioteca e estantes</strong> — Reúna e-books, HQs, traduções, edições e livros físicos em um único catálogo pesquisável.</figcaption>
 </figure>
 
@@ -311,7 +311,7 @@ Abra Frankenstein no tema Sépia ou E-Ink, destaque a passagem sobre Villa Dioda
 Lendo Júlio Verne ou Drácula, abra o Grafo ou Backlinks de Mary Shelley: citações, traduções e eventos de 1816 surgem na hora, offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Grafo de conhecimento interativo" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Grafo de conhecimento interativo" />
   <figcaption><strong>06. Grafo de conhecimento interativo</strong> — Explore visualmente conexões entre autores, obras, tradutores, lugares e épocas.</figcaption>
 </figure>
 
@@ -402,12 +402,12 @@ Crie capitulares 3D e molduras decorativas com Rust/WASM Art Core 7.0, instale p
 > 💡 **Dica:** Arquivos .doc e .doc.zip antigos abrem totalmente offline pelo analisador OLE2 nativo.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Leitor integrado e Pergaminho Antigo" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Leitor integrado e Pergaminho Antigo" />
   <figcaption><strong>07. Leitor integrado e Pergaminho Antigo</strong> — Leia EPUB, FB2, PDF, DjVu, HQs e mangás com 12 temas (incl. Pergaminho e E-Ink), dicionários e voz TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Marcadores, #tags e Cartões de citação" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Marcadores, #tags e Cartões de citação" />
   <figcaption><strong>08. Marcadores, #tags e Cartões de citação</strong> — Pesquise destaques em toda a biblioteca, crie Cartões PNG/SVG e volte à página exata com um toque.</figcaption>
 </figure>
 

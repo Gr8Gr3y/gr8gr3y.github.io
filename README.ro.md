@@ -14,7 +14,7 @@
 > **Starea lansării:** BooKomX (`com.bookomx.app`, v1.0.0) și companionul ușor AeBRen (`com.aebren.app`, v1.0.3) au finalizat testarea și așteaptă confirmarea publicării pe Google Play.  
 > **Suport și feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Manager de fișiere multipanou](./assets/screenshots/01-commander-dual-pane.png)
+![01. Manager de fișiere multipanou](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Blocurile condiționale `if()` omit automat separatorii goi când o carte nu fac
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Constructor vizual de formule if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Constructor vizual de formule if()" />
   <figcaption><strong>02. Constructor vizual de formule if()</strong> — Creează reguli condiționale pentru nume și foldere cu previzualizare live fără separatori goi.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio metadate și OCR offline" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio metadate și OCR offline" />
   <figcaption><strong>03. Studio metadate și OCR offline</strong> — Editează etichete și coperți direct în fișier, caută bibliografie sau folosește OCR offline.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Previzualizare Înainte / După și conflicte" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Previzualizare Înainte / După și conflicte" />
   <figcaption><strong>04. Previzualizare Înainte / După și conflicte</strong> — Verifică fiecare nume și cale înainte de redenumire — fără riscuri de suprascriere.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Toate marcajele și citatele din bibliotecă sunt reunite în al 4-lea tab „Ci
 3. Apasă „Deschide în carte” pentru a sări direct la pasajul exact.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Catalog bibliotecă și rafturi inteligente" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Catalog bibliotecă și rafturi inteligente" />
   <figcaption><strong>05. Catalog bibliotecă și rafturi inteligente</strong> — Reunește e-books, benzi desenate, traduceri, ediții și cărți tipărite într-un singur catalog local.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Deschide Frankenstein în tema Sepia sau E-Ink, evidențiază mențiunea despre 
 Când citești Jules Verne sau Dracula, deschide Graful sau Backlinks la Mary Shelley — citatele, traducerile și vara lui 1816 apar instantaneu, offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Graf de cunoștințe interactiv" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Graf de cunoștințe interactiv" />
   <figcaption><strong>06. Graf de cunoștințe interactiv</strong> — Explorează vizual legăturile dintre autori, opere, traducători, locuri și epoci.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Creează inițiale 3D și rame decorative cu Rust/WASM Art Core 7.0, importă pa
 > 💡 **Sfat:** Fișierele Word .doc și .doc.zip se deschid complet offline prin parserul OLE2 integrat.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Cititor integrat și Pergament Antic" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Cititor integrat și Pergament Antic" />
   <figcaption><strong>07. Cititor integrat și Pergament Antic</strong> — Citește EPUB, FB2, PDF, DjVu, benzi desenate și manga cu 12 teme (incl. Pergament și E-Ink), dicționare și TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Semne de carte, #etichete și Carduri citat" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Semne de carte, #etichete și Carduri citat" />
   <figcaption><strong>08. Semne de carte, #etichete și Carduri citat</strong> — Caută evidențieri în toată biblioteca, creează carduri PNG/SVG și sari instant la pagină.</figcaption>
 </figure>
 

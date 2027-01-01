@@ -14,7 +14,7 @@
 > **Статус релізу:** BooKomX (`com.bookomx.app`, v1.0.0) та полегшений супутник AeBRen (`com.aebren.app`, v1.0.3) завершили тестування й очікують підтвердження публікації в Google Play.  
 > **Підтримка та зворотний зв’язок:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Багатопанельний файловий коммандер](./assets/screenshots/01-commander-dual-pane.png)
+![01. Багатопанельний файловий коммандер](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -228,17 +228,17 @@ BooKomX працює 100% офлайн без реклами, реєстраці
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Візуальний конструктор формул if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Візуальний конструктор формул if()" />
   <figcaption><strong>02. Візуальний конструктор формул if()</strong> — Створюйте розумні шаблони імен файлів і дерев тек із живим переглядом без зайвих дужок і дефісів.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Редактор метаданих і офлайн-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Редактор метаданих і офлайн-OCR" />
   <figcaption><strong>03. Редактор метаданих і офлайн-OCR</strong> — Редагуйте теги й обкладинки прямо у файлі, шукайте бібліографію або розпізнавайте обкладинки через офлайн-OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Попередній перегляд «До / Після»" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Попередній перегляд «До / Після»" />
   <figcaption><strong>04. Попередній перегляд «До / Після»</strong> — Перевірте кожну нову назву і шлях перед запуском пакетного перейменування без ризику перезапису.</figcaption>
 </figure>
 
@@ -299,7 +299,7 @@ BooKomX працює 100% офлайн без реклами, реєстраці
 > 💡 **Порада:** Обкладинки низької роздільності не розтягуються до розмиття — BooKomX автоматично обмежує надмірне збільшення.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Каталог бібліотеки та розумні полиці" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Каталог бібліотеки та розумні полиці" />
   <figcaption><strong>05. Каталог бібліотеки та розумні полиці</strong> — Об’єднайте електронні книги, комікси, переклади, видання й паперові книги в єдиному офлайн-каталозі.</figcaption>
 </figure>
 
@@ -372,7 +372,7 @@ poe_fr_1856_scan.pdf  →  По Е. А. - Надзвичайні історії 
 Через кілька місяців, читаючи Жуля Верна або «Дракулу», відкрийте Граф чи Зворотні посилання на картці Мері Шеллі — усі ваші цитати, переклади Бодлера та події 1816 року в Женеві з’являться миттєво, офлайн і без пошуку по теках.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Інтерактивний Граф знань" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Інтерактивний Граф знань" />
   <figcaption><strong>06. Інтерактивний Граф знань</strong> — Досліджуйте зв’язки між авторами, творами, перекладачами, місцями й епохами на візуальному графі.</figcaption>
 </figure>
 
@@ -482,12 +482,12 @@ poe_fr_1856_scan.pdf  →  По Е. А. - Надзвичайні історії 
 > 💡 **Порада:** Файли Microsoft Word .doc та .doc.zip відкриваються повністю офлайн через вбудований clean-room парсер OLE2/CFBF.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Вбудована читалка та «Стародавній сувій»" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Вбудована читалка та «Стародавній сувій»" />
   <figcaption><strong>07. Вбудована читалка та «Стародавній сувій»</strong> — Читайте EPUB, FB2, PDF, DjVu, комікси та мангу з 12 темами (включно з Сувоєм і E-Ink), словниками й озвучкою TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Центр цитат, #теги та картки цитат" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Центр цитат, #теги та картки цитат" />
   <figcaption><strong>08. Центр цитат, #теги та картки цитат</strong> — Шукайте виділення по всій бібліотеці, створюйте PNG/SVG-картки цитат і миттєво переходьте на потрібну сторінку.</figcaption>
 </figure>
 

@@ -14,7 +14,7 @@
 > **Išleidimo būsena:** „BooKomX“ (`com.bookomx.app`, v1.0.0) ir lengvas palydovas „AeBRen“ (`com.aebren.app`, v1.0.3) baigė testavimą ir laukia publikavimo patvirtinimo „Google Play“.  
 > **Pagalba ir atsiliepimai:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Daugiaskydis failų tvarkytuvas](./assets/screenshots/01-commander-dual-pane.png)
+![01. Daugiaskydis failų tvarkytuvas](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ Sąlyginiai `if()` blokai automatiškai praleidžia tuščius skirtukus, kai kny
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Vaizdinis if() formulių kūrėjas" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Vaizdinis if() formulių kūrėjas" />
   <figcaption><strong>02. Vaizdinis if() formulių kūrėjas</strong> — Kurkite sąlyginius pavadinimų ir aplankų šablonus su tiesiogine peržiūra be perteklinių ženklų.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metaduomenų studija ir neprisijungus OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metaduomenų studija ir neprisijungus OCR" />
   <figcaption><strong>03. Metaduomenų studija ir neprisijungus OCR</strong> — Redaguokite žymas ir viršelius tiesiai faile, ieškokite bibliografijos arba naudokite neprisijungus OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Saugi Prieš / Po peržiūra ir konfliktų eilė" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Saugi Prieš / Po peržiūra ir konfliktų eilė" />
   <figcaption><strong>04. Saugi Prieš / Po peržiūra ir konfliktų eilė</strong> — Patikrinkite kiekvieną naują pavadinimą ir kelią prieš pritaikant — be perrašymo rizikos.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ Visos žymės ir citatos pasiekiamos 4-ojoje skaityklės kortelėje „Citatos�
 3. Palieskite „Atidaryti knygoje“, kad šoktumėte tiesiai į tikslią vietą.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Bibliotekos katalogas ir išmaniosios lentynos" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Bibliotekos katalogas ir išmaniosios lentynos" />
   <figcaption><strong>05. Bibliotekos katalogas ir išmaniosios lentynos</strong> — Sujunkite el. knygas, komiksus, vertimus, leidimus ir popierines knygas viename kataloge.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ Atverkite „Frankenšteiną“ Sepijos ar E-Ink temoje, pažymėkite Vilą Diod
 Skaitydami Verne’ą ar „Drakulą“, atverkite Grafą arba Backlinks pas Mary Shelley — citatos, vertimai ir 1816 metai pasiekiami akimirksniu neprisijungus.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktyvus Žinių grafas" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktyvus Žinių grafas" />
   <figcaption><strong>06. Interaktyvus Žinių grafas</strong> — Vizualiai tyrinėkite ryšius tarp autorių, kūrinių, vertėjų, vietų ir epochų.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Kurkite 3D inicialus ir puslapių rėmelius su Rust/WASM Art Core 7.0, importuok
 > 💡 **Patarimas:** Seni Word .doc ir .doc.zip failai atidaromi visiškai be interneto įtaisytu OLE2 analizatoriumi.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Integruota skaityklė ir Senovinis ritinys" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Integruota skaityklė ir Senovinis ritinys" />
   <figcaption><strong>07. Integruota skaityklė ir Senovinis ritinys</strong> — Skaitykite EPUB, FB2, PDF, DjVu, komiksus ir mangą su 12 temų (įsk. Ritinį ir E-Ink), žodynais ir TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Žymės, #grotelės ir Citatų kortelės" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Žymės, #grotelės ir Citatų kortelės" />
   <figcaption><strong>08. Žymės, #grotelės ir Citatų kortelės</strong> — Ieškokite pažymėjimų visoje bibliotekoje, kurkite PNG/SVG korteles ir grįžkite į puslapį vienu bakstelėjimu.</figcaption>
 </figure>
 

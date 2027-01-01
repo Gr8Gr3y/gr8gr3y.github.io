@@ -14,7 +14,7 @@
 > **Release Status:** BooKomX (`com.bookomx.app`, v1.0.0) and its lightweight companion AeBRen (`com.aebren.app`, v1.0.3) have completed testing and are awaiting Google Play publication confirmation.  
 > **Support & Feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Multi-Panel File Commander](./assets/screenshots/01-commander-dual-pane.png)
+![01. Multi-Panel File Commander](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -228,17 +228,17 @@ Conditional `if()` blocks automatically skip empty separators when a book has no
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visual if() Formula Builder" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visual if() Formula Builder" />
   <figcaption><strong>02. Visual if() Formula Builder</strong> — Build smart conditional filename & folder-tree templates with live preview and zero broken separators.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metadata Studio & Offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metadata Studio & Offline OCR" />
   <figcaption><strong>03. Metadata Studio & Offline OCR</strong> — Edit embedded tags and covers in place, look up bibliographic records, or extract titles via offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Safe Batch Preview & Conflict Queue" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Safe Batch Preview & Conflict Queue" />
   <figcaption><strong>04. Safe Batch Preview & Conflict Queue</strong> — Verify every Before/After filename and folder path before applying changes, with zero accidental overwrites.</figcaption>
 </figure>
 
@@ -299,7 +299,7 @@ Access every bookmark and highlight across your whole collection in the 4th “Q
 > 💡 **Tip:** Small cover images stay sharp because BooKomX limits excessive upscaling automatically.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Library Catalogue & Smart Shelves" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Library Catalogue & Smart Shelves" />
   <figcaption><strong>05. Library Catalogue & Smart Shelves</strong> — Unify e-books, comics, translations, editions, and paper books in one searchable local catalogue.</figcaption>
 </figure>
 
@@ -372,7 +372,7 @@ Open Frankenstein in Reader using the warm Sepia or E-Ink theme. When Mary Shell
 Months later, while reading Jules Verne or Dracula, open Graph Explorer or Backlinks on Mary Shelley’s card—every quote you highlighted, every linked translation by Baudelaire, and the 1816 Geneva timeline appear instantly, offline, without ever hunting through folders.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interactive Knowledge Graph" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interactive Knowledge Graph" />
   <figcaption><strong>06. Interactive Knowledge Graph</strong> — Explore connections between authors, works, translators, places, and eras visually on a force-directed graph.</figcaption>
 </figure>
 
@@ -482,12 +482,12 @@ Craft illuminated drop caps and decorative page frames with the Rust/WASM Art Co
 > 💡 **Tip:** Legacy Microsoft Word .doc and .doc.zip files open completely offline through BooKomX’s clean-room OLE2 parser with zero external office apps.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Built-in Reader & Ancient Parchment Scroll" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Built-in Reader & Ancient Parchment Scroll" />
   <figcaption><strong>07. Built-in Reader & Ancient Parchment Scroll</strong> — Read EPUB, FB2, PDF, DjVu, comics, and manga with 12 themes (incl. Parchment Scroll & E-Ink), dictionaries, and TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Bookmarks, #Tags & Quote Cards Hub" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Bookmarks, #Tags & Quote Cards Hub" />
   <figcaption><strong>08. Bookmarks, #Tags & Quote Cards Hub</strong> — Search highlights across your entire library, generate PNG/SVG Quote Cards, and jump straight back to the page.</figcaption>
 </figure>
 

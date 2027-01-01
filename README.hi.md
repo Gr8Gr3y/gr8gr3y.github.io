@@ -14,7 +14,7 @@
 > **रिलीज़ स्थिति:** BooKomX (`com.bookomx.app`, v1.0.0) और हल्का सहयोगी ऐप AeBRen (`com.aebren.app`, v1.0.3) परीक्षण पूरा कर चुके हैं और Google Play पर प्रकाशन की पुष्टि की प्रतीक्षा में हैं।  
 > **सहायता और फ़ीडबैक:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. मल्टी-पैनल फ़ाइल कमांडर](./assets/screenshots/01-commander-dual-pane.png)
+![01. मल्टी-पैनल फ़ाइल कमांडर](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen और BooKomX दोनों में किताबों के स
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. विज़ुअल if() फ़ॉर्मूला बिल्डर" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. विज़ुअल if() फ़ॉर्मूला बिल्डर" />
   <figcaption><strong>02. विज़ुअल if() फ़ॉर्मूला बिल्डर</strong> — लाइव पूर्वावलोकन के साथ बिना टूटे विभाजकों के सशर्त नाम और फ़ोल्डर टेम्पलेट बनाएँ।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. मेटाडेटा स्टूडियो व ऑफ़लाइन OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. मेटाडेटा स्टूडियो व ऑफ़लाइन OCR" />
   <figcaption><strong>03. मेटाडेटा स्टूडियो व ऑफ़लाइन OCR</strong> — फ़ाइल में सीधे टैग व कवर संपादित करें या ऑफ़लाइन OCR का उपयोग करें।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. सुरक्षित पहले / बाद पूर्वावलोकन" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. सुरक्षित पहले / बाद पूर्वावलोकन" />
   <figcaption><strong>04. सुरक्षित पहले / बाद पूर्वावलोकन</strong> — परिवर्तन लागू करने से पहले हर नया नाम व पथ जाँचें — बिना ओवरराइट जोखिम के।</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen और BooKomX दोनों में किताबों के स
 3. सटीक अध्याय और अंश पर सीधे जाने के लिए “पुस्तक में खोलें” टैप करें।
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. लाइब्रेरी कैटलॉग व स्मार्ट शेल्फ़" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. लाइब्रेरी कैटलॉग व स्मार्ट शेल्फ़" />
   <figcaption><strong>05. लाइब्रेरी कैटलॉग व स्मार्ट शेल्फ़</strong> — ई-बुक्स, कॉमिक्स, अनुवाद, संस्करण और कागज़ी पुस्तकों को एक ही स्थानीय कैटलॉग में जोड़ें।</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB, FB2 और PDF को बैच सूची में डालें, SH
 वर्न या ड्रैकुला पढ़ते समय मैरी शेली का ग्राफ़ या बैकलिंग्स खोलें—सभी उद्धरण, अनुवाद और 1816 की टाइमलाइन ऑफ़लाइन तैयार हैं।
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. इंटरैक्टिव नॉलेज ग्राफ़" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. इंटरैक्टिव नॉलेज ग्राफ़" />
   <figcaption><strong>06. इंटरैक्टिव नॉलेज ग्राफ़</strong> — लेखकों, कृतियों, अनुवादकों, स्थानों और युगों के संबंधों को ग्राफ़ पर देखें।</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0 से 3D सजावटी अक्षर और प�
 > 💡 **सुझाव:** पुराने Word .doc और .doc.zip दस्तावेज़ अंतर्निहित OLE2 पार्सर से पूरी तरह ऑफ़लाइन खुलते हैं।
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. बिल्ट-इन रीडर व प्राचीन स्क्रॉल" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. बिल्ट-इन रीडर व प्राचीन स्क्रॉल" />
   <figcaption><strong>07. बिल्ट-इन रीडर व प्राचीन स्क्रॉल</strong> — EPUB, FB2, PDF, DjVu, कॉमिक्स और मांगा को 12 थीम (स्क्रॉल व E-Ink सहित), शब्दकोश और TTS के साथ पढ़ें।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. बुकमार्क, #टैग व उद्धरण कार्ड हब" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. बुकमार्क, #टैग व उद्धरण कार्ड हब" />
   <figcaption><strong>08. बुकमार्क, #टैग व उद्धरण कार्ड हब</strong> — पूरी लाइब्रेरी में हाइलाइट्स खोजें, PNG/SVG कार्ड बनाएँ और एक टैप में पृष्ठ पर लौटें।</figcaption>
 </figure>
 

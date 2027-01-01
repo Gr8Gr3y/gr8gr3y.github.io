@@ -14,7 +14,7 @@
 > **출시 상태:** BooKomX(`com.bookomx.app`, v1.0.0)와 경량 동반 앱 AeBRen(`com.aebren.app`, v1.0.3)은 테스트를 마치고 Google Play 게시 승인을 기다리고 있습니다.  
 > **지원 및 피드백:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. 멀티 패널 파일 커맨더](./assets/screenshots/01-commander-dual-pane.png)
+![01. 멀티 패널 파일 커맨더](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen과 BooKomX 모두에서 전자책과 함께 만화·웹툰 컬렉션을 �
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. 시각적 if() 수식 빌더" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. 시각적 if() 수식 빌더" />
   <figcaption><strong>02. 시각적 if() 수식 빌더</strong> — 실시간 미리보기로 불필요한 기호 없이 조건부 파일명과 폴더 트리 템플릿을 구성합니다.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. 메타데이터 스튜디오 & 오프라인 OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. 메타데이터 스튜디오 & 오프라인 OCR" />
   <figcaption><strong>03. 메타데이터 스튜디오 & 오프라인 OCR</strong> — 파일 내 태그와 표지를 직접 편집하고 서지 조회나 오프라인 OCR로 정보를 채웁니다.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. 안전한 변경 전/후 미리보기 & 충돌 대기열" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. 안전한 변경 전/후 미리보기 & 충돌 대기열" />
   <figcaption><strong>04. 안전한 변경 전/후 미리보기 & 충돌 대기열</strong> — 실행 전 모든 새 이름과 경로를 확인해 실수 덮어쓰기를 방지합니다.</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen과 BooKomX 모두에서 전자책과 함께 만화·웹툰 컬렉션을 �
 3. ‘책에서 열기’를 눌러 해당 장과 문장으로 바로 이동하세요.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. 서재 카탈로그 & 스마트 책장" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. 서재 카탈로그 & 스마트 책장" />
   <figcaption><strong>05. 서재 카탈로그 & 스마트 책장</strong> — 전자책, 만화, 번역본, 판본, 종이책을 하나의 로컬 카탈로그로 통합 관리합니다.</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB·FB2·PDF를 일괄 처리 목록에 넣고 SHA-256 중복을 제거한 뒤
 베른이나 《드라큘라》를 읽을 때 메리 셸리의 그래프나 백링크를 열면 인용·번역·1816년 연표가 오프라인으로 바로 나타납니다.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. 인터랙티브 지식 그래프" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. 인터랙티브 지식 그래프" />
   <figcaption><strong>06. 인터랙티브 지식 그래프</strong> — 저자, 작품, 번역가, 장소, 시대 간의 연결을 시각적으로 탐색합니다.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0으로 3D 장식 글자와 페이지 프레임을 제작�
 > 💡 **팁:** 구형 Microsoft Word .doc 및 .doc.zip 문서는 내장 OLE2 파서로 완전 오프라인에서 열립니다.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. 내장 리더 & 고대 양피지 두루마리" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. 내장 리더 & 고대 양피지 두루마리" />
   <figcaption><strong>07. 내장 리더 & 고대 양피지 두루마리</strong> — EPUB, FB2, PDF, DjVu, 만화를 12가지 테마(양피지·E-Ink 포함), 사전, TTS로 편안하게 읽습니다.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. 북마크, #태그 & 인용 카드 허브" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. 북마크, #태그 & 인용 카드 허브" />
   <figcaption><strong>08. 북마크, #태그 & 인용 카드 허브</strong> — 전체 서재에서 하이라이트를 검색하고 PNG/SVG 인용 카드를 만들어 해당 페이지로 즉시 이동합니다.</figcaption>
 </figure>
 

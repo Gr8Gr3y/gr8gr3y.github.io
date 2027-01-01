@@ -14,7 +14,7 @@
 > **Kiadási állapot:** A BooKomX (`com.bookomx.app`, v1.0.0) és a könnyű társalkalmazás AeBRen (`com.aebren.app`, v1.0.3) befejezte a tesztelést, és a Google Play jóváhagyására vár.  
 > **Támogatás és visszajelzés:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Többpaneles fájlkezelő](./assets/screenshots/01-commander-dual-pane.png)
+![01. Többpaneles fájlkezelő](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -198,17 +198,17 @@ A feltételes `if()` blokkok automatikusan elhagyják az üres elválasztókat, 
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Vizuális if() képletszerkesztő" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Vizuális if() képletszerkesztő" />
   <figcaption><strong>02. Vizuális if() képletszerkesztő</strong> — Készítsen feltételes fájlnév- és mappasablonokat élő előnézettel, felesleges jelek nélkül.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metaadat-stúdió és offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metaadat-stúdió és offline OCR" />
   <figcaption><strong>03. Metaadat-stúdió és offline OCR</strong> — Szerkessze a címkéket és borítókat közvetlenül a fájlban, keressen bibliográfiát vagy használjon offline OCR-t.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Biztonságos Előtte / Utána előnézet" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Biztonságos Előtte / Utána előnézet" />
   <figcaption><strong>04. Biztonságos Előtte / Utána előnézet</strong> — Ellenőrizzen minden új nevet és útvonalat a futtatás előtt — véletlen felülírás nélkül.</figcaption>
 </figure>
 
@@ -247,7 +247,7 @@ Minden könyvjelző és idézet elérhető az olvasó 4. „Idézetek” fülén
 3. Érintse meg a „Megnyitás a könyvben” gombot a pontos ugráshoz.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Könyvtárkatalógus és okospolcok" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Könyvtárkatalógus és okospolcok" />
   <figcaption><strong>05. Könyvtárkatalógus és okospolcok</strong> — Egyesítse az e-könyveket, képregényeket, fordításokat, kiadásokat és papírkönyveket egy helyi katalógusban.</figcaption>
 </figure>
 
@@ -317,7 +317,7 @@ Nyissa meg a Frankensteint Szépia vagy E-Ink témában, emelje ki a Villa Dioda
 Verne vagy Drakula olvasása közben nyissa meg a Gráfot vagy a Visszahivatkozásokat Mary Shelley-nél — minden idézet, fordítás és 1816-os esemény azonnal kéznél van offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktív Tudásgráf" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktív Tudásgráf" />
   <figcaption><strong>06. Interaktív Tudásgráf</strong> — Fedezze fel vizuálisan a szerzők, művek, fordítók, helyszínek és korszakok kapcsolatait.</figcaption>
 </figure>
 
@@ -404,12 +404,12 @@ Készítsen 3D iniciálékat és oldalkereteket a Rust/WASM Art Core 7.0 motorra
 > 💡 **Tipp:** A régi Microsoft Word .doc és .doc.zip fájlok teljesen offline megnyílnak a beépített OLE2 értelmezővel.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Beépített olvasó és Ősi Pergamentekercs" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Beépített olvasó és Ősi Pergamentekercs" />
   <figcaption><strong>07. Beépített olvasó és Ősi Pergamentekercs</strong> — Olvasson EPUB, FB2, PDF, DjVu, képregény és manga fájlokat 12 témával (Pergamen és E-Ink is), szótárakkal és TTS-sel.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Könyvjelzők, #címkék és Idézetkártyák" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Könyvjelzők, #címkék és Idézetkártyák" />
   <figcaption><strong>08. Könyvjelzők, #címkék és Idézetkártyák</strong> — Keressen kiemeléseket a teljes könyvtárban, készítsen PNG/SVG kártyákat és ugorjon vissza az oldalra egy érintéssel.</figcaption>
 </figure>
 

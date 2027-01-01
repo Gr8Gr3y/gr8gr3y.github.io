@@ -14,7 +14,7 @@
 > **Статус рэлізу:** BooKomX (`com.bookomx.app`, v1.0.0) і палегчаны спадарожнік AeBRen (`com.aebren.app`, v1.0.3) завяршылі тэставанне і чакаюць пацвярджэння публікацыі ў Google Play.  
 > **Падтрымка і зваротная сувязь:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Шматпанэльны файлавы камандэр](./assets/screenshots/01-commander-dual-pane.png)
+![01. Шматпанэльны файлавы камандэр](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -230,17 +230,17 @@ BooKomX працуе 100% афлайн без рэкламы і сачэння �
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Візуальны канструктар формул if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Візуальны канструктар формул if()" />
   <figcaption><strong>02. Візуальны канструктар формул if()</strong> — Збірайце разумныя шаблоны імёнаў файлаў і дрэва тэчак з жывым праглядам.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Студыя метаданых і афлайн-OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Студыя метаданых і афлайн-OCR" />
   <figcaption><strong>03. Студыя метаданых і афлайн-OCR</strong> — Рэдагуйце тэгі і вокладкі прама ў файле, шукайце бібліяграфію або распазнавайце вокладкі праз афлайн-OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Папярэдні прагляд «Да / Пасля»" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Папярэдні прагляд «Да / Пасля»" />
   <figcaption><strong>04. Папярэдні прагляд «Да / Пасля»</strong> — Праверце кожнае новае імя і шлях перад запускам пакетнага перайменавання.</figcaption>
 </figure>
 
@@ -299,7 +299,7 @@ BooKomX працуе 100% афлайн без рэкламы і сачэння �
 3. Націсніце «Адкрыць у кнізе» для дакладнага пераходу да фрагмента ў чыталцы.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Каталог бібліятэкі і разумныя паліцы" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Каталог бібліятэкі і разумныя паліцы" />
   <figcaption><strong>05. Каталог бібліятэкі і разумныя паліцы</strong> — Аб’яднайце электронныя кнігі, коміксы, пераклады, выданні і папяровыя кнігі ў адзіным каталогу.</figcaption>
 </figure>
 
@@ -372,7 +372,7 @@ poe_fr_1856_scan.pdf  →  По Э. А. - Незвычайныя гісторы�
 Пазней, чытаючы Жуля Верна або «Дракулу», адкрыйце Граф ці Зваротныя спасылкі на картцы Мэры Шэлі — усе цытаты, пераклады Бадлера і падзеі 1816 года ў Жэневе адкрыюцца імгненна і афлайн.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Інтэрактыўны Граф ведаў" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Інтэрактыўны Граф ведаў" />
   <figcaption><strong>06. Інтэрактыўны Граф ведаў</strong> — Даследуйце сувязі паміж аўтарамі, творамі, перакладчыкамі, месцамі і эпохамі на візуальным графе.</figcaption>
 </figure>
 
@@ -480,12 +480,12 @@ poe_fr_1856_scan.pdf  →  По Э. А. - Незвычайныя гісторы�
 > 💡 **Парада:** Файлы Microsoft Word .doc і .doc.zip адкрываюцца цалкам афлайн убудаваным clean-room парсерам OLE2/CFBF.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Убудаваная чыталка і «Старажытны скрутак»" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Убудаваная чыталка і «Старажытны скрутак»" />
   <figcaption><strong>07. Убудаваная чыталка і «Старажытны скрутак»</strong> — Чытайце EPUB, FB2, PDF, DjVu, коміксы і мангу з 12 тэмамі (укл. Скрутак і E-Ink), слоўнікамі і TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Цэнтр цытат, #тэгі і карткі цытат" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Цэнтр цытат, #тэгі і карткі цытат" />
   <figcaption><strong>08. Цэнтр цытат, #тэгі і карткі цытат</strong> — Шукайце выдзяленні па ўсёй бібліятэцы, стварайце PNG/SVG-карткі цытат і вяртайцеся да старонкі ў адзін дотык.</figcaption>
 </figure>
 

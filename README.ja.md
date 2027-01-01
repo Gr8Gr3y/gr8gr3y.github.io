@@ -14,7 +14,7 @@
 > **リリース状況:** BooKomX（`com.bookomx.app`、v1.0.0）と軽量コンパニオン AeBRen（`com.aebren.app`、v1.0.3）はテストを完了し、Google Play の公開承認待ちです。  
 > **サポート＆お問い合わせ:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. マルチパネル・ファイルコマンダー](./assets/screenshots/01-commander-dual-pane.png)
+![01. マルチパネル・ファイルコマンダー](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen と BooKomX の両方で、書籍と同じようにコミック・マン�
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. ビジュアル if() フォーミュラビルダー" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. ビジュアル if() フォーミュラビルダー" />
   <figcaption><strong>02. ビジュアル if() フォーミュラビルダー</strong> — ライブプレビューで空の記号を出さない条件付きファイル名＆フォルダ階層ルールを構築。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. メタデータスタジオ＆オフラインOCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. メタデータスタジオ＆オフラインOCR" />
   <figcaption><strong>03. メタデータスタジオ＆オフラインOCR</strong> — タグと表紙をファイルへ直接書き込み、書誌検索やオフラインOCRで情報を補完。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. 安全な変換前後プレビュー＆競合キュー" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. 安全な変換前後プレビュー＆競合キュー" />
   <figcaption><strong>04. 安全な変換前後プレビュー＆競合キュー</strong> — 実行前にすべての新ファイル名とパスを確認でき、誤上書きを防止。</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen と BooKomX の両方で、書籍と同じようにコミック・マン�
 3. 任意の引用で「本で開く」をタップすると、該当章と箇所へ正確にジャンプします。
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. 蔵書カタログ＆スマート本棚" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. 蔵書カタログ＆スマート本棚" />
   <figcaption><strong>05. 蔵書カタログ＆スマート本棚</strong> — 電子書籍・コミック・翻訳・各版・紙の本を1つのローカルカタログに統合。</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB・FB2・PDFを一括処理リストへ入れ、SHA-256重複を除いてテ
 ヴェルヌや『ドラキュラ』を読むとき、メアリー・シェリーのグラフやバックリンクを開けば引用・翻訳・1816年の年表がオフラインで蘇ります。
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. インタラクティブ・ナレッジグラフ" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. インタラクティブ・ナレッジグラフ" />
   <figcaption><strong>06. インタラクティブ・ナレッジグラフ</strong> — 著者・作品・翻訳者・場所・時代のつながりを視覚的に探索。</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0で3Dドロップキャップやページ装飾を作成�
 > 💡 **ヒント:** 旧形式のWord（.doc / .doc.zip）も外部アプリ不要の独自OLE2パーサーで完全オフライン表示できます。
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. 内蔵リーダー＆古文書スクロール" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. 内蔵リーダー＆古文書スクロール" />
   <figcaption><strong>07. 内蔵リーダー＆古文書スクロール</strong> — EPUB/FB2/PDF/DjVu/コミック/マンガを12テーマ（古文書＆E-Ink含む）、辞書、TTS音声朗読で快適に読書。</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. しおり・#タグ・引用カードハブ" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. しおり・#タグ・引用カードハブ" />
   <figcaption><strong>08. しおり・#タグ・引用カードハブ</strong> — 蔵書全体のハイライトを横断検索し、PNG/SVG引用カードを作成、1タップで該当ページへ移動。</figcaption>
 </figure>
 

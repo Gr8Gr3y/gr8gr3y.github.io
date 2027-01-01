@@ -14,7 +14,7 @@
 > **প্রকাশনার অবস্থা:** BooKomX (`com.bookomx.app`, v1.0.0) এবং হালকা সহযোগী অ্যাপ AeBRen (`com.aebren.app`, v1.0.3) পরীক্ষা সম্পন্ন করেছে এবং Google Play-তে প্রকাশনার অনুমোদনের অপেক্ষায় আছে।  
 > **সহায়তা ও মতামত:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![০১. মাল্টি-প্যানেল ফাইল কমান্ডার](./assets/screenshots/01-commander-dual-pane.png)
+![০১. মাল্টি-প্যানেল ফাইল কমান্ডার](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -194,17 +194,17 @@ AeBRen ও BooKomX উভয় অ্যাপেই বইয়ের পা�
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="০২. ভিজ্যুয়াল if() ফর্মুলা বিল্ডার" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="০২. ভিজ্যুয়াল if() ফর্মুলা বিল্ডার" />
   <figcaption><strong>০২. ভিজ্যুয়াল if() ফর্মুলা বিল্ডার</strong> — লাইভ প্রিভিউসহ ফাঁকা চিহ্ন ছাড়া শর্তসাপেক্ষ নাম ও ফোল্ডার টেমপ্লেট তৈরি করুন।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="০৩. মেটাডেটা স্টুডিও ও অফলাইন OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="০৩. মেটাডেটা স্টুডিও ও অফলাইন OCR" />
   <figcaption><strong>০৩. মেটাডেটা স্টুডিও ও অফলাইন OCR</strong> — ফাইলে সরাসরি ট্যাগ ও কভার সম্পাদনা করুন বা অফলাইন OCR ব্যবহার করুন।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="০৪. নিরাপদ আগে / পরে প্রিভিউ" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="০৪. নিরাপদ আগে / পরে প্রিভিউ" />
   <figcaption><strong>০৪. নিরাপদ আগে / পরে প্রিভিউ</strong> — প্রয়োগের আগে প্রতিটি নতুন নাম ও পথ যাচাই করুন — ওভাররাইটের ঝুঁকি ছাড়াই।</figcaption>
 </figure>
 
@@ -243,7 +243,7 @@ AeBRen ও BooKomX উভয় অ্যাপেই বইয়ের পা�
 3. সঠিক অংশে সরাসরি যেতে “বইয়ে খুলুন” ট্যাপ করুন।
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="০৫. লাইব্রেরি ক্যাটালগ ও স্মার্ট শেলফ" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="০৫. লাইব্রেরি ক্যাটালগ ও স্মার্ট শেলফ" />
   <figcaption><strong>০৫. লাইব্রেরি ক্যাটালগ ও স্মার্ট শেলফ</strong> — ই-বুক, কমিকস, অনুবাদ, সংস্করণ ও ছাপা বই এক লোকাল ক্যাটালগে রাখুন।</figcaption>
 </figure>
 
@@ -313,7 +313,7 @@ EPUB, FB2 ও PDF ব্যাচ তালিকায় দিয়ে SHA-256 ন
 ভার্ন বা ড্রাকুলা পড়ার সময় মেরি শেলির গ্রাফ বা ব্যাকলিংক খুললেই সব উদ্ধৃতি, অনুবাদ ও ১৮১৬-র টাইমলাইন অফলাইনে হাজির।
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="০৬. ইন্টারেক্টিভ নলেজ গ্রাফ" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="০৬. ইন্টারেক্টিভ নলেজ গ্রাফ" />
   <figcaption><strong>০৬. ইন্টারেক্টিভ নলেজ গ্রাফ</strong> — লেখক, রচনা, অনুবাদক, স্থান ও যুগের সম্পর্ক দৃশ্যত অন্বেষণ করুন।</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Rust/WASM Art Core 7.0 দিয়ে 3D ড্রপ ক্যাপ ও প�
 > 💡 **পরামর্শ:** পুরনো Word .doc ও .doc.zip ফাইল অন্তর্নির্মিত OLE2 পার্সারে সম্পূর্ণ অফলাইনে খোলে।
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="০৭. বিল্ট-ইন রিডার ও প্রাচীন স্ক্রল" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="০৭. বিল্ট-ইন রিডার ও প্রাচীন স্ক্রল" />
   <figcaption><strong>০৭. বিল্ট-ইন রিডার ও প্রাচীন স্ক্রল</strong> — EPUB, FB2, PDF, DjVu, কমিকস ও মাঙ্গা পড়ুন ১২টি থিম (স্ক্রল ও E-Ink সহ), অভিধান ও TTS-সহ।</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="০৮. বুকমার্ক, #ট্যাগ ও উদ্ধৃতি কার্ড" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="০৮. বুকমার্ক, #ট্যাগ ও উদ্ধৃতি কার্ড" />
   <figcaption><strong>০৮. বুকমার্ক, #ট্যাগ ও উদ্ধৃতি কার্ড</strong> — পুরো লাইব্রেরিতে হাইলাইট খুঁজুন, PNG/SVG কার্ড বানান এবং এক ট্যাপে পৃষ্ঠায় ফিরুন।</figcaption>
 </figure>
 

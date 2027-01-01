@@ -14,7 +14,7 @@
 > **Releasestatus:** BooKomX (`com.bookomx.app`, v1.0.0) en de lichte metgezel AeBRen (`com.aebren.app`, v1.0.3) hebben de tests voltooid en wachten op publicatiebevestiging in Google Play.  
 > **Ondersteuning & feedback:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Multipaneel-bestandsbeheer](./assets/screenshots/01-commander-dual-pane.png)
+![01. Multipaneel-bestandsbeheer](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -192,17 +192,17 @@ Voorwaardelijke `if()`-blokken laten lege scheidingstekens automatisch weg als e
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Visuele if()-formulebouwer" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Visuele if()-formulebouwer" />
   <figcaption><strong>02. Visuele if()-formulebouwer</strong> — Bouw slimme voorwaardelijke naam- en mappenregels met live voorbeeld zonder lege tekens.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Metadatastudio & Offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Metadatastudio & Offline OCR" />
   <figcaption><strong>03. Metadatastudio & Offline OCR</strong> — Bewerk tags en omslagen direct in het bestand, zoek bibliografie op of gebruik offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Veilig Voor/Na-voorbeeld & conflictwachtrij" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Veilig Voor/Na-voorbeeld & conflictwachtrij" />
   <figcaption><strong>04. Veilig Voor/Na-voorbeeld & conflictwachtrij</strong> — Controleer elke nieuwe naam en map voordat je wijzigingen toepast — zonder overschrijvingsrisico.</figcaption>
 </figure>
 
@@ -241,7 +241,7 @@ Bekijk alle bladwijzers en citaten uit al je boeken via het 4e tabblad ‘Citate
 3. Tik op ‘Openen in boek’ om direct naar de exacte passage te springen.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Bibliotheekcatalogus & Slimme planken" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Bibliotheekcatalogus & Slimme planken" />
   <figcaption><strong>05. Bibliotheekcatalogus & Slimme planken</strong> — Verenig e-books, strips, vertalingen, edities en papieren boeken in één lokale catalogus.</figcaption>
 </figure>
 
@@ -311,7 +311,7 @@ Open Frankenstein in Sepia of E-Ink, markeer Villa Diodati en Lord Byron en kopp
 Tijdens het lezen van Jules Verne of Dracula open je de Graaf of Backlinks bij Mary Shelley: citaten, vertalingen en 1816 staan direct klaar, offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interactieve Kennisgraaf" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interactieve Kennisgraaf" />
   <figcaption><strong>06. Interactieve Kennisgraaf</strong> — Verken verbanden tussen auteurs, werken, vertalers, plaatsen en tijdperken visueel.</figcaption>
 </figure>
 
@@ -400,12 +400,12 @@ Maak 3D-initialen en paginakaders met Rust/WASM Art Core 7.0, gebruik lokale alf
 > 💡 **Tip:** Oude Word .doc- en .doc.zip-bestanden openen volledig offline met de ingebouwde OLE2-parser.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Ingebouwde Lezer & Oude Perkamentrol" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Ingebouwde Lezer & Oude Perkamentrol" />
   <figcaption><strong>07. Ingebouwde Lezer & Oude Perkamentrol</strong> — Lees EPUB, FB2, PDF, DjVu, strips en manga met 12 thema’s (incl. Perkamentrol & E-Ink), woordenboeken en TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Bladwijzers, #tags & Citaatkaarten" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Bladwijzers, #tags & Citaatkaarten" />
   <figcaption><strong>08. Bladwijzers, #tags & Citaatkaarten</strong> — Zoek markeringen in je hele bibliotheek, maak PNG/SVG-citaatkaarten en spring direct terug naar de pagina.</figcaption>
 </figure>
 

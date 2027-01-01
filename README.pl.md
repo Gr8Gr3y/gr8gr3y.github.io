@@ -14,7 +14,7 @@
 > **Status wydania:** BooKomX (`com.bookomx.app`, v1.0.0) i lekki towarzysz AeBRen (`com.aebren.app`, v1.0.3) zakończyły testy i czekają na potwierdzenie publikacji w Google Play.  
 > **Wsparcie i kontakt:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Wielopanelowy menedżer plików](./assets/screenshots/01-commander-dual-pane.png)
+![01. Wielopanelowy menedżer plików](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -224,17 +224,17 @@ Bloki warunkowe `if()` automatycznie pomijają puste separatory, gdy książka n
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Wizualny kreator formuł if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Wizualny kreator formuł if()" />
   <figcaption><strong>02. Wizualny kreator formuł if()</strong> — Twórz inteligentne szablony nazw i folderów z podglądem na żywo bez zbędnych znaków.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Studio metadanych i offline OCR" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Studio metadanych i offline OCR" />
   <figcaption><strong>03. Studio metadanych i offline OCR</strong> — Edytuj tagi i okładki w pliku, pobieraj bibliografię lub rozpoznawaj okładki przez offline OCR.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Podgląd Przed / Po i kolejka konfliktów" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Podgląd Przed / Po i kolejka konfliktów" />
   <figcaption><strong>04. Podgląd Przed / Po i kolejka konfliktów</strong> — Sprawdź każdą nową nazwę i ścieżkę przed uruchomieniem — bez ryzyka nadpisania.</figcaption>
 </figure>
 
@@ -281,7 +281,7 @@ Przeglądaj wszystkie zakładki i cytaty z całej biblioteki na 4. karcie „Cyt
 3. Dotknij „Otwórz w książce”, aby przejść dokładnie do wybranego fragmentu.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Katalog biblioteki i inteligentne półki" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Katalog biblioteki i inteligentne półki" />
   <figcaption><strong>05. Katalog biblioteki i inteligentne półki</strong> — Połącz e-booki, komiksy, tłumaczenia, wydania i książki papierowe w jednym katalogu.</figcaption>
 </figure>
 
@@ -351,7 +351,7 @@ Otwórz „Frankensteina” w motywie Sepia lub E-Ink, zaznacz wzmiankę o Willi
 Czytając Verne’a lub „Drakulę”, otwórz Graf albo Linki zwrotne przy Mary Shelley — wszystkie cytaty, przekłady i oś 1816 roku czekają gotowe offline.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Interaktywny Graf wiedzy" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Interaktywny Graf wiedzy" />
   <figcaption><strong>06. Interaktywny Graf wiedzy</strong> — Odkrywaj powiązania między autorami, dziełami, tłumaczami, miejscami i epokami.</figcaption>
 </figure>
 
@@ -442,12 +442,12 @@ Twórz inicjały 3D i ramki stron silnikiem Rust/WASM Art Core 7.0, instaluj lok
 > 💡 **Wskazówka:** Pliki Microsoft Word .doc i .doc.zip otwierają się w pełni offline dzięki wbudowanemu parserowi OLE2.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Wbudowany czytnik i Starożytny Zwój" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Wbudowany czytnik i Starożytny Zwój" />
   <figcaption><strong>07. Wbudowany czytnik i Starożytny Zwój</strong> — Czytaj EPUB, FB2, PDF, DjVu, komiksy i mangę z 12 motywami (w tym Zwój i E-Ink), słownikami i TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Zakładki, #tagi i Karty cytatów" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Zakładki, #tagi i Karty cytatów" />
   <figcaption><strong>08. Zakładki, #tagi i Karty cytatów</strong> — Przeszukuj zaznaczenia w całej bibliotece, twórz Karty PNG/SVG i wracaj na stronę jednym kliknięciem.</figcaption>
 </figure>
 

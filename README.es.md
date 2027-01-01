@@ -14,7 +14,7 @@
 > **Estado de lanzamiento:** BooKomX (`com.bookomx.app`, v1.0.0) y su compañero ligero AeBRen (`com.aebren.app`, v1.0.3) completaron las pruebas y esperan confirmación de publicación en Google Play.  
 > **Soporte y comentarios:** [gr8gr3y@gmail.com](mailto:gr8gr3y@gmail.com)
 
-![01. Gestor multipanel de archivos](./assets/screenshots/01-commander-dual-pane.png)
+![01. Gestor multipanel de archivos](./assets/screenshots/01-commander-dual-pane.webp)
 
 </div>
 
@@ -212,17 +212,17 @@ Los bloques condicionales `if()` omiten automáticamente los separadores vacíos
 </details>
 
 <figure>
-  <img src="./assets/screenshots/02-template-builder.png" alt="02. Constructor visual de fórmulas if()" />
+  <img src="./assets/screenshots/02-template-builder.webp" alt="02. Constructor visual de fórmulas if()" />
   <figcaption><strong>02. Constructor visual de fórmulas if()</strong> — Crea plantillas condicionales de nombres y carpetas con vista previa en vivo y sin separadores rotos.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/03-metadata-and-biblio.png" alt="03. Estudio de metadatos y OCR offline" />
+  <img src="./assets/screenshots/03-metadata-and-biblio.webp" alt="03. Estudio de metadatos y OCR offline" />
   <figcaption><strong>03. Estudio de metadatos y OCR offline</strong> — Edita etiquetas y portadas directamente en el archivo, consulta bibliografía o usa OCR sin conexión.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/04-batch-preview.png" alt="04. Vista previa Antes / Después segura" />
+  <img src="./assets/screenshots/04-batch-preview.webp" alt="04. Vista previa Antes / Después segura" />
   <figcaption><strong>04. Vista previa Antes / Después segura</strong> — Revisa cada nombre y ruta antes de aplicar cambios masivos, con cola de conflictos interactiva.</figcaption>
 </figure>
 
@@ -261,7 +261,7 @@ Explora todos los marcadores y citas de tu biblioteca desde la 4.ª pestaña «C
 3. Pulsa «Abrir en el libro» en cualquier cita para saltar exactamente al capítulo y fragmento.
 
 <figure>
-  <img src="./assets/screenshots/05-catalog-shelf.png" alt="05. Catálogo de biblioteca y estanterías" />
+  <img src="./assets/screenshots/05-catalog-shelf.webp" alt="05. Catálogo de biblioteca y estanterías" />
   <figcaption><strong>05. Catálogo de biblioteca y estanterías</strong> — Reúne e-books, cómics, traducciones, ediciones y libros en papel en un único catálogo local.</figcaption>
 </figure>
 
@@ -331,7 +331,7 @@ Abre Frankenstein en tema Sepia o E-Ink, subraya la mención a Villa Diodati y L
 Al leer a Julio Verne o Drácula, abre el Grafo o los Backlinks de Mary Shelley: todas tus citas, traducciones y fechas de 1816 aparecen al instante sin conexión.
 
 <figure>
-  <img src="./assets/screenshots/06-knowledge-graph.png" alt="06. Grafo de conocimiento interactivo" />
+  <img src="./assets/screenshots/06-knowledge-graph.webp" alt="06. Grafo de conocimiento interactivo" />
   <figcaption><strong>06. Grafo de conocimiento interactivo</strong> — Explora visualmente las relaciones entre autores, obras, traductores, lugares y épocas.</figcaption>
 </figure>
 
@@ -422,12 +422,12 @@ Crea letras capitales 3D y marcos decorativos con Rust/WASM Art Core 7.0, import
 > 💡 **Consejo:** Los documentos Word clásicos .doc y .doc.zip se abren sin conexión con el analizador OLE2 integrado.
 
 <figure>
-  <img src="./assets/screenshots/07-reader-main.png" alt="07. Lector integrado y Pergamino Antiguo" />
+  <img src="./assets/screenshots/07-reader-main.webp" alt="07. Lector integrado y Pergamino Antiguo" />
   <figcaption><strong>07. Lector integrado y Pergamino Antiguo</strong> — Lee EPUB, FB2, PDF, DjVu, cómics y manga con 12 temas (incl. Pergamino y E-Ink), diccionarios y voz TTS.</figcaption>
 </figure>
 
 <figure>
-  <img src="./assets/screenshots/08-reader-quotes-hub.png" alt="08. Marcadores, #etiquetas y Tarjetas de citas" />
+  <img src="./assets/screenshots/08-reader-quotes-hub.webp" alt="08. Marcadores, #etiquetas y Tarjetas de citas" />
   <figcaption><strong>08. Marcadores, #etiquetas y Tarjetas de citas</strong> — Busca subrayados en toda tu biblioteca, crea Tarjetas PNG/SVG y salta al instante a la página exacta.</figcaption>
 </figure>
 
