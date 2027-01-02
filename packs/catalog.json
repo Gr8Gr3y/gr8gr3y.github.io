@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "title": "Illuminated Manuscript (compressed) — Packs Catalog",
+  "description": "Drop-cap alphabets, section dividers, and frame ornaments for BooKomX Reader.",
+  "homepage": "https://username.github.io/",
+  "updatedAt": "2027-01-02",
+  "packs": [
+    {
+      "id": "illuminated_manuscript_webp_x512_q84",
+      "name": "Illuminated Manuscript (compressed)",
+      "version": "1.0.0",
+      "description": "full European languages caps + corners and dividers",
+      "author": "Serhiy Yuzchyshyn / Юзчишин Сергій Анатолійович (#Gr3y)",
+      "license": "CC BY 4.0",
+      "locales": [
+        "en",
+        "uk",
+        "ru",
+        "be",
+        "bg",
+        "el",
+        "da",
+        "nb",
+        "nn",
+        "no",
+        "is",
+        "fo",
+        "sv",
+        "id",
+        "ms",
+        "nl",
+        "sw",
+        "af",
+        "gl",
+        "eu",
+        "cy",
+        "ga",
+        "fr",
+        "pl",
+        "ca",
+        "tr",
+        "sq",
+        "pt",
+        "es",
+        "it",
+        "de"
+      ],
+      "scripts": [
+        "Latn",
+        "Grek",
+        "Cyrl"
+      ],
+      "glyphCount": 121,
+      "dividerCount": 11,
+      "cornerCount": 1,
+      "frameCount": 0,
+      "previewUrl": "https://username.github.io/packs/previews/illuminated_manuscript_webp_x512_q84-preview.webp",
+      "updatedAt": "2027-01-02",
+      "tiers": [
+        {
+          "id": "standard",
+          "label": "Standard (512px WebP)",
+          "url": "https://github.com/username/bookomx-packs/releases/download/packs-v1/illuminated_manuscript_webp_x512_q84-standard.alphabet.bookomx.zip",
+          "fileName": "illuminated_manuscript_webp_x512_q84-standard.alphabet.bookomx.zip",
+          "sizeBytes": 16374059,
+          "maxPx": 512,
+          "sha256": "24fbd12a35a4c35ce5e5bb711fd38e8397a008664592cd94a83fdeb080d993b0",
+          "recommendedFor": [
+            "phone",
+            "tablet",
+            "eink"
+          ]
+        },
+        {
+          "id": "hd",
+          "label": "HD Original",
+          "url": "https://github.com/username/bookomx-packs/releases/download/packs-v1/illuminated_manuscript_webp_x512_q84-hd.alphabet.bookomx.zip",
+          "fileName": "illuminated_manuscript_webp_x512_q84-hd.alphabet.bookomx.zip",
+          "sizeBytes": 17321093,
+          "sha256": "a9fe002332450f2b0517cd3be04920bea109df63b226ec90abcf8d6e980d33f6",
+          "recommendedFor": [
+            "tablet-hidpi",
+            "desktop"
+          ]
+        }
+      ]
+    }
+  ]
+}
